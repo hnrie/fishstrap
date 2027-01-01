@@ -40,9 +40,9 @@ runtime from Microsoft if needed, unless you previously declined it. On Windows 
 Fishstrap asks before installing the Media Feature Pack through Windows Update.
 You may need to restart Windows afterward.
 
-To publish the single EXE from source, use the pinned .NET SDK and `clang-cl`
-with the Visual C++ build tools and Windows SDK, or `x86_64-w64-mingw32-g++`
-when cross-compiling. Users do not need these build tools.
+To publish the single EXE from source, use the pinned .NET SDK and the Visual C++
+x64 build tools with the Windows SDK, or `x86_64-w64-mingw32-g++` when
+cross-compiling. Users do not need these build tools.
 
 ## Features
 
