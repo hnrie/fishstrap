@@ -126,7 +126,7 @@ namespace Bloxstrap
                     return;
                 }
 
-                tempPath = path + ".silistrap-tmp";
+                tempPath = path + ".sillystrap-tmp";
                 File.WriteAllText(tempPath, output, new UTF8Encoding(false));
 
                 Filesystem.AssertReadOnly(path);

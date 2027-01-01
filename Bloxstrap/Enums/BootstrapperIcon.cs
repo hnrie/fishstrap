@@ -3,7 +3,7 @@
     public enum BootstrapperIcon
     {
         [EnumName(StaticName = App.ProjectName)]
-        IconSilistrap = 1,
+        IconSillystrap = 1,
         [EnumName(StaticName = "2008")]
         Icon2008,
         [EnumName(StaticName = "2011")]

@@ -142,7 +142,7 @@ namespace Bloxstrap.UI
         {
             var notifyIcon = new System.Windows.Forms.NotifyIcon
             {
-                Icon = Properties.Resources.IconSilistrap,
+                Icon = Properties.Resources.IconSillystrap,
                 Text = App.ProjectName,
                 Visible = true
             };

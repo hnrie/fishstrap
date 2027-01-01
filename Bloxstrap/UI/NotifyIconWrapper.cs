@@ -28,7 +28,7 @@ namespace Bloxstrap.UI
 
             _notifyIcon = new(new System.ComponentModel.Container())
             {
-                Icon = Properties.Resources.IconSilistrap,
+                Icon = Properties.Resources.IconSillystrap,
                 Text = App.ProjectName,
                 Visible = true
             };

@@ -80,7 +80,7 @@
                 <controls:OptionControl 
     Header="{x:Static resources:Strings.Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Title}"
     Description="{x:Static resources:Strings.Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Description}">
-                    <ui:ToggleSwitch IsChecked="{Binding CleanerSilistrap, Mode=TwoWay}" />
+                    <ui:ToggleSwitch IsChecked="{Binding CleanerSillystrap, Mode=TwoWay}" />
                 </controls:OptionControl>
             </StackPanel>
         </ui:CardExpander>

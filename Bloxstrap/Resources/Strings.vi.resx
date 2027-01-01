@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AutoUpdateFailed" xml:space="preserve">
-    <value>Silistrap không thể tự động cập nhật lên phiên bản {0}. Hãy tải Silistrap.exe từ GitHub Releases và chạy để cập nhật thủ công.</value>
+    <value>Sillystrap không thể tự động cập nhật lên phiên bản {0}. Hãy tải Sillystrap.exe từ GitHub Releases và chạy để cập nhật thủ công.</value>
   </data>
   <data name="Bootstrapper.ConfirmLaunch" xml:space="preserve">
     <value>Roblox đang chạy. Nếu bạn mở thêm một phiên Roblox, phiên hiện tại sẽ đóng. Bạn có chắc muốn tiếp tục không?</value>
@@ -127,16 +127,16 @@
     <value>Roblox có thể đang gặp sự cố. Xem {0} để biết thêm thông tin.</value>
   </data>
   <data name="Dialog.Connectivity.BadConnection" xml:space="preserve">
-    <value>Không thể kết nối, có thể do mạng Internet yếu hoặc tường lửa chặn kết nối. Nếu mạng vẫn hoạt động tốt, hãy kiểm tra xem phần mềm diệt vi-rút có chặn Silistrap không.</value>
+    <value>Không thể kết nối, có thể do mạng Internet yếu hoặc tường lửa chặn kết nối. Nếu mạng vẫn hoạt động tốt, hãy kiểm tra xem phần mềm diệt vi-rút có chặn Sillystrap không.</value>
   </data>
   <data name="Dialog.Connectivity.MatchmakingFailed" xml:space="preserve">
-    <value>Lần này, Silistrap sẽ không tự chọn máy chủ gần bạn.</value>
+    <value>Lần này, Sillystrap sẽ không tự chọn máy chủ gần bạn.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Bạn cần cài đặt Silistrap trước khi có thể gỡ cài đặt.</value>
+    <value>Bạn cần cài đặt Sillystrap trước khi có thể gỡ cài đặt.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Không đủ dung lượng ổ đĩa để Silistrap tải xuống và cài đặt Roblox. Hãy giải phóng bớt dung lượng rồi thử lại.</value>
+    <value>Không đủ dung lượng ổ đĩa để Sillystrap tải xuống và cài đặt Roblox. Hãy giải phóng bớt dung lượng rồi thử lại.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Đang áp dụng các bản sửa đổi cho Roblox...</value>
@@ -160,7 +160,7 @@
     <value>Đang nâng cấp {product}...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
-    <value>Đang chờ Silistrap hoàn tất tác vụ khác...</value>
+    <value>Đang chờ Sillystrap hoàn tất tác vụ khác...</value>
   </data>
   <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
     <value>Nhấn X ở góc trên bên phải để đóng bản xem trước.</value>
@@ -169,10 +169,10 @@
     <value>Nhấn Hủy để đóng bản xem trước.</value>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Đã gỡ cài đặt Silistrap thành công</value>
+    <value>Đã gỡ cài đặt Sillystrap thành công</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox đang chạy. Bạn cần đóng Roblox trước khi gỡ cài đặt Silistrap. Bạn có muốn đóng Roblox ngay không?</value>
+    <value>Roblox đang chạy. Bạn cần đóng Roblox trước khi gỡ cài đặt Sillystrap. Bạn có muốn đóng Roblox ngay không?</value>
   </data>
   <data name="Common.AddSingle" xml:space="preserve">
     <value>Thêm một mục</value>
@@ -279,13 +279,13 @@ Thời gian hoạt động: {1}</value>
     <value>Lỗi kết nối</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Silistrap không thể kết nối với {0}</value>
+    <value>Sillystrap không thể kết nối với {0}</value>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Sao chép nội dung nhật ký</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Silistrap gặp lỗi khi đang chạy.</value>
+    <value>Sillystrap gặp lỗi khi đang chạy.</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
     <value>Trước tiên, hãy xem [hướng dẫn của Bloxstrap]({0}) để biết sự cố này đã có cách khắc phục chưa.
@@ -293,7 +293,7 @@ Thời gian hoạt động: {1}</value>
 Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp nhật ký vừa tạo.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Lỗi Silistrap</value>
+    <value>Lỗi Sillystrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Tùy chỉnh</value>
@@ -308,10 +308,10 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Mô phỏng Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Silistrap (Cổ điển)</value>
+    <value>Sillystrap (Cổ điển)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Silistrap (Kính)</value>
+    <value>Sillystrap (Kính)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Cổ điển (2008 - 2011)</value>
@@ -395,7 +395,7 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Mã nguồn</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Cảm ơn mọi người đã đóng góp cho Silistrap và các dự án nền tảng.</value>
+    <value>Cảm ơn mọi người đã đóng góp cho Sillystrap và các dự án nền tảng.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Ý tưởng tính năng</value>
@@ -437,7 +437,7 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Một số thay đổi chỉ có hiệu lực sau khi bạn đóng tất cả các phiên Roblox đang mở.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Silistrap đang chạy</value>
+    <value>Sillystrap đang chạy</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Description" xml:space="preserve">
     <value>Bạn có thể chọn giao diện độc đáo, cổ điển hoặc giống hệt Roblox.</value>
@@ -464,7 +464,7 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Tiêu đề trình khởi chạy</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Tùy chỉnh giao diện Silistrap.</value>
+    <value>Tùy chỉnh giao diện Sillystrap.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Chủ đề chung</value>
@@ -488,10 +488,10 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Giao diện</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Silistrap sẽ tự động kiểm tra và cài đặt bản cập nhật khi bạn khởi động Roblox.</value>
+    <value>Sillystrap sẽ tự động kiểm tra và cài đặt bản cập nhật khi bạn khởi động Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Tự động cập nhật Silistrap</value>
+    <value>Tự động cập nhật Sillystrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Tránh đóng trò chơi hiện tại khi bạn vô tình mở trò chơi khác.</value>
@@ -500,7 +500,7 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
     <value>Hỏi trước khi mở thêm cửa sổ Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Thiết lập cách Silistrap hoạt động khi khởi động Roblox.</value>
+    <value>Thiết lập cách Sillystrap hoạt động khi khởi động Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox sẽ được cài đặt lại từ đầu vào lần khởi động tiếp theo.</value>
@@ -672,7 +672,7 @@ Bạn có chắc muốn tiếp tục không?</value>
     <value>Không quay lại ứng dụng trên máy tính khi thoát</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Cho phép Silistrap nhận biết bạn đang chơi trò chơi nào trên Roblox. Một số tính năng có thể cần thông tin này.</value>
+    <value>Cho phép Sillystrap nhận biết bạn đang chơi trò chơi nào trên Roblox. Một số tính năng có thể cần thông tin này.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Bật theo dõi hoạt động</value>
@@ -762,13 +762,13 @@ Bạn có chắc muốn tiếp tục không?</value>
     <value>Đã lưu cài đặt!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Cài đặt Silistrap</value>
+    <value>Cài đặt Sillystrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
-    <value>Ngôn ngữ của Silistrap</value>
+    <value>Ngôn ngữ của Sillystrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Subtext" xml:space="preserve">
-    <value>Silistrap sử dụng tiếng Việt.
+    <value>Sillystrap sử dụng tiếng Việt.
 Ngôn ngữ của Roblox do Roblox quản lý.</value>
   </data>
   <data name="Menu.Appearance.Language.Title" xml:space="preserve">
@@ -781,7 +781,7 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
     <value>Dùng ngôn ngữ của trò chơi cho ứng dụng Roblox</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxLanguage.Description" xml:space="preserve">
-    <value>Chỉ áp dụng khi mở trò chơi từ trang web Roblox. Tùy chọn này không đổi ngôn ngữ Silistrap.</value>
+    <value>Chỉ áp dụng khi mở trò chơi từ trang web Roblox. Tùy chọn này không đổi ngôn ngữ Sillystrap.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + giao diện mới)</value>
@@ -793,7 +793,7 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
     <value>Giao diện và bố cục</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Cho phép Silistrap quản lý tùy chọn nâng cao</value>
+    <value>Cho phép Sillystrap quản lý tùy chọn nâng cao</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Nếu bạn tắt tùy chọn này, mọi cài đặt ở đây sẽ không được áp dụng cho Roblox.</value>
@@ -805,7 +805,7 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
     <value>Ngăn thanh này hiện ra khi bạn di chuột lên mép trên màn hình.</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
-    <value>Silistrap không thể tải Roblox xuống</value>
+    <value>Sillystrap không thể tải Roblox xuống</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownloadReason" xml:space="preserve">
     <value>Hiện không thể tải Roblox xuống. Vui lòng xem trang trợ giúp sau để biết thêm thông tin: {0}</value>
@@ -823,7 +823,7 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
     <value>Mục '{0}' không hợp lệ vì giá trị phải là một số</value>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Lần khởi chạy này sẽ không có tệp nhật ký vì Silistrap không thể ghi vào thư mục tại '{0}'</value>
+    <value>Lần khởi chạy này sẽ không có tệp nhật ký vì Sillystrap không thể ghi vào thư mục tại '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Mặc định</value>
@@ -847,22 +847,22 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
     <value>Biểu tượng trong trình đơn Bắt đầu</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Gỡ cài đặt Silistrap</value>
+    <value>Gỡ cài đặt Sillystrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Thao tác này sẽ gỡ Silistrap khỏi máy tính và tự động thiết lập lại trình khởi chạy mặc định của Roblox nếu trình này vẫn còn trên máy.
+    <value>Thao tác này sẽ gỡ Sillystrap khỏi máy tính và tự động thiết lập lại trình khởi chạy mặc định của Roblox nếu trình này vẫn còn trên máy.
 
 Nếu bạn định gỡ hoặc cài đặt lại vì gặp sự cố với Roblox, hãy đọc [trang trợ giúp này]({0}) trước.
 
-Trình gỡ cài đặt có thể không xóa hết các tệp. Bạn có thể cần tự xóa các tệp còn lại trong thư mục cài đặt Silistrap.
+Trình gỡ cài đặt có thể không xóa hết các tệp. Bạn có thể cần tự xóa các tệp còn lại trong thư mục cài đặt Sillystrap.
 
-Silistrap đã được cài đặt tại "{1}".</value>
+Sillystrap đã được cài đặt tại "{1}".</value>
   </data>
   <data name="Uninstaller.KeepData.Label" xml:space="preserve">
     <value>Giữ lại cài đặt và các bản sửa đổi của tôi</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Các mục này sẽ được giữ trong thư mục cài đặt Silistrap và tự động khôi phục khi bạn cài đặt lại.</value>
+    <value>Các mục này sẽ được giữ trong thư mục cài đặt Sillystrap và tự động khôi phục khi bạn cài đặt lại.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Gỡ cài đặt</value>
@@ -880,10 +880,10 @@ Silistrap đã được cài đặt tại "{1}".</value>
     <value>Xem hướng dẫn khắc phục sự cố</value>
   </data>
   <data name="Bootstrapper.WebView2NotFound" xml:space="preserve">
-    <value>Không thể cài đặt WebView2. Bạn vẫn có thể mở Roblox nhưng một số tính năng có thể không hoạt động. Silistrap sẽ thử lại vào lần mở sau.</value>
+    <value>Không thể cài đặt WebView2. Bạn vẫn có thể mở Roblox nhưng một số tính năng có thể không hoạt động. Sillystrap sẽ thử lại vào lần mở sau.</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Silistrap không thể tạo lối tắt trên màn hình nền và trong trình đơn Bắt đầu. Hãy thử tạo lại sau trong phần cài đặt.</value>
+    <value>Sillystrap không thể tạo lối tắt trên màn hình nền và trong trình đơn Bắt đầu. Hãy thử tạo lại sau trong phần cài đặt.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
     <value>Trước tiên, hãy xem [hướng dẫn của Bloxstrap]({0}) để biết sự cố này đã có cách khắc phục chưa.
@@ -891,7 +891,7 @@ Silistrap đã được cài đặt tại "{1}".</value>
 Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo lỗi trên GitHub của Bloxstrap vì đây là phiên bản không chính thức.</value>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Chọn cách mở nhanh Silistrap.</value>
+    <value>Chọn cách mở nhanh Sillystrap.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Chung</value>
@@ -938,7 +938,7 @@ Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo l
   <data name="Dialog.PlayerError.HelpInformation" xml:space="preserve">
     <value>Để tìm hiểu nguyên nhân và cách khắc phục, hãy đọc [bài viết trợ giúp này]({0}).
 
-Hãy kiểm tra xem Roblox có chạy được với [trình khởi chạy gốc]({1}) không. Nếu không, sự cố không phải do Silistrap. Nếu có, hãy xem bài viết trợ giúp.</value>
+Hãy kiểm tra xem Roblox có chạy được với [trình khởi chạy gốc]({1}) không. Nếu không, sự cố không phải do Sillystrap. Nếu có, hãy xem bài viết trợ giúp.</value>
   </data>
   <data name="Common.NetworkError" xml:space="preserve">
     <value>Không thể tải dữ liệu do lỗi mạng.</value>
@@ -957,7 +957,7 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
     <value>Không thể tải cài đặt của bạn. Các cài đặt đã được đặt lại về mặc định.</value>
   </data>
   <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>Không tải được các tùy chọn nâng cao. Silistrap đã khôi phục giá trị mặc định.</value>
+    <value>Không tải được các tùy chọn nâng cao. Sillystrap đã khôi phục giá trị mặc định.</value>
   </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
     <value>Lịch sử chơi</value>
@@ -978,10 +978,10 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
     <value>Vui lòng thử lại sau.</value>
   </data>
   <data name="Dialog.Connectivity.RobloxUpgradeSkip" xml:space="preserve">
-    <value>Trong lần mở này, Silistrap sẽ không kiểm tra bản cập nhật Roblox hay áp dụng các thay đổi cho bản sửa đổi.</value>
+    <value>Trong lần mở này, Sillystrap sẽ không kiểm tra bản cập nhật Roblox hay áp dụng các thay đổi cho bản sửa đổi.</value>
   </data>
   <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
-    <value>Silistrap không thể tiếp tục vì Roblox cần được cài đặt hoặc cập nhật.</value>
+    <value>Sillystrap không thể tiếp tục vì Roblox cần được cài đặt hoặc cập nhật.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Không có sẵn</value>
@@ -993,7 +993,7 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
     <value>Điều chỉnh các thông số ứng dụng như cách thay đổi tỷ lệ theo DPI và [tối ưu hóa toàn màn hình]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox chưa được cài đặt. Hãy mở Roblox bằng Silistrap ít nhất một lần trước khi dùng tùy chọn này.</value>
+    <value>Roblox chưa được cài đặt. Hãy mở Roblox bằng Sillystrap ít nhất một lần trước khi dùng tùy chọn này.</value>
   </data>
   <data name="Bootstrapper.JsonManagerSaveFailed" xml:space="preserve">
     <value>Không thể lưu {0}: {1}</value>
@@ -1007,10 +1007,10 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
     <value>Trích xuất biểu tượng Roblox vào thư mục</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Cho phép bạn dùng bộ biểu tượng Roblox của Silistrap cho các lối tắt. [Xem hướng dẫn.]({0})</value>
+    <value>Cho phép bạn dùng bộ biểu tượng Roblox của Sillystrap cho các lối tắt. [Xem hướng dẫn.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Silistrap không thể ghi vào cơ sở dữ liệu cài đặt của Windows. Có thể phần mềm diệt vi-rút đang gây trở ngại. Hãy kiểm tra xem có gì đang hạn chế hoạt động của Silistrap không.</value>
+    <value>Sillystrap không thể ghi vào cơ sở dữ liệu cài đặt của Windows. Có thể phần mềm diệt vi-rút đang gây trở ngại. Hãy kiểm tra xem có gì đang hạn chế hoạt động của Sillystrap không.</value>
   </data>
   <data name="About.Supporters.Monthly" xml:space="preserve">
     <value>Hằng tháng</value>
@@ -1033,12 +1033,12 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
   <data name="Menu.TestMode.Prompt" xml:space="preserve">
     <value>Chế độ thử nghiệm giúp bạn xem các cài đặt ảnh hưởng đến Roblox như thế nào.
 
-Khi bật chế độ này, Silistrap sẽ tự động mở Roblox sau khi bạn đóng phần Cài đặt và mở lại phần Cài đặt sau khi bạn đóng Roblox. Chu trình này sẽ lặp lại cho đến khi bạn tắt chế độ thử nghiệm.
+Khi bật chế độ này, Sillystrap sẽ tự động mở Roblox sau khi bạn đóng phần Cài đặt và mở lại phần Cài đặt sau khi bạn đóng Roblox. Chu trình này sẽ lặp lại cho đến khi bạn tắt chế độ thử nghiệm.
 
 Bạn có muốn bật chế độ thử nghiệm không?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
-    <value>Silistrap sử dụng các bản dịch do cộng đồng đóng góp cho Bloxstrap trên [Crowdin]({0}). Cảm ơn mọi người đã tham gia dịch ứng dụng!</value>
+    <value>Sillystrap sử dụng các bản dịch do cộng đồng đóng góp cho Bloxstrap trên [Crowdin]({0}). Cảm ơn mọi người đã tham gia dịch ứng dụng!</value>
   </data>
   <data name="Paths.Icons" xml:space="preserve">
     <value>Biểu tượng</value>
@@ -1068,9 +1068,9 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
     <value>Tùy chỉnh</value>
   </data>
   <data name="Bootstrapper.FilesInUse" xml:space="preserve">
-    <value>Silistrap đã thử cập nhật Roblox nhưng không thể tiếp tục vì các tệp của Roblox vẫn đang được sử dụng.
+    <value>Sillystrap đã thử cập nhật Roblox nhưng không thể tiếp tục vì các tệp của Roblox vẫn đang được sử dụng.
 
-Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi mở lại Silistrap.</value>
+Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi mở lại Sillystrap.</value>
   </data>
   <data name="FileTypes.ZipArchive" xml:space="preserve">
     <value>Tệp nén ZIP</value>
@@ -1079,13 +1079,13 @@ Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi m�
     <value>Xuất</value>
   </data>
   <data name="Dialog.Connectivity.Preventing" xml:space="preserve">
-    <value>Hãy kiểm tra xem tường lửa có chặn Silistrap không.</value>
+    <value>Hãy kiểm tra xem tường lửa có chặn Sillystrap không.</value>
   </data>
   <data name="Dialog.Connectivity.TimedOut" xml:space="preserve">
     <value>Máy chủ phản hồi quá chậm. Hãy kiểm tra mạng rồi thử lại.</value>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Chọn phiên bản Roblox và cách cập nhật cả Roblox lẫn Silistrap.</value>
+    <value>Chọn phiên bản Roblox và cách cập nhật cả Roblox lẫn Sillystrap.</value>
   </data>
   <data name="Common.Channel" xml:space="preserve">
     <value>Kênh</value>
@@ -1167,7 +1167,7 @@ Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi m�
     <value>Rất tiếc</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
-    <value>Silistrap không còn hỗ trợ Bloxshade.
+    <value>Sillystrap không còn hỗ trợ Bloxshade.
 Để biết thêm thông tin, hãy tham gia máy chủ Discord của Bloxshade.</value>
   </data>
   <data name="Common.Profiles" xml:space="preserve">
@@ -1184,7 +1184,7 @@ Bạn có muốn chuyển sang kênh mặc định ({1}) không?</value>
     <value>Cách xử lý khi tự động đổi kênh</value>
   </data>
   <data name="Menu.Channel.ChangeAction.Description" xml:space="preserve">
-    <value>Roblox hoặc Silistrap có thể yêu cầu đổi kênh ưa thích của bạn.</value>
+    <value>Roblox hoặc Sillystrap có thể yêu cầu đổi kênh ưa thích của bạn.</value>
   </data>
   <data name="Menu.Channel.ChangeAction.Automatic" xml:space="preserve">
     <value>Tự động đổi</value>
@@ -1217,34 +1217,34 @@ Bạn có muốn đổi kênh ưa thích sang {0} không?</value>
     <value>Kênh bạn chọn không tồn tại hoặc là kênh riêng tư</value>
   </data>
   <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
-    <value>Đang tải phiên bản Silistrap mới nhất...</value>
+    <value>Đang tải phiên bản Sillystrap mới nhất...</value>
   </data>
-  <data name="Menu.Silistrap.Description" xml:space="preserve">
-    <value>Tùy chỉnh cách Silistrap hoạt động.</value>
+  <data name="Menu.Sillystrap.Description" xml:space="preserve">
+    <value>Tùy chỉnh cách Sillystrap hoạt động.</value>
   </data>
-  <data name="Menu.Silistrap.Analytics.Title" xml:space="preserve">
-    <value>Cho phép gửi dữ liệu phân tích cho Silistrap</value>
+  <data name="Menu.Sillystrap.Analytics.Title" xml:space="preserve">
+    <value>Cho phép gửi dữ liệu phân tích cho Sillystrap</value>
   </data>
-  <data name="Menu.Silistrap.Analytics.Description" xml:space="preserve">
-    <value>Silistrap gửi dữ liệu ẩn danh. Để biết dữ liệu nào được gửi và vì sao, hãy xem [chính sách quyền riêng tư]({0}) của Silistrap.</value>
+  <data name="Menu.Sillystrap.Analytics.Description" xml:space="preserve">
+    <value>Sillystrap gửi dữ liệu ẩn danh. Để biết dữ liệu nào được gửi và vì sao, hãy xem [chính sách quyền riêng tư]({0}) của Sillystrap.</value>
   </data>
-  <data name="Menu.Silistrap.ExportData.Title" xml:space="preserve">
+  <data name="Menu.Sillystrap.ExportData.Title" xml:space="preserve">
     <value>Xuất dữ liệu chẩn đoán</value>
   </data>
-  <data name="Menu.Silistrap.ExportData.Description" xml:space="preserve">
+  <data name="Menu.Sillystrap.ExportData.Description" xml:space="preserve">
     <value>Thu thập thông tin để bạn có thể tải lên mạng khi cần hỗ trợ khắc phục sự cố.</value>
   </data>
-  <data name="Menu.Silistrap.ExportData.ExportConfig" xml:space="preserve">
-    <value>Cấu hình Silistrap</value>
+  <data name="Menu.Sillystrap.ExportData.ExportConfig" xml:space="preserve">
+    <value>Cấu hình Sillystrap</value>
   </data>
-  <data name="Menu.Silistrap.ExportData.ExportLogs" xml:space="preserve">
-    <value>Tất cả nhật ký Silistrap</value>
+  <data name="Menu.Sillystrap.ExportData.ExportLogs" xml:space="preserve">
+    <value>Tất cả nhật ký Sillystrap</value>
   </data>
   <data name="Menu.Bootstrapper.CleanUp.Title" xml:space="preserve">
     <value>Dọn dẹp</value>
   </data>
   <data name="Menu.Bootstrapper.CleanUp.Description" xml:space="preserve">
-    <value>Silistrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
+    <value>Sillystrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
   </data>
   <data name="Enums.CleanerOptions.Never" xml:space="preserve">
     <value>Không bao giờ</value>
@@ -1289,10 +1289,10 @@ Bạn có muốn đổi kênh ưa thích sang {0} không?</value>
     <value>Các tệp nhật ký cũ sẽ bị xóa.</value>
   </data>
   <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Title" xml:space="preserve">
-    <value>Nhật ký Silistrap</value>
+    <value>Nhật ký Sillystrap</value>
   </data>
   <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Description" xml:space="preserve">
-    <value>Nhật ký Silistrap sẽ bị xóa.</value>
+    <value>Nhật ký Sillystrap sẽ bị xóa.</value>
   </data>
   <data name="Enums.CustomThemeTemplate.Blank" xml:space="preserve">
     <value>Trống</value>
@@ -1476,7 +1476,7 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Tạo mới</value>
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
-    <value>Tùy chỉnh cách Silistrap hoạt động.</value>
+    <value>Tùy chỉnh cách Sillystrap hoạt động.</value>
   </data>
   <data name="Menu.Behaviour.BackgroundUpdates.Title" xml:space="preserve">
     <value>Cập nhật trong nền</value>
@@ -1494,7 +1494,7 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Đã tạm tắt các tùy chọn nâng cao</value>
   </data>
   <data name="Menu.FastFlagsDisabled.Description" xml:space="preserve">
-    <value>Xem thông tin cập nhật trong kho mã Silistrap trên GitHub.</value>
+    <value>Xem thông tin cập nhật trong kho mã Sillystrap trên GitHub.</value>
   </data>
   <data name="Bootstrapper.Status.WaitingForData" xml:space="preserve">
     <value>Đang chờ dữ liệu</value>
@@ -1536,13 +1536,13 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Chọn số khung hình tối đa mỗi giây. Không nên đặt quá 240.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Giới thiệu về Silistrap</value>
+    <value>Giới thiệu về Sillystrap</value>
   </data>
   <data name="Common.GlobalSettings" xml:space="preserve">
     <value>Cài đặt chung</value>
   </data>
   <data name="Menu.GBSEditor.Description" xml:space="preserve">
-    <value>Điều chỉnh cài đặt trong trò chơi từ trình đơn Silistrap.</value>
+    <value>Điều chỉnh cài đặt trong trò chơi từ trình đơn Sillystrap.</value>
   </data>
   <data name="Menu.GBSEditor.UITransparency.Title" xml:space="preserve">
     <value>Độ trong suốt</value>
@@ -1593,10 +1593,10 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Chọn mức đồ họa thay vì để Roblox tự điều chỉnh.</value>
   </data>
   <data name="Menu.Bootstrapper.AllowCookieAccess.Title" xml:space="preserve">
-    <value>Cho phép Silistrap truy cập tài khoản Roblox của bạn</value>
+    <value>Cho phép Sillystrap truy cập tài khoản Roblox của bạn</value>
   </data>
   <data name="Menu.Bootstrapper.AllowCookieAccess.Description" xml:space="preserve">
-    <value>Silistrap sẽ dùng phiên đăng nhập Roblox đã lưu trên máy để gửi yêu cầu thay bạn. [Silistrap sẽ truy cập những gì?]({0})</value>
+    <value>Sillystrap sẽ dùng phiên đăng nhập Roblox đã lưu trên máy để gửi yêu cầu thay bạn. [Sillystrap sẽ truy cập những gì?]({0})</value>
   </data>
   <data name="Common.Timestamp" xml:space="preserve">
     <value>Thời điểm phát hành</value>
@@ -1611,7 +1611,7 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Tự chọn máy chủ gần bạn</value>
   </data>
   <data name="Bootstrapper.Experimental.BetterMatchmaking.Description" xml:space="preserve">
-    <value>Khi bạn vào trò chơi, Silistrap sẽ ưu tiên máy chủ gần bạn nhất.</value>
+    <value>Khi bạn vào trò chơi, Sillystrap sẽ ưu tiên máy chủ gần bạn nhất.</value>
   </data>
   <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Title" xml:space="preserve">
     <value>Chọn máy chủ ngẫu nhiên</value>
@@ -1662,7 +1662,7 @@ Sẽ dùng {1} theo mặc định.</value>
     <value>Cho phép điều khiển cửa sổ</value>
   </data>
   <data name="Menu.Integrations.EnableWindowManipulation.Description" xml:space="preserve">
-    <value>Cho phép Silistrap đổi tiêu đề, biểu tượng và cách hiển thị cửa sổ Roblox.</value>
+    <value>Cho phép Sillystrap đổi tiêu đề, biểu tượng và cách hiển thị cửa sổ Roblox.</value>
   </data>
   <data name="Menu.Integrations.FakeVulkanBorderless.Title" xml:space="preserve">
     <value>Bật chế độ toàn màn hình không viền cho Vulkan</value>
@@ -1789,7 +1789,7 @@ Sẽ dùng {1} theo mặc định.</value>
   </data>
   <data name="CustomTheme.SetupFailed" xml:space="preserve">
     <value>Không thể dùng giao diện tùy chỉnh: {0}
-Silistrap sẽ dùng giao diện mặc định.</value>
+Sillystrap sẽ dùng giao diện mặc định.</value>
   </data>
   <data name="CustomTheme.PreviewFailed" xml:space="preserve">
     <value>Không thể xem trước giao diện: {0}</value>

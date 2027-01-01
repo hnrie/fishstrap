@@ -14,9 +14,9 @@ namespace Bloxstrap
     public partial class App : Application
     {
 #if QA_BUILD
-        public const string ProjectName = "Silistrap-QA";
+        public const string ProjectName = "Sillystrap-QA";
 #else
-        public const string ProjectName = "Silistrap";
+        public const string ProjectName = "Sillystrap";
 #endif
         public const string ProjectOwner = "hnrie";
         public const string ProjectRepository = $"{ProjectOwner}/fishstrap";

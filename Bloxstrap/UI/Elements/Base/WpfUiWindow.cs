@@ -36,8 +36,8 @@ namespace Bloxstrap.UI.Elements.Base
             var dict = new ResourceDictionary { Source = new Uri($"pack://application:,,,/UI/Style/{theme}.xaml") };
             Application.Current.Resources.MergedDictionaries[customThemeIndex] = dict;
 
-            var accent = (Color)dict["SilistrapAccent"];
-            Accent.Apply(accent, (Color)dict["SilistrapAccentPrimary"], accent, (Color)dict["SilistrapAccentHover"]);
+            var accent = (Color)dict["SillystrapAccent"];
+            Accent.Apply(accent, (Color)dict["SillystrapAccentPrimary"], accent, (Color)dict["SillystrapAccentHover"]);
 
 #if QA_BUILD
             this.BorderBrush = System.Windows.Media.Brushes.Red;

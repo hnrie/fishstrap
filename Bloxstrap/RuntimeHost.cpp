@@ -156,7 +156,7 @@ int wmain(int argc, wchar_t** argv)
     auto run = findRuntime(root);
     if (!run)
     {
-        HANDLE mutex = CreateMutexW(nullptr, FALSE, L"Local\\Silistrap-DesktopRuntime");
+        HANDLE mutex = CreateMutexW(nullptr, FALSE, L"Local\\Sillystrap-DesktopRuntime");
         if (!mutex || WaitForSingleObject(mutex, INFINITE) == WAIT_FAILED)
             return ERROR_INSTALL_ALREADY_RUNNING;
 

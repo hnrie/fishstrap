@@ -5,8 +5,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Silistrap Version
-      description: "What version of Silistrap are you using?"
+      label: Sillystrap Version
+      description: "What version of Sillystrap are you using?"
       placeholder: "v2.9.0.0"
     validations:
       required: true
@@ -30,7 +30,7 @@ body:
   - type: textarea
     id: log
     attributes:
-      label: Silistrap Log
-      description: If you're getting a Silistrap Exception error, upload your log file here. Otherwise, just leave it empty.
+      label: Sillystrap Log
+      description: If you're getting a Sillystrap Exception error, upload your log file here. Otherwise, just leave it empty.
       value: "N/A"
       render: text

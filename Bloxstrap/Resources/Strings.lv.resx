@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AutoUpdateFailed" xml:space="preserve">
-    <value>Silistrap nespēja automātiski atjaunoties uz versiju {0}. Lūdzu, atjauniniet to manuāli, lejupielādējot un palaižot to no mājslapas.</value>
+    <value>Sillystrap nespēja automātiski atjaunoties uz versiju {0}. Lūdzu, atjauniniet to manuāli, lejupielādējot un palaižot to no mājslapas.</value>
   </data>
   <data name="Bootstrapper.ConfirmLaunch" xml:space="preserve">
     <value>Roblox šobrīd jau ir palaists, un tas tiks aizvērts, atverot jaunu Roblox logu. Vai jūs esat pārliecināts, ka gribat turpināt palaišanu?</value>
@@ -127,13 +127,13 @@
     <value>Roblox šobrīd varētu nedarboties. Skatiet {0} priekš vairāk informācijas.</value>
   </data>
   <data name="Dialog.Connectivity.BadConnection" xml:space="preserve">
-    <value>Nevarēja izveidot savienojumu, kas norāda, ka interneta savienojums ir nestabils vai ugunsmūrī ir uzstādīta bloķēšana. Ja jūsu interneta savienojums ir labs, lūdzu pārbaudiet, vai jūsu antivīruss nebloķē Silistrap.</value>
+    <value>Nevarēja izveidot savienojumu, kas norāda, ka interneta savienojums ir nestabils vai ugunsmūrī ir uzstādīta bloķēšana. Ja jūsu interneta savienojums ir labs, lūdzu pārbaudiet, vai jūsu antivīruss nebloķē Sillystrap.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Jums vajag vispirms instalēt Silistrap, pirms jūs to atinstalējat.</value>
+    <value>Jums vajag vispirms instalēt Sillystrap, pirms jūs to atinstalējat.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Silistrap nav pieejama pietiekami daudz vieta diskā, lai lejupielādētu un instalētu Roblox. Lūdzu atbrīvojiet vietu diskā un mēģiniet vēlreiz.</value>
+    <value>Sillystrap nav pieejama pietiekami daudz vieta diskā, lai lejupielādētu un instalētu Roblox. Lūdzu atbrīvojiet vietu diskā un mēģiniet vēlreiz.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Uzstāda Roblox modifikācijas...</value>
@@ -169,10 +169,10 @@
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Silistrap veiksmīgi tika atinstalēts</value>
+    <value>Sillystrap veiksmīgi tika atinstalēts</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox šobrīd ir palaists, bet to ir vajadzīgs aizvērt pirms Silistrap atinstalēšanas. Vai jūs vēlaties aizvērt Roblox tagad?</value>
+    <value>Roblox šobrīd ir palaists, bet to ir vajadzīgs aizvērt pirms Sillystrap atinstalēšanas. Vai jūs vēlaties aizvērt Roblox tagad?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox funkcionēšanai ir vajadzīga Windows Media Foundation komponentu izmantošana. Izskatās, ka jums tie nav, visdrīzāk, jo jūs izmantojat N Windows versiju. Lūdzu instalējot tos   un tad atveriet Roblox.</value>
@@ -276,14 +276,14 @@ Spiedied šeit priekš vairāk informācijas</value>
     <value>Savienojuma kļūda</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Silistrap nespēj savienoties ar {0}</value>
+    <value>Sillystrap nespēj savienoties ar {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopēt žurnāla saturu</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Notika izņēmums palaižot Silistrap</value>
+    <value>Notika izņēmums palaižot Sillystrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
     <value>Pārbaudiet [Bloxstrap Vikipēdiju]({0}), lai redzētu vai šai problēmai jau ir atrasts risinājums.
@@ -291,7 +291,7 @@ Spiedied šeit priekš vairāk informācijas</value>
 Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzās ar žurnāla faila kopiju, kas tika izveidota.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Silistrap Izņēmums</value>
+    <value>Sillystrap Izņēmums</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Pielāgots</value>
@@ -306,10 +306,10 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Viltots Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Silistrap (Klasiskais)</value>
+    <value>Sillystrap (Klasiskais)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Silistrap (Stikls)</value>
+    <value>Sillystrap (Stikls)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Vēsturisks (2008 - 2011)</value>
@@ -387,10 +387,10 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Gaišs</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Silistrap ir ticis jaunināts uz v{0}</value>
+    <value>Sillystrap ir ticis jaunināts uz v{0}</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Tā Silistrap versija, ko tu esi atvēris, ir atšķirīga tai versijai, kas tev šobrīd ir instalēta. Vai tu vēlies jaunināt savu pašreiz instalēto versiju?</value>
+    <value>Tā Sillystrap versija, ko tu esi atvēris, ir atšķirīga tai versijai, kas tev šobrīd ir instalēta. Vai tu vēlies jaunināt savu pašreiz instalēto versiju?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>Līdzstrādnieki</value>
@@ -399,7 +399,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Kods</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Šie ir tie cilvēki, kas ir devuši ievērojamu ieguldījumu Silistrap, palīdzot izveidot to tādu, kāds tas ir.</value>
+    <value>Šie ir tie cilvēki, kas ir devuši ievērojamu ieguldījumu Sillystrap, palīdzot izveidot to tādu, kāds tas ir.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Funkciju Idejas</value>
@@ -442,7 +442,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Lūdzu ņemiet vērā, ka visas izmaiņas netiks piemērotas, kamēr jūs neaizvērsiet visus šobrīd atvērtos Roblox logus.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Silistrap jau ir atvērts</value>
+    <value>Sillystrap jau ir atvērts</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Description" xml:space="preserve">
     <value>Tu vari likt tam izskatīties citādāk, retro, vai pat līdzīgu Roblox.</value>
@@ -469,7 +469,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Virsraksts</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Konfigurēt, kā Silistrap būtu jaizskatas.</value>
+    <value>Konfigurēt, kā Sillystrap būtu jaizskatas.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globālā Tēma</value>
@@ -493,10 +493,10 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Izskats</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Silistrap automātiski pārbaudīs un atjauninās sevi, kad Roblox tiek palaists.</value>
+    <value>Sillystrap automātiski pārbaudīs un atjauninās sevi, kad Roblox tiek palaists.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Automātiski jaunināt Silistrap</value>
+    <value>Automātiski jaunināt Sillystrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Nepieļaut esošās spēles aizvēršanu no nejaušas jaunas palaišanas.</value>
@@ -505,7 +505,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu caur [GitHub issue]({1}) līdzā
     <value>Parādīt uzvedni, lai apstiprinātu, kad palaižot jaunu Roblox logu</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Konfigurēt, ko Silistrap darīt, kad Roblox tiek palaists.</value>
+    <value>Konfigurēt, ko Sillystrap darīt, kad Roblox tiek palaists.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox tiks no jauna instalēts nākošajā palaišanas reizē.</value>
@@ -627,10 +627,10 @@ NELIETOJIET to, lai importētu lielus citu personu izveidotus “karogu sarakstu
     <value>Ikonu faili</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Silistrap nevar tikt instalēts šajā vietā. Lūdzu izvēlēties citu vietu, vai izmantojat noklusēja vietu, spiežot atiestatīšanas pogu.</value>
+    <value>Sillystrap nevar tikt instalēts šajā vietā. Lūdzu izvēlēties citu vietu, vai izmantojat noklusēja vietu, spiežot atiestatīšanas pogu.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mape, kurā jūs esat izvēlējies instalēt Silistrap jau kaut kas eksistē un tā NAV tukša. Ir stipri ieteicams Silistrap instalēt savā patstāvīgajā mapē.
+    <value>Mape, kurā jūs esat izvēlējies instalēt Sillystrap jau kaut kas eksistē un tā NAV tukša. Ir stipri ieteicams Sillystrap instalēt savā patstāvīgajā mapē.
 
 Mainīt ir ieteicams uz šo vietu:
 {0}
@@ -643,7 +643,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Jums ir nepieciešams izvēlēties instalēšanas vietu</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Silistrap nav piekļuva rakstīšanai tajā instalēšanas vietā, ko esat izvēlējušies. Lūdzu izvēleties citu vietu.</value>
+    <value>Sillystrap nav piekļuva rakstīšanai tajā instalēšanas vietā, ko esat izvēlējušies. Lūdzu izvēleties citu vietu.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Aktivitātes izsekošana</value>
@@ -694,7 +694,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Neiziet uz darbavirsmas aplikāciju</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ļauj Silistrap noteikt, kuru Roblox spēli jūs spēlējat. Dažām funkcijām šis var būt vajadzīgs.</value>
+    <value>Ļauj Sillystrap noteikt, kuru Roblox spēli jūs spēlējat. Dažām funkcijām šis var būt vajadzīgs.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Iespējot aktivitātes izsekošanu</value>
@@ -785,7 +785,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Iestatījumi saglabāti!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Silistrap Iestatījumi</value>
+    <value>Sillystrap Iestatījumi</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Izvēlieties vēlamo valodu</value>
@@ -815,7 +815,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Lietotāja Interfeiss un Izkārtojums</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ļaut Silistrap pārvaldīt Ātros Karogus</value>
+    <value>Ļaut Sillystrap pārvaldīt Ātros Karogus</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ja jūs šo atspējosiet, nekas kas ir ticis šeit konfigurēts netiks pielietots Roblox.</value>
@@ -842,7 +842,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Līmenis 3 (Augstākais)</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
-    <value>Silistrap nespēj lejupielādēt Roblox</value>
+    <value>Sillystrap nespēj lejupielādēt Roblox</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownloadReason" xml:space="preserve">
     <value>Roblox šobrīd nevar tikt lejupielādēts. Lūdzu izlasiet sekojošo palīdzības lapu priekš vairāk informācijas: {0}</value>
@@ -863,7 +863,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>{0} Ieraksts nav derīgs, jo vērtībai vajag būt skaitlim</value>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Šai palaišanai nebūs žurnāla fails, jo Silistrap nav iespējams rakstīt mapē '{0}'</value>
+    <value>Šai palaišanai nebūs žurnāla fails, jo Sillystrap nav iespējams rakstīt mapē '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Noklusējums</value>
@@ -878,7 +878,7 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>{0} Ieraksts nav derīgs, jo vietas filtrs nav pareizi formatēts.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Silistrap Instalētājs</value>
+    <value>Sillystrap Instalētājs</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Sveicināti</value>
@@ -897,18 +897,18 @@ Izvēloties 'Nē' šis brīdinājums tiks ignorēts un instalēšana tiks turpin
     <value>Nākošais</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Paldies, ka lejupielādējāt Silistrap.
+    <value>Paldies, ka lejupielādējāt Sillystrap.
 
-Vienīgās oficiālās vietnes, no kurām lejupielādēt Silistrap ir {0} un {1}, tāpēc lūdzu pārbaudiet vai jūs ielādējāt Silistrap no oficiāla avota.
+Vienīgās oficiālās vietnes, no kurām lejupielādēt Sillystrap ir {0} un {1}, tāpēc lūdzu pārbaudiet vai jūs ielādējāt Sillystrap no oficiāla avota.
 
-Šis instalēšans process būs ātrs un vienkāršs, un jūs varēsiet konfigurēt jebkuru no Silistrap iestatījumiem pēc instalācijas.</value>
+Šis instalēšans process būs ātrs un vienkāršs, un jūs varēsiet konfigurēt jebkuru no Sillystrap iestatījumiem pēc instalācijas.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
     <value>Lūdzu spiedied uz 'Nākamais', lai turpinātu.</value>
   </data>
   <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>Jūs cenšaties instalēt Silistrap versiju {0}, bet jaunākā versija ir iegūstama {1}. Vai jūs vēlaties to lejupielādēt?</value>
+    <value>Jūs cenšaties instalēt Sillystrap versiju {0}, bet jaunākā versija ir iegūstama {1}. Vai jūs vēlaties to lejupielādēt?</value>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
     <value>Izvēlieties vietu, kur instalēt</value>
@@ -929,16 +929,16 @@ Vienīgās oficiālās vietnes, no kurām lejupielādēt Silistrap ir {0} un {1}
     <value>Sākuma Izvēlnes ikona</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Silistrap ir ticis veiksmīgi instalēts.
+    <value>Sillystrap ir ticis veiksmīgi instalēts.
 
-Roblox vēl nav ticis instalēts, tas notiks, kad jūs to palaidīsiet ar Silistrap pirmo reizi. Bet, pirms jūs to darat, jūs varētu vēlēties konfigurēt Silistrap iestatījumus vispirms.
+Roblox vēl nav ticis instalēts, tas notiks, kad jūs to palaidīsiet ar Sillystrap pirmo reizi. Bet, pirms jūs to darat, jūs varētu vēlēties konfigurēt Sillystrap iestatījumus vispirms.
 
-Neizmantojat "Roblox Player" īsceļu, lai atvērtu Roblox, jo Silistrap nepalaidīsies kopā ar Roblox.
-Ja neredzat Silistrap parādāmies, kad palaižat Roblox no mājaslapas, vienkārši vienreiz palaižat Roblox ar Silistrap no darbavirsmas, lai šo problēmu salabotu.
+Neizmantojat "Roblox Player" īsceļu, lai atvērtu Roblox, jo Sillystrap nepalaidīsies kopā ar Roblox.
+Ja neredzat Sillystrap parādāmies, kad palaižat Roblox no mājaslapas, vienkārši vienreiz palaižat Roblox ar Sillystrap no darbavirsmas, lai šo problēmu salabotu.
 Ko tu vēlies darīt?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Konfigurēt Silistrap iestatījumus</value>
+    <value>Konfigurēt Sillystrap iestatījumus</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Mainīt un izmantot visas funkcijas, kas ir pieejamas</value>
@@ -950,21 +950,21 @@ Ko tu vēlies darīt?</value>
     <value>Jūs tiksiet ielikti darbavirsmas aplikācijā, kad viss būs gatavs</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Atinstalēt Silistrap</value>
+    <value>Atinstalēt Sillystrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Atinstalējot, Silistrap tiks izņemts no jūsu sistēmas, un automātiski rekonfigurēs Roblox uz noklusējuma palaidēju, ja tas vēl ir ielādēts.
+    <value>Atinstalējot, Sillystrap tiks izņemts no jūsu sistēmas, un automātiski rekonfigurēs Roblox uz noklusējuma palaidēju, ja tas vēl ir ielādēts.
 
 Ja jūs atinstalējat vai pārinstalējat, jo jums ir problēms are Roblox, izlasiet [šo palīdzības lapu]({0}) vispirms.
 
-Atinstalēšans process varētu nebūt spējīgs pilnībā visu izdzēst, tāpēc jums vajadzēs manuāli dzēst pāri palikušos failus vietā, kur Silistrap bija instalēts.
-Silistrap tika instalēts "{1}".</value>
+Atinstalēšans process varētu nebūt spējīgs pilnībā visu izdzēst, tāpēc jums vajadzēs manuāli dzēst pāri palikušos failus vietā, kur Sillystrap bija instalēts.
+Sillystrap tika instalēts "{1}".</value>
   </data>
   <data name="Uninstaller.KeepData.Label" xml:space="preserve">
     <value>Paturēt manus iestatījumus un modifikācijas</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Tie atradīsies vietā, kur Silistrap tika instalēts, un automātiski tiks atgriezti, kad atkal instalēsiet Silistrap.</value>
+    <value>Tie atradīsies vietā, kur Sillystrap tika instalēts, un automātiski tiks atgriezti, kad atkal instalēsiet Sillystrap.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Atinstalēt</value>
@@ -985,7 +985,7 @@ Silistrap tika instalēts "{1}".</value>
     <value>Jums šobrīd nav instalēts WebView2 runtime. Dažas Roblox funkcijas nestrādās pareizi bez tā, piemēram, darbavirsmas aplikācija. Vai jūs vēlaties to lejupielādēt tagad?</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Silistrap nespēja izveidot īsceļu priekš Darbavirsmas un Sākuma izvēlnes. Pamēģiniet tos uztaisīt caur iestatījumiem.</value>
+    <value>Sillystrap nespēja izveidot īsceļu priekš Darbavirsmas un Sākuma izvēlnes. Pamēģiniet tos uztaisīt caur iestatījumiem.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
     <value>Pārbaudiet [Bloxstrap Vikipēdija]({0}), lai redzētu vai šai problēmai jau ir risinājums.
@@ -997,7 +997,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu šī fork veidotājiem. NEZIŅOJ
     <value>Šie ir vispārēji īsceļi, kas atver multi-izvēļu izvēlni. Īsceļi priekš specifiskām funkcijām var tikt izveidoti vēlāk iestatījumos.</value>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Konfigurē, kā Silistrap tiek palaists.</value>
+    <value>Konfigurē, kā Sillystrap tiek palaists.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Vispārīgi</value>
@@ -1037,7 +1037,7 @@ Ja nav, tad lūdzu ziņojiet par šo izņēmumu šī fork veidotājiem. NEZIŅOJ
     <value>Jums ir nesaglabātas izmaiņas. Vai esat pārliecināts, ka gribat aizvērt bez saglabāšanas?</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Tā Silistrap versija, kuru esat palaiduši, ir vecāka nekā versija, kas jums jau ir instalēta.
+    <value>Tā Sillystrap versija, kuru esat palaiduši, ir vecāka nekā versija, kas jums jau ir instalēta.
 Var notikt problēmas un jūsu iestatījumi var tikt mainīti. Pārinstalācija ir ieteicama.
 Vai jūs esat drošs, ka vēlaties turpināt?</value>
   </data>
@@ -1052,7 +1052,7 @@ Vai jūs esat drošs, ka vēlaties turpināt?</value>
 
 
 Pārbaudiet vai Roblox strādā ar [oriģinālo palaidēju]({1}).
-Ja nē, tad šī nav Silistrap problēma. Ja jā, tad skatiet palīdzības rakstu.</value>
+Ja nē, tad šī nav Sillystrap problēma. Ja jā, tad skatiet palīdzības rakstu.</value>
   </data>
   <data name="Common.NetworkError" xml:space="preserve">
     <value>Nevarēja ielādet datus, dēļ tīkla kļūdas.</value>
@@ -1095,12 +1095,12 @@ Katrs cilvēks ir sarindots pēc viņu atbalsta.</value>
     <value>Šajā palaišanas reizē, Roblox netiks pārbaudīts priekš atjauninājumiem, un izmaiņas modifikācijām netiks pielietotas.</value>
   </data>
   <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
-    <value>Tāpēc, ka Roblox vajag tikt instalētam vai jauninātam, Silistrap nevar turpināt.</value>
+    <value>Tāpēc, ka Roblox vajag tikt instalētam vai jauninātam, Sillystrap nevar turpināt.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Silistrap jau ir ticis instalēts šajā vietā iepriekš un joprojām te atrodas, bet instalētājs nevar pārrakstīt veco izpildāmo failu.
+    <value>Sillystrap jau ir ticis instalēts šajā vietā iepriekš un joprojām te atrodas, bet instalētājs nevar pārrakstīt veco izpildāmo failu.
 
-Lūdzu manuāli dzēsiet Silistrap.exe no instalēšanas vietas, vai pamēģiniet restartēt datoru, un tad vēlreiz mēģiniet instalēt.</value>
+Lūdzu manuāli dzēsiet Sillystrap.exe no instalēšanas vietas, vai pamēģiniet restartēt datoru, un tad vēlreiz mēģiniet instalēt.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nav pieejams</value>
@@ -1112,7 +1112,7 @@ Lūdzu manuāli dzēsiet Silistrap.exe no instalēšanas vietas, vai pamēģinie
     <value>Konfigurēt aplikācijas parametrus, kā DPI mēroga uzvedība un [pilnekrāna optimizācijas]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox vēl nav ticis instalēts. Lūdzu atveriet Roblox izmantojot Silistrap vismaz vienu reizi, pirms cenšaties izmantot šo opciju.</value>
+    <value>Roblox vēl nav ticis instalēts. Lūdzu atveriet Roblox izmantojot Sillystrap vismaz vienu reizi, pirms cenšaties izmantot šo opciju.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Vai jūs esat drošs, ka vēlaties atcelt instalāciju?</value>
@@ -1129,10 +1129,10 @@ Lūdzu manuāli dzēsiet Silistrap.exe no instalēšanas vietas, vai pamēģinie
     <value>Izvilkt Roblox ikonas uz mapi</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ļauj jums izmantot Silistrap Roblox ikonas priekš jūsu īsceļiem. [Redzēt kā.]({0})</value>
+    <value>Ļauj jums izmantot Sillystrap Roblox ikonas priekš jūsu īsceļiem. [Redzēt kā.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Silistrap nespēj rakstīt iekš Windows Registry. Visticamāk, antivīruss iejaucas un rada problēmas. Lūdzu pārbaudiet, vai nav nekas, kas varētu traucēt Silistrap darbībām.</value>
+    <value>Sillystrap nespēj rakstīt iekš Windows Registry. Visticamāk, antivīruss iejaucas un rada problēmas. Lūdzu pārbaudiet, vai nav nekas, kas varētu traucēt Sillystrap darbībām.</value>
   </data>
   <data name="About.Supporters.Monthly" xml:space="preserve">
     <value>Ikmēneša</value>
@@ -1180,9 +1180,9 @@ Vai jūs vēlaties iespējot testēšanas režīmu?</value>
     <value>Pielāgot</value>
   </data>
   <data name="Bootstrapper.FilesInUse" xml:space="preserve">
-    <value>Silistrap centās jaunināt Roblox, bet nevarēja, jo Roblox faili vēl tiek izmantoti.
+    <value>Sillystrap centās jaunināt Roblox, bet nevarēja, jo Roblox faili vēl tiek izmantoti.
 
-Lūdzu aizveriet jebkuras aplikācijas, kas varētu izmantot Roblox failu un vēlreiz atveriet Silistrap.</value>
+Lūdzu aizveriet jebkuras aplikācijas, kas varētu izmantot Roblox failu un vēlreiz atveriet Sillystrap.</value>
     <comment>This is *not* for when Roblox is still running when trying to upgrade. This applies to files being open (i.e. image assets)</comment>
   </data>
   <data name="FileTypes.ZipArchive" xml:space="preserve">
@@ -1191,13 +1191,13 @@ Lūdzu aizveriet jebkuras aplikācijas, kas varētu izmantot Roblox failu un vē
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Eksportēt</value>
-    <comment>Currently used under the "Silistrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Sillystrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="App.OSDeprecation.Win7_81" xml:space="preserve">
     <value>Roblox vairs neatbalsta Windows 7 vai 8.1. Lai turpinātu spēlēt Roblox, lūdzu atjauniniet Windows uz 10 vai jaunāku.</value>
   </data>
   <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
-    <value>Iegūst jaunāko Silistrap...</value>
+    <value>Iegūst jaunāko Sillystrap...</value>
   </data>
   <data name="Enums.CustomThemeTemplate.Blank" xml:space="preserve">
     <value>Tukšs</value>
@@ -1356,7 +1356,7 @@ Lūdzu aizveriet jebkuras aplikācijas, kas varētu izmantot Roblox failu un vē
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Neizdevās uzstādīt pielāgotu palaišanas ielādētāju: {0}.
 Noklusējums uz {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Silistrap (Classic))</comment>
+    <comment>{0} is the error reason, {1} is the theme name (e.g. Sillystrap (Classic))</comment>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
     <value>Neviena pielāgota tēma nav izvēlēta.</value>
@@ -1411,7 +1411,7 @@ Noklusējums uz {1}.</value>
     <value>Izveidot Jaunu</value>
   </data>
   <data name="Menu.Bloxstrap.Description" xml:space="preserve">
-    <value>Konfigurē opcijas saistītas ar paša Silistrap uzvedību.</value>
+    <value>Konfigurē opcijas saistītas ar paša Sillystrap uzvedību.</value>
   </data>
   <data name="Menu.Behaviour.BackgroundUpdates.Title" xml:space="preserve">
     <value>Fona atjauninājumi</value>
@@ -1427,7 +1427,7 @@ Nav ieteicams, ja tev ir lēns internets. Vismaz 3GB ar brīvu vietu ir nepiecie
     <value>Rediģēt</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Par Silistrap</value>
+    <value>Par Sillystrap</value>
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="Enums.BootstrapperStyle.TwentyFiveDialog" type="System.Resources.ResXNullRef, System.Windows.Forms">
@@ -1470,7 +1470,7 @@ Nav ieteicams, ja tev ir lēns internets. Vismaz 3GB ar brīvu vietu ir nepiecie
     <value>Kadru sekundē limits</value>
   </data>
   <data name="Menu.FastFlags.Presets.HideGuis.Description" xml:space="preserve">
-    <value>Iespējots ar [taustiņu kombinācijām]({0}). Strādā tikai. ja tu esi [Silistrap grupā]({1}).</value>
+    <value>Iespējots ar [taustiņu kombinācijām]({0}). Strādā tikai. ja tu esi [Sillystrap grupā]({1}).</value>
   </data>
   <data name="Menu.FastFlags.Presets.HideGuis.Title" xml:space="preserve">
     <value>Iespējot spēju paslēpt GUI</value>
@@ -1528,11 +1528,11 @@ Nav ieteicams, ja tev ir lēns internets. Vismaz 3GB ar brīvu vietu ir nepiecie
     <value>Savākt informāciju, kas var tikt augšupielādēta tiešsaistē, lai palīdzētu atrisināt problēmu, kas jums ir.</value>
   </data>
   <data name="Menu.Bloxstrap.ExportData.ExportConfig" xml:space="preserve">
-    <value>Silistrap konfigurācija</value>
+    <value>Sillystrap konfigurācija</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
   <data name="Menu.Bloxstrap.ExportData.ExportLogs" xml:space="preserve">
-    <value>Visi Silistrap žurnāli</value>
+    <value>Visi Sillystrap žurnāli</value>
     <comment>Label that appears next to a checkbox</comment>
   </data>
   <data name="Menu.Integrations.StatusDisplay.Title" type="System.Resources.ResXNullRef, System.Windows.Forms">

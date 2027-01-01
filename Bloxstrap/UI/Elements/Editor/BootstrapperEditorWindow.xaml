@@ -33,7 +33,7 @@
             Grid.Row="0"
             Padding="8"
             ForceShutdown="False"
-            Icon="pack://application:,,,/Resources/IconSilistrap.ico"
+            Icon="pack://application:,,,/Resources/IconSillystrap.ico"
             MinimizeToTray="False"
             UseSnapLayout="True" />
 

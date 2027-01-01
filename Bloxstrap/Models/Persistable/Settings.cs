@@ -10,7 +10,7 @@ namespace Bloxstrap.Models.Persistable
 
         // bootstrapper configuration
         public BootstrapperStyle BootstrapperStyle { get; set; } = BootstrapperStyle.FluentAeroDialog;
-        public BootstrapperIcon BootstrapperIcon { get; set; } = BootstrapperIcon.IconSilistrap;
+        public BootstrapperIcon BootstrapperIcon { get; set; } = BootstrapperIcon.IconSillystrap;
         public string BootstrapperTitle { get; set; } = App.ProjectName;
         public string BootstrapperIconCustomLocation { get; set; } = "";
         public RobloxIcon RobloxIcon { get; set; } = RobloxIcon.IconDefault;
@@ -51,7 +51,7 @@ namespace Bloxstrap.Models.Persistable
             "RobloxCache",
             "RobloxStudioCache",
             "RobloxLogs",
-            "SilistrapLogs"
+            "SillystrapLogs"
         };
         public bool EnableWindowManipulation { get; set; } = false;
         public bool FakeBorderlessFullscreen { get; set; } = false;

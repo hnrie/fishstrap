@@ -5,8 +5,8 @@
         private const int MaxFiles = 200;
 
         public static Dictionary<string, string?> Directories = new Dictionary<string, string?> {
-            { "SilistrapLogs", Paths.Logs },
-            { "SilistrapCache", Paths.Downloads },
+            { "SillystrapLogs", Paths.Logs },
+            { "SillystrapCache", Paths.Downloads },
             { "RobloxLogs", Paths.RobloxLogs },
             { "RobloxCache", Paths.RobloxCache },
             { "RobloxStudioCache", Paths.RobloxStudioCache }

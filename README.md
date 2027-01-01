@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="Images/Silistrap.png" width="128" alt="Silistrap crescent and stars" />
+<img src="Images/Sillystrap.png" width="128" alt="Sillystrap crescent and stars" />
 
-# Silistrap
+# Sillystrap
 
 ![][badge-license]
 ![][badge-actions]
@@ -12,30 +12,30 @@
 
 </div>
 
-Silistrap is a custom launcher for Roblox and Roblox Studio based on
+Sillystrap is a custom launcher for Roblox and Roblox Studio based on
 [Fishstrap][fishstrap] and [Bloxstrap][bloxstrap]. It follows your Windows light
 or dark theme and uses a violet palette inspired by the [Silicate logo][logo].
 
-Download `Silistrap.exe` from [GitHub Releases][repo-latest]. If you find a bug,
+Download `Sillystrap.exe` from [GitHub Releases][repo-latest]. If you find a bug,
 [open an issue][repo-new-issue].
 
 > [!NOTE]
-> Silistrap runs on **Windows 10 and above.** For other operating
+> Sillystrap runs on **Windows 10 and above.** For other operating
 > systems, such as Mac OS and various Linux distributions, you can try
 > [AppleBlox][appleblox] and [Sober][sober] respectively.
 
 ## First launch
 
-Open `Silistrap.exe` while connected to the internet. Silistrap installs to
-`%LOCALAPPDATA%\Silistrap`, adds desktop and Start menu shortcuts, registers
+Open `Sillystrap.exe` while connected to the internet. Sillystrap installs to
+`%LOCALAPPDATA%\Sillystrap`, adds desktop and Start menu shortcuts, registers
 Roblox links, then installs and opens the Global Roblox Player. There is no
-setup wizard. Run `Silistrap.exe -nolaunch` to install without opening Roblox.
+setup wizard. Run `Sillystrap.exe -nolaunch` to install without opening Roblox.
 
-Silistrap downloads and verifies missing Microsoft runtimes (.NET 6 Desktop
+Sillystrap downloads and verifies missing Microsoft runtimes (.NET 6 Desktop
 x64 and WebView2), unless you previously declined WebView2. On Windows N it
 also installs the Media Feature Pack through Windows Update. Windows may ask
 for administrator approval. If a restart is required, restart Windows and open
-Silistrap again.
+Sillystrap again.
 
 To publish the single EXE from source, use the pinned .NET SDK and the Visual C++
 x64 build tools with the Windows SDK. Cross-compiling requires

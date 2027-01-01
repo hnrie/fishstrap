@@ -107,7 +107,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to About Silistrap.
+        ///   Looks up a localized string similar to About Sillystrap.
         /// </summary>
         public static string About_Title {
             get {
@@ -116,7 +116,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap includes translations contributed to Bloxstrap on [Crowdin]({0}). Thank you to everyone who helped translate the app!.
+        ///   Looks up a localized string similar to Sillystrap includes translations contributed to Bloxstrap on [Crowdin]({0}). Thank you to everyone who helped translate the app!.
         /// </summary>
         public static string About_Translators_Description {
             get {
@@ -170,7 +170,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap could not update to version {0}. Download and run Silistrap.exe from GitHub Releases to update manually..
+        ///   Looks up a localized string similar to Sillystrap could not update to version {0}. Download and run Sillystrap.exe from GitHub Releases to update manually..
         /// </summary>
         public static string Bootstrapper_AutoUpdateFailed {
             get {
@@ -220,7 +220,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Let Silistrap decide which servers you join. Prioritizes the server with the shortest distance to you..
+        ///   Looks up a localized string similar to Let Sillystrap decide which servers you join. Prioritizes the server with the shortest distance to you..
         /// </summary>
         public static string Bootstrapper_Experimental_BetterMatchmaking_Description {
             get {
@@ -283,7 +283,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap tried to upgrade Roblox but can&apos;t because Roblox&apos;s files are still in use.
+        ///   Looks up a localized string similar to Sillystrap tried to upgrade Roblox but can&apos;t because Roblox&apos;s files are still in use.
         ///
         ///Please close any applications that may be using Roblox&apos;s files, and relaunch..
         /// </summary>
@@ -294,7 +294,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You must first install Silistrap before uninstalling..
+        ///   Looks up a localized string similar to You must first install Sillystrap before uninstalling..
         /// </summary>
         public static string Bootstrapper_FirstRunUninstall {
             get {
@@ -330,7 +330,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap does not have enough disk space to download and install Roblox. Please free up some disk space and try again..
+        ///   Looks up a localized string similar to Sillystrap does not have enough disk space to download and install Roblox. Please free up some disk space and try again..
         /// </summary>
         public static string Bootstrapper_NotEnoughSpace {
             get {
@@ -429,7 +429,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Getting the latest Silistrap....
+        ///   Looks up a localized string similar to Getting the latest Sillystrap....
         /// </summary>
         public static string Bootstrapper_Status_UpgradingBloxstrap {
             get {
@@ -474,7 +474,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap has successfully uninstalled.
+        ///   Looks up a localized string similar to Sillystrap has successfully uninstalled.
         /// </summary>
         public static string Bootstrapper_SuccessfullyUninstalled {
             get {
@@ -483,7 +483,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox is currently running, but must be closed before uninstalling Silistrap. Would you like to close Roblox now?.
+        ///   Looks up a localized string similar to Roblox is currently running, but must be closed before uninstalling Sillystrap. Would you like to close Roblox now?.
         /// </summary>
         public static string Bootstrapper_Uninstall_RobloxRunning {
             get {
@@ -492,7 +492,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to WebView2 could not be installed. Roblox can still start, but some features may not work. Silistrap will try again next time..
+        ///   Looks up a localized string similar to WebView2 could not be installed. Roblox can still start, but some features may not work. Sillystrap will try again next time..
         /// </summary>
         public static string Bootstrapper_WebView2NotFound {
             get {
@@ -870,7 +870,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox has not yet been installed. Please launch Roblox using Silistrap at least once before trying to use this option..
+        ///   Looks up a localized string similar to Roblox has not yet been installed. Please launch Roblox using Sillystrap at least once before trying to use this option..
         /// </summary>
         public static string Common_RobloxNotInstalled {
             get {
@@ -1656,7 +1656,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap no longer supports Bloxshade.
+        ///   Looks up a localized string similar to Sillystrap no longer supports Bloxshade.
         ///For more information join Bloxshade discord server..
         /// </summary>
         public static string Dialog_Bloxshade_Setting {
@@ -1675,7 +1675,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap was unable to create shortcuts for the Desktop and Start menu. Try creating them later through the settings..
+        ///   Looks up a localized string similar to Sillystrap was unable to create shortcuts for the Desktop and Start menu. Try creating them later through the settings..
         /// </summary>
         public static string Dialog_CannotCreateShortcuts {
             get {
@@ -1684,7 +1684,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to A connection could not be made, which likely indicates a poor internet connection or a firewall block. If your connection is fine, please ensure that your antivirus isn&apos;t blocking Silistrap..
+        ///   Looks up a localized string similar to A connection could not be made, which likely indicates a poor internet connection or a firewall block. If your connection is fine, please ensure that your antivirus isn&apos;t blocking Sillystrap..
         /// </summary>
         public static string Dialog_Connectivity_BadConnection {
             get {
@@ -1729,7 +1729,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Because Roblox needs to be installed or upgraded, Silistrap cannot continue..
+        ///   Looks up a localized string similar to Because Roblox needs to be installed or upgraded, Sillystrap cannot continue..
         /// </summary>
         public static string Dialog_Connectivity_RobloxUpgradeNeeded {
             get {
@@ -1774,7 +1774,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap is unable to connect to {0}.
+        ///   Looks up a localized string similar to Sillystrap is unable to connect to {0}.
         /// </summary>
         public static string Dialog_Connectivity_UnableToConnect {
             get {
@@ -1783,7 +1783,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap is unable to download Roblox.
+        ///   Looks up a localized string similar to Sillystrap is unable to download Roblox.
         /// </summary>
         public static string Dialog_Connectivity_UnableToDownload {
             get {
@@ -1810,7 +1810,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to An exception occurred while running Silistrap.
+        ///   Looks up a localized string similar to An exception occurred while running Sillystrap.
         /// </summary>
         public static string Dialog_Exception_Info_1 {
             get {
@@ -1850,7 +1850,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap Exception.
+        ///   Looks up a localized string similar to Sillystrap Exception.
         /// </summary>
         public static string Dialog_Exception_Title {
             get {
@@ -1918,7 +1918,7 @@ namespace Bloxstrap.Resources {
         /// <summary>
         ///   Looks up a localized string similar to For information about why this could be happening and how this can be resolved, please read [this help article]({0}).
         ///
-        ///Check if Roblox works with [the original launcher]({1}). If it doesn&apos;t, then this isn&apos;t a Silistrap issue. If it does, then refer to the help article..
+        ///Check if Roblox works with [the original launcher]({1}). If it doesn&apos;t, then this isn&apos;t a Sillystrap issue. If it does, then refer to the help article..
         /// </summary>
         public static string Dialog_PlayerError_HelpInformation {
             get {
@@ -1927,7 +1927,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap is unable to write to the Windows Registry. An antivirus is likely interfering and causing issues. Please check to make sure there isn&apos;t anything that would restrict Silistrap&apos;s operation..
+        ///   Looks up a localized string similar to Sillystrap is unable to write to the Windows Registry. An antivirus is likely interfering and causing issues. Please check to make sure there isn&apos;t anything that would restrict Sillystrap&apos;s operation..
         /// </summary>
         public static string Dialog_RegistryWriteError {
             get {
@@ -1963,7 +1963,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap (Classic).
+        ///   Looks up a localized string similar to Sillystrap (Classic).
         /// </summary>
         public static string Enums_BootstrapperStyle_ClassicFluentDialog {
             get {
@@ -1981,7 +1981,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap (Glass).
+        ///   Looks up a localized string similar to Sillystrap (Glass).
         /// </summary>
         public static string Enums_BootstrapperStyle_FluentAeroDialog {
             get {
@@ -2449,7 +2449,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No log file will be written for this launch because Silistrap is unable to write to the folder at &apos;{0}&apos;.
+        ///   Looks up a localized string similar to No log file will be written for this launch because Sillystrap is unable to write to the folder at &apos;{0}&apos;.
         /// </summary>
         public static string Logger_NoWriteMode {
             get {
@@ -2476,7 +2476,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Thanks to everyone who contributed to Silistrap and the projects it builds on..
+        ///   Looks up a localized string similar to Thanks to everyone who contributed to Sillystrap and the projects it builds on..
         /// </summary>
         public static string Menu_About_Contributors_Description {
             get {
@@ -2602,7 +2602,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap is already running.
+        ///   Looks up a localized string similar to Sillystrap is already running.
         /// </summary>
         public static string Menu_AlreadyRunning_Title {
             get {
@@ -2755,7 +2755,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure how Silistrap should look..
+        ///   Looks up a localized string similar to Configure how Sillystrap should look..
         /// </summary>
         public static string Menu_Appearance_Description {
             get {
@@ -2890,7 +2890,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap will automatically check and update itself when launching Roblox..
+        ///   Looks up a localized string similar to Sillystrap will automatically check and update itself when launching Roblox..
         /// </summary>
         public static string Menu_Behaviour_AutoUpdate_Description {
             get {
@@ -2899,7 +2899,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Automatically update Silistrap.
+        ///   Looks up a localized string similar to Automatically update Sillystrap.
         /// </summary>
         public static string Menu_Behaviour_AutoUpdate_Title {
             get {
@@ -2953,7 +2953,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure what Silistrap should do when launching Roblox..
+        ///   Looks up a localized string similar to Configure what Sillystrap should do when launching Roblox..
         /// </summary>
         public static string Menu_Behaviour_Description {
             get {
@@ -3007,7 +3007,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure options related to Silistrap&apos;s behaviour itself..
+        ///   Looks up a localized string similar to Configure options related to Sillystrap&apos;s behaviour itself..
         /// </summary>
         public static string Menu_Bloxstrap_Description {
             get {
@@ -3016,7 +3016,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Provide access to Roblox APIs using your authentication cookie. [What will Silistrap access?]({0}).
+        ///   Looks up a localized string similar to Provide access to Roblox APIs using your authentication cookie. [What will Sillystrap access?]({0}).
         /// </summary>
         public static string Menu_Bootstrapper_AllowCookieAccess_Description {
             get {
@@ -3025,7 +3025,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allow Silistrap to access your Roblox account.
+        ///   Looks up a localized string similar to Allow Sillystrap to access your Roblox account.
         /// </summary>
         public static string Menu_Bootstrapper_AllowCookieAccess_Title {
             get {
@@ -3070,7 +3070,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap logs will be deleted..
+        ///   Looks up a localized string similar to Sillystrap logs will be deleted..
         /// </summary>
         public static string Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Description {
             get {
@@ -3079,7 +3079,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap logs.
+        ///   Looks up a localized string similar to Sillystrap logs.
         /// </summary>
         public static string Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Title {
             get {
@@ -3124,7 +3124,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap will remove old data to save on space.
+        ///   Looks up a localized string similar to Sillystrap will remove old data to save on space.
         /// </summary>
         public static string Menu_Bootstrapper_CleanUp_Description {
             get {
@@ -3151,7 +3151,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox or Silistrap may try to change your preferred channel..
+        ///   Looks up a localized string similar to Roblox or Sillystrap may try to change your preferred channel..
         /// </summary>
         public static string Menu_Channel_ChangeAction_Description {
             get {
@@ -3187,7 +3187,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Change deployment and installation settings for Roblox &amp; Silistrap..
+        ///   Looks up a localized string similar to Change deployment and installation settings for Roblox &amp; Sillystrap..
         /// </summary>
         public static string Menu_Channel_Description {
             get {
@@ -3232,7 +3232,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Force Silistrap to download version from specific hash. Please do not change if you have no idea what this does..
+        ///   Looks up a localized string similar to Force Sillystrap to download version from specific hash. Please do not change if you have no idea what this does..
         /// </summary>
         public static string Menu_Channel_VersionHash_Desription {
             get {
@@ -3584,7 +3584,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allow Silistrap to manage Fast Flags.
+        ///   Looks up a localized string similar to Allow Sillystrap to manage Fast Flags.
         /// </summary>
         public static string Menu_FastFlags_ManagerEnabled_Title {
             get {
@@ -3728,7 +3728,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Check the Silistrap repository on GitHub for updates..
+        ///   Looks up a localized string similar to Check the Sillystrap repository on GitHub for updates..
         /// </summary>
         public static string Menu_FastFlagsDisabled_Description {
             get {
@@ -3746,65 +3746,65 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to It&apos;s anonymous and nothing evil, promise. For insight on what Silistrap collects and why, see Silistrap&apos;s [privacy policy]({0})..
+        ///   Looks up a localized string similar to It&apos;s anonymous and nothing evil, promise. For insight on what Sillystrap collects and why, see Sillystrap&apos;s [privacy policy]({0})..
         /// </summary>
-        public static string Menu_Silistrap_Analytics_Description {
+        public static string Menu_Sillystrap_Analytics_Description {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.Analytics.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.Analytics.Description", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Enable sending of analytics to Silistrap.
+        ///   Looks up a localized string similar to Enable sending of analytics to Sillystrap.
         /// </summary>
-        public static string Menu_Silistrap_Analytics_Title {
+        public static string Menu_Sillystrap_Analytics_Title {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.Analytics.Title", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.Analytics.Title", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure options related to Silistrap&apos;s behaviour itself..
+        ///   Looks up a localized string similar to Configure options related to Sillystrap&apos;s behaviour itself..
         /// </summary>
-        public static string Menu_Silistrap_Description {
+        public static string Menu_Sillystrap_Description {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.Description", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Gather information that can be uploaded online to troubleshoot a problem you&apos;re having..
         /// </summary>
-        public static string Menu_Silistrap_ExportData_Description {
+        public static string Menu_Sillystrap_ExportData_Description {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.ExportData.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.ExportData.Description", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap configuration.
+        ///   Looks up a localized string similar to Sillystrap configuration.
         /// </summary>
-        public static string Menu_Silistrap_ExportData_ExportConfig {
+        public static string Menu_Sillystrap_ExportData_ExportConfig {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.ExportData.ExportConfig", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.ExportData.ExportConfig", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to All Silistrap logs.
+        ///   Looks up a localized string similar to All Sillystrap logs.
         /// </summary>
-        public static string Menu_Silistrap_ExportData_ExportLogs {
+        public static string Menu_Sillystrap_ExportData_ExportLogs {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.ExportData.ExportLogs", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.ExportData.ExportLogs", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Export diagnostic data.
         /// </summary>
-        public static string Menu_Silistrap_ExportData_Title {
+        public static string Menu_Sillystrap_ExportData_Title {
             get {
-                return ResourceManager.GetString("Menu.Silistrap.ExportData.Title", resourceCulture);
+                return ResourceManager.GetString("Menu.Sillystrap.ExportData.Title", resourceCulture);
             }
         }
         
@@ -3827,7 +3827,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Set in-game settings from Silistrap menu..
+        ///   Looks up a localized string similar to Set in-game settings from Sillystrap menu..
         /// </summary>
         public static string Menu_GBSEditor_Description {
             get {
@@ -4106,7 +4106,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows for Silistrap to detect what Roblox game you&apos;re playing. Certain features may require this..
+        ///   Looks up a localized string similar to Allows for Sillystrap to detect what Roblox game you&apos;re playing. Certain features may require this..
         /// </summary>
         public static string Menu_Integrations_EnableActivityTracking_Description {
             get {
@@ -4142,7 +4142,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows Silistrap to access Roblox&apos;s window handle allowing for better customization and features..
+        ///   Looks up a localized string similar to Allows Sillystrap to access Roblox&apos;s window handle allowing for better customization and features..
         /// </summary>
         public static string Menu_Integrations_EnableWindowManipulation_Description {
             get {
@@ -4628,7 +4628,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure how Silistrap can be readily launched..
+        ///   Looks up a localized string similar to Configure how Sillystrap can be readily launched..
         /// </summary>
         public static string Menu_Shortcuts_Description {
             get {
@@ -4637,7 +4637,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows you to use Silistrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
+        ///   Looks up a localized string similar to Allows you to use Sillystrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
         /// </summary>
         public static string Menu_Shortcuts_ExtractIcons_Description {
             get {
@@ -4713,7 +4713,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Silistrap Settings.
+        ///   Looks up a localized string similar to Sillystrap Settings.
         /// </summary>
         public static string Menu_Title {
             get {
@@ -4740,7 +4740,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to They&apos;ll be kept where Silistrap was installed, and will automatically be restored on a reinstall..
+        ///   Looks up a localized string similar to They&apos;ll be kept where Sillystrap was installed, and will automatically be restored on a reinstall..
         /// </summary>
         public static string Uninstaller_KeepData_Description {
             get {
@@ -4758,13 +4758,13 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Uninstalling will remove Silistrap from your system, and automatically reconfigure the default Roblox launcher if it&apos;s still installed.
+        ///   Looks up a localized string similar to Uninstalling will remove Sillystrap from your system, and automatically reconfigure the default Roblox launcher if it&apos;s still installed.
         ///
         ///If you&apos;re uninstalling or reinstalling because you are having issues with Roblox, read [this help page]({0}) first.
         ///
-        ///The uninstall process may not be able to fully clean up itself, so you may need to manually clean up leftover files where Silistrap was installed.
+        ///The uninstall process may not be able to fully clean up itself, so you may need to manually clean up leftover files where Sillystrap was installed.
         ///
-        ///Silistrap was installed at &quot;{1}&quot;..
+        ///Sillystrap was installed at &quot;{1}&quot;..
         /// </summary>
         public static string Uninstaller_Text {
             get {
@@ -4773,7 +4773,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Uninstall Silistrap.
+        ///   Looks up a localized string similar to Uninstall Sillystrap.
         /// </summary>
         public static string Uninstaller_Title {
             get {

@@ -27,7 +27,7 @@ jobs:
       run: dotnet build -c Release --no-restore
 
     - name: Test
-      run: dotnet test Silistrap.sln -c Release --no-build
+      run: dotnet test Sillystrap.sln -c Release --no-build
 
     - name: Publish
       run: dotnet publish -p:PublishSingleFile=true -p:CommitHash=$env:GITHUB_SHA "-p:CommitRef=$env:GITHUB_REF_TYPE/$env:GITHUB_REF_NAME" -r win-x64 -c Release --self-contained false .\Bloxstrap\Bloxstrap.csproj
@@ -36,7 +36,7 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         if-no-files-found: error
-        path: .\Bloxstrap\bin\Release\net6.0-windows\win-x64\publish\Silistrap.exe
+        path: .\Bloxstrap\bin\Release\net6.0-windows\win-x64\publish\Sillystrap.exe
         archive: false
 
   release:
@@ -50,18 +50,18 @@ jobs:
       - name: Download artifact
         uses: actions/download-artifact@v8
         #with:
-        #  name: Silistrap (Release) (${{ github.sha }})
+        #  name: Sillystrap (Release) (${{ github.sha }})
         #  path: release
 
       #- name: Rename binaries
-      #  run: mv release/Silistrap.exe Silistrap.exe
+      #  run: mv release/Sillystrap.exe Sillystrap.exe
 
       - name: Create release
         uses: softprops/action-gh-release@v3
         with:
           draft: true
-          files: Silistrap.exe
-          name: Silistrap ${{ github.ref_name }}
+          files: Sillystrap.exe
+          name: Sillystrap ${{ github.ref_name }}
           fail_on_unmatched_files: true
 
   release-test:
@@ -75,16 +75,16 @@ jobs:
       - name: Download artifact
         uses: actions/download-artifact@v8
         #with:
-        #  name: Silistrap (Release) (${{ github.sha }})
+        #  name: Sillystrap (Release) (${{ github.sha }})
         #  path: release
 
       #- name: Rename binaries
-      #  run: mv release/Silistrap.exe Silistrap.exe
+      #  run: mv release/Sillystrap.exe Sillystrap.exe
 
       - name: Create release
         uses: softprops/action-gh-release@v3
         with:
           draft: true
-          files: Silistrap.exe
-          name: Silistrap ${{ github.ref_name }}
+          files: Sillystrap.exe
+          name: Sillystrap ${{ github.ref_name }}
           fail_on_unmatched_files: true

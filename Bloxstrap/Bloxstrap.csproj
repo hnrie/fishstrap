@@ -6,13 +6,13 @@
     <Nullable>enable</Nullable>
     <UseWPF>true</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
-    <ApplicationIcon>Resources\IconSilistrap.ico</ApplicationIcon>
-    <Version>3.3.2</Version>
-    <FileVersion>3.3.2</FileVersion>
+    <ApplicationIcon>Resources\IconSillystrap.ico</ApplicationIcon>
+    <Version>3.3.3</Version>
+    <FileVersion>3.3.3</FileVersion>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <AssemblyName>Silistrap</AssemblyName>
+    <AssemblyName>Sillystrap</AssemblyName>
     <Product>$(AssemblyName)</Product>
     <RootNamespace>Bloxstrap</RootNamespace>
   </PropertyGroup>
