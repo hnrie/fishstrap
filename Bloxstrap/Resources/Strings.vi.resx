@@ -1,0 +1,1800 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Bootstrapper.AutoUpdateFailed" xml:space="preserve">
+    <value>Sillystrap không thể tự động cập nhật lên phiên bản {0}. Hãy tải Sillystrap.exe từ GitHub Releases và chạy để cập nhật thủ công.</value>
+  </data>
+  <data name="Bootstrapper.ConfirmLaunch" xml:space="preserve">
+    <value>Roblox đang chạy. Nếu bạn mở thêm một phiên Roblox, phiên hiện tại sẽ đóng. Bạn có chắc muốn tiếp tục không?</value>
+  </data>
+  <data name="Dialog.Connectivity.RobloxDown" xml:space="preserve">
+    <value>Roblox có thể đang gặp sự cố. Xem {0} để biết thêm thông tin.</value>
+  </data>
+  <data name="Dialog.Connectivity.BadConnection" xml:space="preserve">
+    <value>Không thể kết nối, có thể do mạng Internet yếu hoặc tường lửa chặn kết nối. Nếu mạng vẫn hoạt động tốt, hãy kiểm tra xem phần mềm diệt vi-rút có chặn Sillystrap không.</value>
+  </data>
+  <data name="Dialog.Connectivity.MatchmakingFailed" xml:space="preserve">
+    <value>Lần này, Sillystrap sẽ không tự chọn máy chủ gần bạn.</value>
+  </data>
+  <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
+    <value>Bạn cần cài đặt Sillystrap trước khi có thể gỡ cài đặt.</value>
+  </data>
+  <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
+    <value>Không đủ dung lượng ổ đĩa để Sillystrap tải xuống và cài đặt Roblox. Hãy giải phóng bớt dung lượng rồi thử lại.</value>
+  </data>
+  <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
+    <value>Đang áp dụng các bản sửa đổi cho Roblox...</value>
+  </data>
+  <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
+    <value>Đang thiết lập {product}...</value>
+  </data>
+  <data name="Bootstrapper.Status.Connecting" xml:space="preserve">
+    <value>Đang kết nối với Roblox...</value>
+  </data>
+  <data name="Bootstrapper.Status.Installing" xml:space="preserve">
+    <value>Đang cài đặt {product}...</value>
+  </data>
+  <data name="Bootstrapper.Status.InstallingWebView2" xml:space="preserve">
+    <value>Đang cài đặt WebView2, vui lòng đợi...</value>
+  </data>
+  <data name="Bootstrapper.Status.Starting" xml:space="preserve">
+    <value>Đang khởi động {product}...</value>
+  </data>
+  <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
+    <value>Đang nâng cấp {product}...</value>
+  </data>
+  <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
+    <value>Đang chờ Sillystrap hoàn tất tác vụ khác...</value>
+  </data>
+  <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
+    <value>Nhấn X ở góc trên bên phải để đóng bản xem trước.</value>
+  </data>
+  <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
+    <value>Nhấn Hủy để đóng bản xem trước.</value>
+  </data>
+  <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
+    <value>Đã gỡ cài đặt Sillystrap thành công</value>
+  </data>
+  <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
+    <value>Roblox đang chạy. Bạn cần đóng Roblox trước khi gỡ cài đặt Sillystrap. Bạn có muốn đóng Roblox ngay không?</value>
+  </data>
+  <data name="Common.AddSingle" xml:space="preserve">
+    <value>Thêm một mục</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Duyệt</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Common.Delete" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="Common.DiscordRichPresence" xml:space="preserve">
+    <value>Trạng thái hoạt động trên Discord</value>
+  </data>
+  <data name="Common.Help" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="Common.ImportJson" xml:space="preserve">
+    <value>Nhập JSON</value>
+  </data>
+  <data name="Common.OpenLogFile" xml:space="preserve">
+    <value>Mở tệp nhật ký</value>
+  </data>
+  <data name="Common.Miscellaneous" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="Common.Name" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="Common.New" xml:space="preserve">
+    <value>Mới</value>
+  </data>
+  <data name="Common.No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="Common.OK" xml:space="preserve">
+    <value>Đồng ý</value>
+  </data>
+  <data name="Common.Presets" xml:space="preserve">
+    <value>Thiết lập sẵn</value>
+  </data>
+  <data name="Common.Reset" xml:space="preserve">
+    <value>Đặt lại</value>
+  </data>
+  <data name="Common.Value" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="Common.Warning" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="Common.Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="ContextMenu.CloseRoblox" xml:space="preserve">
+    <value>Đóng Roblox</value>
+  </data>
+  <data name="ContextMenu.CloseRobloxMessage" xml:space="preserve">
+    <value>Bạn có chắc muốn đóng Roblox không? Roblox sẽ đóng ngay và bạn có thể mất dữ liệu chưa lưu.</value>
+  </data>
+  <data name="ContextMenu.CopyDeeplinkInvite" xml:space="preserve">
+    <value>Sao chép liên kết mời trực tiếp</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.CopyInstanceId" xml:space="preserve">
+    <value>Sao chép mã phiên chơi</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.InstanceId" xml:space="preserve">
+    <value>Mã phiên chơi</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Location" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Uptime" xml:space="preserve">
+    <value>Thời gian hoạt động</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Notification.Text" xml:space="preserve">
+    <value>Vị trí: {0}
+Nhấp để biết thêm thông tin</value>
+  </data>
+  <data name="ContextMenu.ServerDetails.Notification.Text" xml:space="preserve">
+    <value>Vị trí: {0}
+Thời gian hoạt động: {1}</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Notification.Title.Public" xml:space="preserve">
+    <value>Đã kết nối với máy chủ công khai</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Title" xml:space="preserve">
+    <value>Thông tin máy chủ</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Type" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
+    <value>Thêm tùy chọn nâng cao</value>
+  </data>
+  <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
+    <value>Thông tin thêm:</value>
+  </data>
+  <data name="Dialog.Connectivity.Title" xml:space="preserve">
+    <value>Lỗi kết nối</value>
+  </data>
+  <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
+    <value>Sillystrap không thể kết nối với {0}</value>
+  </data>
+  <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
+    <value>Sao chép nội dung nhật ký</value>
+  </data>
+  <data name="Dialog.Exception.Info.1" xml:space="preserve">
+    <value>Sillystrap gặp lỗi khi đang chạy.</value>
+  </data>
+  <data name="Dialog.Exception.Info.2" xml:space="preserve">
+    <value>Trước tiên, hãy xem [hướng dẫn của Bloxstrap]({0}) để biết sự cố này đã có cách khắc phục chưa.
+
+Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp nhật ký vừa tạo.</value>
+  </data>
+  <data name="Dialog.Exception.Title" xml:space="preserve">
+    <value>Lỗi Sillystrap</value>
+  </data>
+  <data name="Common.Custom" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
+  <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
+    <value>Đầu năm 2015</value>
+  </data>
+  <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
+    <value>Cuối năm 2015</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
+    <value>Mô phỏng Byfron (2023)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
+    <value>Sillystrap (Cổ điển)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
+    <value>Sillystrap (Kính)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
+    <value>Cổ điển (2008 - 2011)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.LegacyDialog2011" xml:space="preserve">
+    <value>Cổ điển (2011 - 2014)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.ProgressDialog" xml:space="preserve">
+    <value>Roblox (2014~2025)</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
+    <value>Vista (2008 - 2011)</value>
+  </data>
+  <data name="Enums.CursorType.From2006" xml:space="preserve">
+    <value>2006 (Hoạt hình)</value>
+  </data>
+  <data name="Enums.CursorType.From2013" xml:space="preserve">
+    <value>2013 (Góc cạnh)</value>
+  </data>
+  <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
+    <value>Catmoji</value>
+  </data>
+  <data name="Enums.EmojiType.Default" xml:space="preserve">
+    <value>Mặc định (Twemoji)</value>
+  </data>
+  <data name="Enums.EmojiType.Windows10" xml:space="preserve">
+    <value>Windows 10</value>
+  </data>
+  <data name="Enums.EmojiType.Windows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="Enums.EmojiType.Windows8" xml:space="preserve">
+    <value>Windows 8</value>
+  </data>
+  <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
+    <value>2015 (V1)</value>
+  </data>
+  <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
+    <value>2020 (V2)</value>
+  </data>
+  <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
+    <value>2023 (V4)</value>
+  </data>
+  <data name="Enums.FlagPresets.LightingMode.Default" xml:space="preserve">
+    <value>Do trò chơi chọn</value>
+  </data>
+  <data name="Enums.FlagPresets.LightingMode.Future" xml:space="preserve">
+    <value>Ánh sáng hiện đại (giai đoạn 3)</value>
+  </data>
+  <data name="Enums.FlagPresets.LightingMode.ShadowMap" xml:space="preserve">
+    <value>Đổ bóng (giai đoạn 2)</value>
+  </data>
+  <data name="Enums.FlagPresets.LightingMode.Voxel" xml:space="preserve">
+    <value>Ánh sáng theo khối (giai đoạn 1)</value>
+  </data>
+  <data name="Enums.FlagPresets.RenderingMode.D3D10" xml:space="preserve">
+    <value>Direct3D 10</value>
+  </data>
+  <data name="Enums.FlagPresets.RenderingMode.D3D11" xml:space="preserve">
+    <value>Direct3D 11</value>
+  </data>
+  <data name="Enums.ServerType.Private" xml:space="preserve">
+    <value>Máy chủ riêng</value>
+  </data>
+  <data name="Enums.ServerType.Public" xml:space="preserve">
+    <value>Máy chủ công khai</value>
+  </data>
+  <data name="Enums.ServerType.Reserved" xml:space="preserve">
+    <value>Máy chủ dành riêng</value>
+  </data>
+  <data name="Enums.Theme.Dark" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="Enums.Theme.Light" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="Menu.About.Contributors" xml:space="preserve">
+    <value>Người đóng góp</value>
+  </data>
+  <data name="Menu.About.Contributors.Code" xml:space="preserve">
+    <value>Mã nguồn</value>
+  </data>
+  <data name="Menu.About.Contributors.Description" xml:space="preserve">
+    <value>Cảm ơn mọi người đã đóng góp cho Sillystrap và các dự án nền tảng.</value>
+  </data>
+  <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
+    <value>Ý tưởng tính năng</value>
+  </data>
+  <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
+    <value>Đặc biệt cảm ơn</value>
+  </data>
+  <data name="Menu.About.Description" xml:space="preserve">
+    <value>Một nhánh phát triển từ Bloxstrap.</value>
+  </data>
+  <data name="Menu.About.GithubRepository" xml:space="preserve">
+    <value>Kho mã nguồn GitHub</value>
+  </data>
+  <data name="Menu.About.HelpInformation" xml:space="preserve">
+    <value>Trợ giúp và thông tin</value>
+  </data>
+  <data name="Menu.About.Licenses" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
+  <data name="Menu.About.Licenses.BSD2" xml:space="preserve">
+    <value>Giấy phép BSD 2 điều khoản</value>
+  </data>
+  <data name="Menu.About.Licenses.MIT" xml:space="preserve">
+    <value>Giấy phép MIT</value>
+  </data>
+  <data name="Menu.About.ReportIssue" xml:space="preserve">
+    <value>Báo sự cố</value>
+  </data>
+  <data name="Menu.About.Title" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="Menu.About.Version" xml:space="preserve">
+    <value>Phiên bản {0}</value>
+  </data>
+  <data name="Menu.AllFiles" xml:space="preserve">
+    <value>Tất cả các tệp</value>
+  </data>
+  <data name="Menu.AlreadyRunning.Caption" xml:space="preserve">
+    <value>Một số thay đổi chỉ có hiệu lực sau khi bạn đóng tất cả các phiên Roblox đang mở.</value>
+  </data>
+  <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
+    <value>Sillystrap đang chạy</value>
+  </data>
+  <data name="Menu.Appearance.Bootstrapper.Description" xml:space="preserve">
+    <value>Bạn có thể chọn giao diện độc đáo, cổ điển hoặc giống hệt Roblox.</value>
+  </data>
+  <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
+    <value>Trình khởi chạy</value>
+  </data>
+  <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
+    <value>Điều chỉnh các tùy chọn khác.</value>
+  </data>
+  <data name="Menu.Appearance.Customisation.Title" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
+  <data name="Menu.Appearance.CustomisationIcon.Description" xml:space="preserve">
+    <value>Bạn phải dùng tệp .ico chứa nhiều kích thước từ 16px đến 128px. Chọn 'Tùy chỉnh' trong mục Biểu tượng để dùng tệp này.</value>
+  </data>
+  <data name="Menu.Appearance.CustomisationIcon.Title" xml:space="preserve">
+    <value>Biểu tượng tùy chỉnh</value>
+  </data>
+  <data name="Menu.Appearance.CustomisationTitle.Description" xml:space="preserve">
+    <value>Văn bản hiển thị trên thanh tiêu đề của trình khởi chạy.</value>
+  </data>
+  <data name="Menu.Appearance.CustomisationTitle.Title" xml:space="preserve">
+    <value>Tiêu đề trình khởi chạy</value>
+  </data>
+  <data name="Menu.Appearance.Description" xml:space="preserve">
+    <value>Tùy chỉnh giao diện Sillystrap.</value>
+  </data>
+  <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
+    <value>Chủ đề chung</value>
+  </data>
+  <data name="Menu.Appearance.Icon.Description" xml:space="preserve">
+    <value>Chọn biểu tượng cho trình khởi chạy.</value>
+  </data>
+  <data name="Menu.Appearance.Icon.Title" xml:space="preserve">
+    <value>Biểu tượng trình khởi chạy</value>
+  </data>
+  <data name="Menu.Appearance.Preview" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="Menu.Appearance.Style.Description" xml:space="preserve">
+    <value>Chọn kiểu giao diện. Chủ đề tối không áp dụng cho Cổ điển/Vista.</value>
+  </data>
+  <data name="Menu.Appearance.Style.Title" xml:space="preserve">
+    <value>Kiểu giao diện</value>
+  </data>
+  <data name="Menu.Appearance.Title" xml:space="preserve">
+    <value>Giao diện</value>
+  </data>
+  <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
+    <value>Sillystrap sẽ tự động kiểm tra và cài đặt bản cập nhật khi bạn khởi động Roblox.</value>
+  </data>
+  <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
+    <value>Tự động cập nhật Sillystrap</value>
+  </data>
+  <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
+    <value>Tránh đóng trò chơi hiện tại khi bạn vô tình mở trò chơi khác.</value>
+  </data>
+  <data name="Menu.Behaviour.ConfirmLaunches.Title" xml:space="preserve">
+    <value>Hỏi trước khi mở thêm cửa sổ Roblox</value>
+  </data>
+  <data name="Menu.Behaviour.Description" xml:space="preserve">
+    <value>Thiết lập cách Sillystrap hoạt động khi khởi động Roblox.</value>
+  </data>
+  <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
+    <value>Roblox sẽ được cài đặt lại từ đầu vào lần khởi động tiếp theo.</value>
+  </data>
+  <data name="Menu.Behaviour.ForceRobloxReinstall.Title" xml:space="preserve">
+    <value>Cài lại Roblox từ đầu</value>
+  </data>
+  <data name="Menu.Behaviour.Title" xml:space="preserve">
+    <value>Trình khởi chạy</value>
+  </data>
+  <data name="Menu.FastFlagEditor.AddNew" xml:space="preserve">
+    <value>Thêm mới</value>
+  </data>
+  <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
+    <value>Tên này đã có trong danh sách. Hãy chọn tên khác.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
+    <value>Dùng sai cách có thể khiến trò chơi hoạt động không ổn định hoặc gặp sự cố ngoài ý muốn.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
+    <value>Hãy thận trọng khi sử dụng.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
+    <value>Bạn có muốn thay các giá trị cũ bằng giá trị mới không?
+
+Có {0} tùy chọn trùng tên:
+{1}</value>
+  </data>
+  <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
+    <value>Xóa các mục đã chọn</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
+    <value>Nhấp đúp vào ô bạn muốn sửa.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
+    <value>Xuất JSON</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
+    <value>Mục '{0}' không hợp lệ vì tên chỉ được chứa chữ cái, chữ số và dấu gạch dưới</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
+    <value>Không đọc được nội dung JSON bạn vừa nhập.
+
+Thông tin thêm:
+{0}</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
+    <value>Mục '{0}' không hợp lệ vì tên phải bắt đầu bằng FFlag, DFInt, v.v.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
+    <value>Đã sao chép vào bộ nhớ tạm.</value>
+  </data>
+  <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
+    <value>Có vẻ bạn đang nhập một cấu hình rất lớn. Bạn chỉ nên nhập những cấu hình mà bạn hiểu rõ. KHÔNG dán cấu hình của người khác khi chưa hiểu rõ. Nếu tiếp tục, rất có thể trò chơi sẽ hoạt động không ổn định và có những thay đổi ngoài ý muốn.
+
+Bạn có chắc muốn tiếp tục không?</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
+    <value>Hiện các tùy chọn có sẵn</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
+    <value>Trình chỉnh sửa tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Warning.Back" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Warning.Continue" xml:space="preserve">
+    <value>Tôi hiểu và muốn tiếp tục</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Warning.Header" xml:space="preserve">
+    <value>Chỉnh sai có thể khiến Roblox bị treo</value>
+  </data>
+  <data name="Menu.FastFlagEditor.Warning.Text" xml:space="preserve">
+    <value>Chỉ sửa những mục bạn hiểu rõ. Nếu nhập sai, trò chơi có thể bị treo hoặc một số tính năng có thể ngừng hoạt động.
+
+Đừng dán cả danh sách do người khác chia sẻ để tăng tốc trò chơi. Nếu không chắc từng mục có tác dụng gì, hãy chọn “Quay lại”.</value>
+  </data>
+  <data name="Menu.FastFlags.Description" xml:space="preserve">
+    <value>Thay đổi cách Roblox hiển thị hình ảnh và chạy trò chơi.</value>
+  </data>
+  <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
+    <value>Quản lý tùy chọn nâng cao của bạn. Hãy thận trọng khi sử dụng.</value>
+  </data>
+  <data name="Menu.FastFlags.Help.Description" xml:space="preserve">
+    <value>Tìm hiểu thêm về tùy chọn nâng cao, tác dụng và cách dùng các thiết lập sẵn này.</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
+    <value>Theo mặc định, bạn có thể nhấn Alt+Enter để bật chế độ toàn màn hình độc quyền của Direct3D.</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
+    <value>Khi bạn phóng to chữ và biểu tượng trong Windows, hình ảnh trong Roblox có thể bị mờ.</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
+    <value>Giữ hình ảnh rõ nét khi phóng to màn hình</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
+    <value>Cách hiển thị đồ họa</value>
+  </data>
+  <data name="Menu.FastFlags.Title" xml:space="preserve">
+    <value>Tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.FontFiles" xml:space="preserve">
+    <value>Tệp phông chữ</value>
+  </data>
+  <data name="Menu.IconFiles" xml:space="preserve">
+    <value>Tệp biểu tượng</value>
+  </data>
+  <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
+    <value>Theo dõi hoạt động</value>
+  </data>
+  <data name="Menu.Integrations.AllowActivityJoining.Description" xml:space="preserve">
+    <value>Cho phép bất kỳ ai tham gia trò chơi bạn đang chơi qua hồ sơ Discord của bạn.</value>
+  </data>
+  <data name="Menu.Integrations.AllowActivityJoining.Title" xml:space="preserve">
+    <value>Cho phép người khác chơi cùng</value>
+  </data>
+  <data name="Menu.Integrations.DiscordInvites.Title" xml:space="preserve">
+    <value>Cho phép lời mời qua Discord</value>
+  </data>
+  <data name="Menu.Integrations.DiscordInvites.Description" xml:space="preserve">
+    <value>Cho phép bạn bè chơi cùng bạn qua Discord. Tính năng này hoạt động trên máy chủ công khai và các máy chủ riêng bạn đã tham gia từ trang web.</value>
+  </data>
+  <data name="Dialog.DiscordInvites.JoinRequest" xml:space="preserve">
+    <value>{0} muốn tham gia trò chơi của bạn.</value>
+  </data>
+  <data name="Menu.Integrations.ShowAccountOnProfile.Description" xml:space="preserve">
+    <value>Hiển thị tài khoản Roblox bạn đang dùng để chơi trên hồ sơ Discord của bạn.</value>
+  </data>
+  <data name="Menu.Integrations.ShowAccountOnProfile.Title" xml:space="preserve">
+    <value>Hiện tài khoản Roblox</value>
+  </data>
+  <data name="Menu.Integrations.Custom.AppLocation" xml:space="preserve">
+    <value>Vị trí ứng dụng</value>
+  </data>
+  <data name="Menu.Integrations.Custom.AutoClose" xml:space="preserve">
+    <value>Tự động đóng khi Roblox đóng</value>
+  </data>
+  <data name="Menu.Integrations.Custom.Description" xml:space="preserve">
+    <value>Tại đây, bạn có thể thiết lập để các chương trình khác tự động khởi động cùng Roblox.</value>
+  </data>
+  <data name="Menu.Integrations.Custom.LaunchArgs" xml:space="preserve">
+    <value>Tham số khởi động</value>
+  </data>
+  <data name="Menu.Integrations.Custom.LaunchArgs.Placeholder" xml:space="preserve">
+    <value>Roblox đang chạy!</value>
+  </data>
+  <data name="Menu.Integrations.Custom.NewIntegration" xml:space="preserve">
+    <value>Tích hợp mới</value>
+  </data>
+  <data name="Menu.Integrations.Custom.NoneSelected" xml:space="preserve">
+    <value>Bạn chưa chọn tích hợp nào. Hãy chọn một tích hợp hoặc thêm tích hợp mới</value>
+  </data>
+  <data name="Menu.Integrations.Custom.Title" xml:space="preserve">
+    <value>Tích hợp tùy chỉnh</value>
+  </data>
+  <data name="Menu.Integrations.Description" xml:space="preserve">
+    <value>Thiết lập các tính năng bổ sung để dùng cùng Roblox.</value>
+  </data>
+  <data name="Menu.Integrations.DesktopApp.Description" xml:space="preserve">
+    <value>Khi bạn rời trò chơi, Roblox sẽ đóng hoàn toàn thay vì quay lại ứng dụng. [Một số tính năng sẽ không hoạt động!]({0})</value>
+  </data>
+  <data name="Menu.Integrations.DesktopApp.Title" xml:space="preserve">
+    <value>Không quay lại ứng dụng trên máy tính khi thoát</value>
+  </data>
+  <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
+    <value>Cho phép Sillystrap nhận biết bạn đang chơi trò chơi nào trên Roblox. Một số tính năng có thể cần thông tin này.</value>
+  </data>
+  <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
+    <value>Bật theo dõi hoạt động</value>
+  </data>
+  <data name="Menu.Integrations.RequiresActivityTracking" xml:space="preserve">
+    <value>Để dùng tính năng này, bạn cần bật theo dõi hoạt động, cài đặt và mở ứng dụng Discord trên máy tính. [Tìm hiểu thêm]({0}).</value>
+  </data>
+  <data name="Menu.Integrations.ShowGameActivity.Description" xml:space="preserve">
+    <value>Trò chơi Roblox bạn đang chơi sẽ hiện trên hồ sơ Discord của bạn. [Không hoạt động?]({0})</value>
+  </data>
+  <data name="Menu.Integrations.ShowGameActivity.Title" xml:space="preserve">
+    <value>Hiển thị trò chơi đang chơi</value>
+  </data>
+  <data name="Menu.Integrations.QueryServerLocation.Description" xml:space="preserve">
+    <value>Khi chơi, bạn có thể xem vị trí máy chủ qua [rovalra.com]({0}). Một số thông tin khác về máy chủ có thể được gửi đi.</value>
+  </data>
+  <data name="Menu.Integrations.QueryServerLocation.Title" xml:space="preserve">
+    <value>Tra cứu thông tin máy chủ</value>
+  </data>
+  <data name="Menu.Integrations.Title" xml:space="preserve">
+    <value>Tích hợp</value>
+  </data>
+  <data name="Menu.Mods.Description" xml:space="preserve">
+    <value>Quản lý và áp dụng các bản sửa đổi cho tệp Roblox.</value>
+  </data>
+  <data name="Menu.Mods.Help.Description" xml:space="preserve">
+    <value>Xem hướng dẫn quản lý và tạo bản sửa đổi.</value>
+  </data>
+  <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
+    <value>Chọn phông chữ...</value>
+  </data>
+  <data name="Menu.Mods.Misc.CustomFont.Description" xml:space="preserve">
+    <value>Để đổi cỡ chữ, vào Cài đặt chung rồi chọn Cỡ chữ.</value>
+  </data>
+  <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
+    <value>Tệp bạn chọn có vẻ không phải là tệp phông chữ hợp lệ.</value>
+  </data>
+  <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
+    <value>Gỡ phông chữ đang dùng</value>
+  </data>
+  <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
+    <value>Dùng phông chữ tùy chỉnh</value>
+  </data>
+  <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
+    <value>Quản lý các bản sửa đổi Roblox tùy chỉnh tại đây.</value>
+  </data>
+  <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
+    <value>Mở thư mục chứa bản sửa đổi</value>
+  </data>
+  <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
+    <value>Chọn kiểu biểu tượng cảm xúc cho Roblox.</value>
+  </data>
+  <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
+    <value>Kiểu biểu tượng cảm xúc ưa thích</value>
+  </data>
+  <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
+    <value>Chọn một trong hai kiểu con trỏ chuột cổ điển của Roblox.</value>
+  </data>
+  <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
+    <value>Con trỏ chuột</value>
+  </data>
+  <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
+    <value>Khôi phục hình nền của trình chỉnh sửa nhân vật trong ứng dụng Roblox trước năm 2020.</value>
+  </data>
+  <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
+    <value>Dùng hình nền cũ của trình chỉnh sửa nhân vật</value>
+  </data>
+  <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
+    <value>Mô phỏng gần giống âm thanh nhân vật trước năm 2014.</value>
+  </data>
+  <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
+    <value>Mô phỏng âm thanh nhân vật cũ</value>
+  </data>
+  <data name="Menu.Mods.Title" xml:space="preserve">
+    <value>Bản sửa đổi</value>
+  </data>
+  <data name="Menu.MoreInfo" xml:space="preserve">
+    <value>Nhấp để tìm hiểu thêm về tùy chọn này.</value>
+  </data>
+  <data name="Menu.Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="Menu.SettingsSaved.Message" xml:space="preserve">
+    <value>Các thay đổi sẽ có hiệu lực vào lần tới bạn mở Roblox.</value>
+  </data>
+  <data name="Menu.SettingsSaved.Title" xml:space="preserve">
+    <value>Đã lưu cài đặt!</value>
+  </data>
+  <data name="Menu.Title" xml:space="preserve">
+    <value>Cài đặt Sillystrap</value>
+  </data>
+  <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
+    <value>Ngôn ngữ của Sillystrap</value>
+  </data>
+  <data name="Dialog.LanguageSelector.Subtext" xml:space="preserve">
+    <value>Sillystrap sử dụng tiếng Việt.
+Ngôn ngữ của Roblox do Roblox quản lý.</value>
+  </data>
+  <data name="Menu.Appearance.Language.Title" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="Menu.Appearance.Language.Description" xml:space="preserve">
+    <value>Bạn cần mở lại ứng dụng để các thay đổi có hiệu lực. Ngôn ngữ của Roblox do Roblox quản lý.</value>
+  </data>
+  <data name="Menu.Behaviour.ForceRobloxLanguage.Title" xml:space="preserve">
+    <value>Dùng ngôn ngữ của trò chơi cho ứng dụng Roblox</value>
+  </data>
+  <data name="Menu.Behaviour.ForceRobloxLanguage.Description" xml:space="preserve">
+    <value>Chỉ áp dụng khi mở trò chơi từ trang web Roblox. Tùy chọn này không đổi ngôn ngữ Sillystrap.</value>
+  </data>
+  <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
+    <value>2023 (V4 + giao diện mới)</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
+    <value>Đồ họa</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.UserInterface" xml:space="preserve">
+    <value>Giao diện và bố cục</value>
+  </data>
+  <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
+    <value>Cho phép Sillystrap quản lý tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
+    <value>Nếu bạn tắt tùy chọn này, mọi cài đặt ở đây sẽ không được áp dụng cho Roblox.</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
+    <value>Chất lượng khử răng cưa (MSAA)</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.FullscreenTitlebar.Description" xml:space="preserve">
+    <value>Ngăn thanh này hiện ra khi bạn di chuột lên mép trên màn hình.</value>
+  </data>
+  <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
+    <value>Sillystrap không thể tải Roblox xuống</value>
+  </data>
+  <data name="Dialog.Connectivity.UnableToDownloadReason" xml:space="preserve">
+    <value>Hiện không thể tải Roblox xuống. Vui lòng xem trang trợ giúp sau để biết thêm thông tin: {0}</value>
+  </data>
+  <data name="Common.ImportFromFile" xml:space="preserve">
+    <value>Nhập từ tệp</value>
+  </data>
+  <data name="FileTypes.JSONFiles" xml:space="preserve">
+    <value>Tệp JSON</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
+    <value>Mục '{0}' không hợp lệ vì bạn chỉ được nhập 'True' (bật) hoặc 'False' (tắt)</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
+    <value>Mục '{0}' không hợp lệ vì giá trị phải là một số</value>
+  </data>
+  <data name="Logger.NoWriteMode" xml:space="preserve">
+    <value>Lần khởi chạy này sẽ không có tệp nhật ký vì Sillystrap không thể ghi vào thư mục tại '{0}'</value>
+  </data>
+  <data name="Common.Default" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="Common.Automatic" xml:space="preserve">
+    <value>Tự động</value>
+  </data>
+  <data name="Common.SystemDefault" xml:space="preserve">
+    <value>Mặc định của hệ thống</value>
+  </data>
+  <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
+    <value>Mục '{0}' không hợp lệ vì bộ lọc địa điểm sai định dạng.</value>
+  </data>
+  <data name="Common.Shortcuts" xml:space="preserve">
+    <value>Lối tắt</value>
+  </data>
+  <data name="Common.Shortcuts.Desktop" xml:space="preserve">
+    <value>Biểu tượng trên màn hình nền</value>
+  </data>
+  <data name="Common.Shortcuts.StartMenu" xml:space="preserve">
+    <value>Biểu tượng trong trình đơn Bắt đầu</value>
+  </data>
+  <data name="Uninstaller.Title" xml:space="preserve">
+    <value>Gỡ cài đặt Sillystrap</value>
+  </data>
+  <data name="Uninstaller.Text" xml:space="preserve">
+    <value>Thao tác này sẽ gỡ Sillystrap khỏi máy tính và tự động thiết lập lại trình khởi chạy mặc định của Roblox nếu trình này vẫn còn trên máy.
+
+Nếu bạn định gỡ hoặc cài đặt lại vì gặp sự cố với Roblox, hãy đọc [trang trợ giúp này]({0}) trước.
+
+Trình gỡ cài đặt có thể không xóa hết các tệp. Bạn có thể cần tự xóa các tệp còn lại trong thư mục cài đặt Sillystrap.
+
+Sillystrap đã được cài đặt tại "{1}".</value>
+  </data>
+  <data name="Uninstaller.KeepData.Label" xml:space="preserve">
+    <value>Giữ lại cài đặt và các bản sửa đổi của tôi</value>
+  </data>
+  <data name="Uninstaller.KeepData.Description" xml:space="preserve">
+    <value>Các mục này sẽ được giữ trong thư mục cài đặt Sillystrap và tự động khôi phục khi bạn cài đặt lại.</value>
+  </data>
+  <data name="Uninstaller.Uninstall" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
+    <value>Mở Roblox</value>
+  </data>
+  <data name="LaunchMenu.ConfigureSettings" xml:space="preserve">
+    <value>Tùy chỉnh cài đặt</value>
+  </data>
+  <data name="LaunchMenu.Wiki.Title" xml:space="preserve">
+    <value>Bạn gặp sự cố?</value>
+  </data>
+  <data name="LaunchMenu.Wiki.Description" xml:space="preserve">
+    <value>Xem hướng dẫn khắc phục sự cố</value>
+  </data>
+  <data name="Bootstrapper.WebView2NotFound" xml:space="preserve">
+    <value>Không thể cài đặt WebView2. Bạn vẫn có thể mở Roblox nhưng một số tính năng có thể không hoạt động. Sillystrap sẽ thử lại vào lần mở sau.</value>
+  </data>
+  <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
+    <value>Sillystrap không thể tạo lối tắt trên màn hình nền và trong trình đơn Bắt đầu. Hãy thử tạo lại sau trong phần cài đặt.</value>
+  </data>
+  <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
+    <value>Trước tiên, hãy xem [hướng dẫn của Bloxstrap]({0}) để biết sự cố này đã có cách khắc phục chưa.
+
+Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo lỗi trên GitHub của Bloxstrap vì đây là phiên bản không chính thức.</value>
+  </data>
+  <data name="Menu.Shortcuts.Description" xml:space="preserve">
+    <value>Chọn cách mở nhanh Sillystrap.</value>
+  </data>
+  <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
+    <value>Chung</value>
+  </data>
+  <data name="Menu.Shortcuts.General.Description" xml:space="preserve">
+    <value>Các lối tắt này mở trình đơn với nhiều tùy chọn khởi chạy.</value>
+  </data>
+  <data name="Menu.Shortcuts.Function.Title" xml:space="preserve">
+    <value>Chức năng</value>
+  </data>
+  <data name="Menu.Shortcuts.Function.Description" xml:space="preserve">
+    <value>Tạo lối tắt để truy cập nhanh từng chức năng. Tất cả lối tắt sẽ nằm trên màn hình nền.</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Notification.Title.Private" xml:space="preserve">
+    <value>Đã kết nối với máy chủ riêng</value>
+  </data>
+  <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
+    <value>Đã kết nối với máy chủ dành riêng</value>
+  </data>
+  <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
+    <value>Hiện không thể áp dụng bản sửa đổi biểu tượng cảm xúc.</value>
+  </data>
+  <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
+    <value>Vui lòng chờ cài đặt xong.</value>
+  </data>
+  <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
+    <value>Vui lòng chờ gỡ cài đặt xong.</value>
+  </data>
+  <data name="About.Licenses.Title" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
+  <data name="About.Translators.Title" xml:space="preserve">
+    <value>Người dịch</value>
+  </data>
+  <data name="Menu.UnsavedChanges" xml:space="preserve">
+    <value>Bạn có thay đổi chưa lưu. Bạn có chắc muốn đóng mà không lưu không?</value>
+  </data>
+  <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
+    <value>Không thể mở Roblox.</value>
+  </data>
+  <data name="Dialog.PlayerError.Crash" xml:space="preserve">
+    <value>Roblox đã gặp sự cố và đóng đột ngột.</value>
+  </data>
+  <data name="Dialog.PlayerError.HelpInformation" xml:space="preserve">
+    <value>Để tìm hiểu nguyên nhân và cách khắc phục, hãy đọc [bài viết trợ giúp này]({0}).
+
+Hãy kiểm tra xem Roblox có chạy được với [trình khởi chạy gốc]({1}) không. Nếu không, sự cố không phải do Sillystrap. Nếu có, hãy xem bài viết trợ giúp.</value>
+  </data>
+  <data name="Common.NetworkError" xml:space="preserve">
+    <value>Không thể tải dữ liệu do lỗi mạng.</value>
+  </data>
+  <data name="Common.Loading" xml:space="preserve">
+    <value>Đang tải, vui lòng chờ...</value>
+  </data>
+  <data name="About.Supporters.Title" xml:space="preserve">
+    <value>Người ủng hộ Bloxstrap</value>
+  </data>
+  <data name="About.Supporters.Description" xml:space="preserve">
+    <value>Đây là những người đã ủng hộ Bloxstrap qua Ko-fi. Chân thành cảm ơn tất cả các bạn!
+Danh sách được xếp theo tổng số tiền mỗi người đã cam kết ủng hộ.</value>
+  </data>
+  <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
+    <value>Không thể tải cài đặt của bạn. Các cài đặt đã được đặt lại về mặc định.</value>
+  </data>
+  <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
+    <value>Không tải được các tùy chọn nâng cao. Sillystrap đã khôi phục giá trị mặc định.</value>
+  </data>
+  <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
+    <value>Lịch sử chơi</value>
+  </data>
+  <data name="ContextMenu.GameHistory.Rejoin" xml:space="preserve">
+    <value>Tham gia lại</value>
+  </data>
+  <data name="ActivityWatcher.RichPresenceLoadFailed" xml:space="preserve">
+    <value>Trò chơi hiện tại sẽ không hiện trên trạng thái Discord của bạn vì đã xảy ra lỗi khi tải thông tin trò chơi.</value>
+  </data>
+  <data name="ContextMenu.GameHistory.Description" xml:space="preserve">
+    <value>Lịch sử chơi chỉ được ghi lại trong phiên Roblox hiện tại. Trò chơi sẽ hiện ở đây khi bạn rời trò chơi hoặc dịch chuyển trong trò chơi. Không phải máy chủ nào cũng cho phép bạn tham gia lại.</value>
+  </data>
+  <data name="ActivityWatcher.LocationQueryFailed" xml:space="preserve">
+    <value>Không thể tra cứu vị trí máy chủ. Có thể bạn đang vào các trò chơi liên tiếp quá nhanh.</value>
+  </data>
+  <data name="Dialog.Connectivity.TryAgainLater" xml:space="preserve">
+    <value>Vui lòng thử lại sau.</value>
+  </data>
+  <data name="Dialog.Connectivity.RobloxUpgradeSkip" xml:space="preserve">
+    <value>Trong lần mở này, Sillystrap sẽ không kiểm tra bản cập nhật Roblox hay áp dụng các thay đổi cho bản sửa đổi.</value>
+  </data>
+  <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
+    <value>Sillystrap không thể tiếp tục vì Roblox cần được cài đặt hoặc cập nhật.</value>
+  </data>
+  <data name="Common.NotAvailable" xml:space="preserve">
+    <value>Không có sẵn</value>
+  </data>
+  <data name="Menu.Mods.Misc.CompatibilitySettings.Title" xml:space="preserve">
+    <value>Quản lý cài đặt tương thích</value>
+  </data>
+  <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
+    <value>Điều chỉnh các thông số ứng dụng như cách thay đổi tỷ lệ theo DPI và [tối ưu hóa toàn màn hình]({0}).</value>
+  </data>
+  <data name="Common.RobloxNotInstalled" xml:space="preserve">
+    <value>Roblox chưa được cài đặt. Hãy mở Roblox bằng Sillystrap ít nhất một lần trước khi dùng tùy chọn này.</value>
+  </data>
+  <data name="Bootstrapper.JsonManagerSaveFailed" xml:space="preserve">
+    <value>Không thể lưu {0}: {1}</value>
+  </data>
+  <data name="Dialog.IconLoadFailed" xml:space="preserve">
+    <value>Không thể tải biểu tượng đã chọn cho trình khởi chạy.
+
+{0}</value>
+  </data>
+  <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
+    <value>Trích xuất biểu tượng Roblox vào thư mục</value>
+  </data>
+  <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
+    <value>Cho phép bạn dùng bộ biểu tượng Roblox của Sillystrap cho các lối tắt. [Xem hướng dẫn.]({0})</value>
+  </data>
+  <data name="Dialog.RegistryWriteError" xml:space="preserve">
+    <value>Sillystrap không thể ghi vào cơ sở dữ liệu cài đặt của Windows. Có thể phần mềm diệt vi-rút đang gây trở ngại. Hãy kiểm tra xem có gì đang hạn chế hoạt động của Sillystrap không.</value>
+  </data>
+  <data name="About.Supporters.Monthly" xml:space="preserve">
+    <value>Hằng tháng</value>
+  </data>
+  <data name="About.Supporters.OneOff" xml:space="preserve">
+    <value>Một lần</value>
+  </data>
+  <data name="Common.Analytics" xml:space="preserve">
+    <value>Phân tích dữ liệu</value>
+  </data>
+  <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
+    <value>Đặt lại tất cả về mặc định</value>
+  </data>
+  <data name="Dialog.Exception.Report" xml:space="preserve">
+    <value>Báo lỗi</value>
+  </data>
+  <data name="Menu.TestMode" xml:space="preserve">
+    <value>Chế độ thử nghiệm</value>
+  </data>
+  <data name="Menu.TestMode.Prompt" xml:space="preserve">
+    <value>Chế độ thử nghiệm giúp bạn xem các cài đặt ảnh hưởng đến Roblox như thế nào.
+
+Khi bật chế độ này, Sillystrap sẽ tự động mở Roblox sau khi bạn đóng phần Cài đặt và mở lại phần Cài đặt sau khi bạn đóng Roblox. Chu trình này sẽ lặp lại cho đến khi bạn tắt chế độ thử nghiệm.
+
+Bạn có muốn bật chế độ thử nghiệm không?</value>
+  </data>
+  <data name="About.Translators.Description" xml:space="preserve">
+    <value>Sillystrap sử dụng các bản dịch do cộng đồng đóng góp cho Bloxstrap trên [Crowdin]({0}). Cảm ơn mọi người đã tham gia dịch ứng dụng!</value>
+  </data>
+  <data name="Paths.Icons" xml:space="preserve">
+    <value>Biểu tượng</value>
+  </data>
+  <data name="Enums.FlagPresets.RenderingMode.Vulkan" xml:space="preserve">
+    <value>Vulkan</value>
+  </data>
+  <data name="Common_FastFlags" xml:space="preserve">
+    <value>Trình chỉnh sửa tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.Load" xml:space="preserve">
+    <value>Tải</value>
+  </data>
+  <data name="Bootstrapper.Status.CancelUpgrade" xml:space="preserve">
+    <value>Đang hủy cập nhật Roblox.</value>
+  </data>
+  <data name="Menu.Behaviour.Channel.Title" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
+    <value>Mở Roblox Studio</value>
+  </data>
+  <data name="Dialog.Exception.Version" xml:space="preserve">
+    <value>Phiên bản {0}</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.CustomDialog" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
+  <data name="Bootstrapper.FilesInUse" xml:space="preserve">
+    <value>Sillystrap đã thử cập nhật Roblox nhưng không thể tiếp tục vì các tệp của Roblox vẫn đang được sử dụng.
+
+Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi mở lại Sillystrap.</value>
+  </data>
+  <data name="FileTypes.ZipArchive" xml:space="preserve">
+    <value>Tệp nén ZIP</value>
+  </data>
+  <data name="Common.Export" xml:space="preserve">
+    <value>Xuất</value>
+  </data>
+  <data name="Dialog.Connectivity.Preventing" xml:space="preserve">
+    <value>Hãy kiểm tra xem tường lửa có chặn Sillystrap không.</value>
+  </data>
+  <data name="Dialog.Connectivity.TimedOut" xml:space="preserve">
+    <value>Máy chủ phản hồi quá chậm. Hãy kiểm tra mạng rồi thử lại.</value>
+  </data>
+  <data name="Menu.Channel.Description" xml:space="preserve">
+    <value>Chọn phiên bản Roblox và cách cập nhật cả Roblox lẫn Sillystrap.</value>
+  </data>
+  <data name="Common.Channel" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="Menu.ChannelChanger.Description" xml:space="preserve">
+    <value>Kênh quyết định bản cập nhật bạn nhận được. Nếu không chắc, hãy giữ mặc định.</value>
+  </data>
+  <data name="Common.Version" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="Common.VersionGuid" xml:space="preserve">
+    <value>Mã phiên bản</value>
+  </data>
+  <data name="Menu.Channel.StaticDirectory.Title" xml:space="preserve">
+    <value>Thư mục cố định</value>
+  </data>
+  <data name="Menu.Channel.StaticDirectory.Description" xml:space="preserve">
+    <value>Cập nhật Roblox ngay trong thư mục cũ thay vì tạo thư mục mới cho mỗi phiên bản.</value>
+  </data>
+  <data name="Bootstrapper.Status.Downloading" xml:space="preserve">
+    <value>Đang tải xuống</value>
+  </data>
+  <data name="Bootstrapper.Status.DownloadingPackages" xml:space="preserve">
+    <value>Đang tải xuống - {0} trên {1}</value>
+  </data>
+  <data name="Menu.Appearance.BootstrapperDownloading.Title" xml:space="preserve">
+    <value>Trạng thái tải xuống của trình khởi chạy</value>
+  </data>
+  <data name="Menu.Appearance.BootstrapperDownloading.Description" xml:space="preserve">
+    <value>Thay đổi thông báo tải xuống. {0} là tên gói, {1} là dung lượng các gói đã tải xuống và {2} là tổng dung lượng các gói.</value>
+  </data>
+  <data name="Menu.FlagProfiles.ClearFlags" xml:space="preserve">
+    <value>Xóa tùy chọn nâng cao</value>
+  </data>
+  <data name="Common.Debug" xml:space="preserve">
+    <value>Gỡ lỗi</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.IngameMenu" xml:space="preserve">
+    <value>Trình đơn Roblox</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.IngameMenu.Description" xml:space="preserve">
+    <value>Dùng tùy chọn nâng cao để loại bỏ các mục không cần thiết trong trình đơn Roblox</value>
+  </data>
+  <data name="Common.Deployment" xml:space="preserve">
+    <value>Bản cập nhật</value>
+  </data>
+  <data name="Common.Studio" xml:space="preserve">
+    <value>Studio</value>
+  </data>
+  <data name="Common.RobloxStudio" xml:space="preserve">
+    <value>Roblox Studio</value>
+  </data>
+  <data name="Menu.Context.PlayerLogs.Description" xml:space="preserve">
+    <value>Hiển thị những người chơi rời hoặc tham gia máy chủ của bạn.</value>
+  </data>
+  <data name="Common.Type" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="Menu.Channel.VersionHash.Title" xml:space="preserve">
+    <value>Mã bản cài đặt</value>
+  </data>
+  <data name="Menu.Channel.VersionHash.Desription" xml:space="preserve">
+    <value>Nhập mã để tải đúng phiên bản Roblox bạn muốn. Nếu không chắc, hãy giữ nguyên.</value>
+  </data>
+  <data name="Menu.SaveAndLaunch" xml:space="preserve">
+    <value>Lưu và mở</value>
+  </data>
+  <data name="Bootstrapper.Dialog.NoUpgradeWithoutClient" xml:space="preserve">
+    <value>Đã tắt cập nhật nhưng máy chưa có ứng dụng Roblox.
+	Để tránh sự cố, quá trình cập nhật sẽ tiếp tục.</value>
+  </data>
+  <data name="ContextMenu.PlayerLogs.Title" xml:space="preserve">
+    <value>Nhật ký Roblox Player</value>
+  </data>
+  <data name="Common.Message" xml:space="preserve">
+    <value>Thông báo</value>
+  </data>
+  <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
+    <value>Rất tiếc</value>
+  </data>
+  <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
+    <value>Sillystrap không còn hỗ trợ Bloxshade.
+Để biết thêm thông tin, hãy tham gia máy chủ Discord của Bloxshade.</value>
+  </data>
+  <data name="Common.Profiles" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="Menu.Deployment.Channel.OutOfDate" xml:space="preserve">
+    <value>Kênh này đã lỗi thời và có thể không còn được cập nhật. Hãy dùng kênh khác.</value>
+  </data>
+  <data name="Bootstrapper.Dialog.ChannelOutOfDate" xml:space="preserve">
+    <value>Kênh bạn đang dùng ({0}) đã lỗi thời và có vẻ không còn nhận được bản cập nhật.
+Bạn có muốn chuyển sang kênh mặc định ({1}) không?</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Title" xml:space="preserve">
+    <value>Cách xử lý khi tự động đổi kênh</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Description" xml:space="preserve">
+    <value>Roblox hoặc Sillystrap có thể yêu cầu đổi kênh ưa thích của bạn.</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Automatic" xml:space="preserve">
+    <value>Tự động đổi</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Prompt" xml:space="preserve">
+    <value>Luôn hỏi</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Ignore" xml:space="preserve">
+    <value>Không bao giờ đổi</value>
+  </data>
+  <data name="Bootstrapper.Bootstrapper.Dialog.PromptChannelChange" xml:space="preserve">
+    <value>Roblox đang cố đặt kênh của bạn thành {0}, nhưng kênh ưa thích hiện tại của bạn là {1}.
+
+
+Bạn có muốn đổi kênh ưa thích sang {0} không?</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ExportJson.IncludePresets" xml:space="preserve">
+    <value>Bạn có muốn đưa cả các tùy chọn nâng cao đặt sẵn vào không?</value>
+  </data>
+  <data name="App.OSDeprecation.Win7_81" xml:space="preserve">
+    <value>Roblox không còn hỗ trợ Windows 7 và 8.1. Để tiếp tục chơi Roblox, bạn cần nâng cấp lên Windows 10 trở lên.</value>
+  </data>
+  <data name="Boostrapper.Dialog.UnauthorizedChannel" xml:space="preserve">
+    <value>Kênh bạn đang dùng ({0}) không còn mở cho mọi người. Bạn sẽ được chuyển sang kênh mặc định ({1}).</value>
+  </data>
+  <data name="Menu.Channel.Switcher.Fetching" xml:space="preserve">
+    <value>Đang lấy thông tin về bản phát hành mới nhất, vui lòng đợi...</value>
+  </data>
+  <data name="Menu.Channel.Switcher.Unauthorized" xml:space="preserve">
+    <value>Kênh bạn chọn không tồn tại hoặc là kênh riêng tư</value>
+  </data>
+  <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
+    <value>Đang tải phiên bản Sillystrap mới nhất...</value>
+  </data>
+  <data name="Menu.Sillystrap.Description" xml:space="preserve">
+    <value>Tùy chỉnh cách Sillystrap hoạt động.</value>
+  </data>
+  <data name="Menu.Sillystrap.Analytics.Title" xml:space="preserve">
+    <value>Cho phép gửi dữ liệu phân tích cho Sillystrap</value>
+  </data>
+  <data name="Menu.Sillystrap.Analytics.Description" xml:space="preserve">
+    <value>Sillystrap gửi dữ liệu ẩn danh. Để biết dữ liệu nào được gửi và vì sao, hãy xem [chính sách quyền riêng tư]({0}) của Sillystrap.</value>
+  </data>
+  <data name="Menu.Sillystrap.ExportData.Title" xml:space="preserve">
+    <value>Xuất dữ liệu chẩn đoán</value>
+  </data>
+  <data name="Menu.Sillystrap.ExportData.Description" xml:space="preserve">
+    <value>Thu thập thông tin để bạn có thể tải lên mạng khi cần hỗ trợ khắc phục sự cố.</value>
+  </data>
+  <data name="Menu.Sillystrap.ExportData.ExportConfig" xml:space="preserve">
+    <value>Cấu hình Sillystrap</value>
+  </data>
+  <data name="Menu.Sillystrap.ExportData.ExportLogs" xml:space="preserve">
+    <value>Tất cả nhật ký Sillystrap</value>
+  </data>
+  <data name="Menu.Bootstrapper.CleanUp.Title" xml:space="preserve">
+    <value>Dọn dẹp</value>
+  </data>
+  <data name="Menu.Bootstrapper.CleanUp.Description" xml:space="preserve">
+    <value>Sillystrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
+  </data>
+  <data name="Enums.CleanerOptions.Never" xml:space="preserve">
+    <value>Không bao giờ</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneDay" xml:space="preserve">
+    <value>Sau 1 ngày</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneWeek" xml:space="preserve">
+    <value>Sau 1 tuần</value>
+  </data>
+  <data name="Enums.CleanerOptions.TwoWeeks" xml:space="preserve">
+    <value>Sau 2 tuần</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneMonth" xml:space="preserve">
+    <value>Sau 1 tháng</value>
+  </data>
+  <data name="Enums.CleanerOptions.TwoMonths" xml:space="preserve">
+    <value>Sau 2 tháng</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Age.Title" xml:space="preserve">
+    <value>Thời điểm xóa tệp</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Age.Description" xml:space="preserve">
+    <value>Các tệp cũ hơn thời hạn đã đặt sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Cache.Title" xml:space="preserve">
+    <value>Bộ nhớ đệm</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Cache.Description" xml:space="preserve">
+    <value>Các tệp tải xuống từ trước sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.StudioCache.Title" xml:space="preserve">
+    <value>Bộ nhớ đệm Studio</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.StudioCache.Description" xml:space="preserve">
+    <value>Các tệp Studio tải xuống từ trước sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Logs.Title" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Logs.Description" xml:space="preserve">
+    <value>Các tệp nhật ký cũ sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Title" xml:space="preserve">
+    <value>Nhật ký Sillystrap</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Description" xml:space="preserve">
+    <value>Nhật ký Sillystrap sẽ bị xóa.</value>
+  </data>
+  <data name="Enums.CustomThemeTemplate.Blank" xml:space="preserve">
+    <value>Trống</value>
+  </data>
+  <data name="Enums.CustomThemeTemplate.Simple" xml:space="preserve">
+    <value>Đơn giản</value>
+  </data>
+  <data name="CustomTheme.Errors.InvalidRoot" xml:space="preserve">
+    <value>Phần tử gốc trong XML của giao diện không phải là {0}</value>
+  </data>
+  <data name="CustomTheme.Errors.DialogAlreadyInitialised" xml:space="preserve">
+    <value>Hộp thoại tùy chỉnh đã được khởi tạo</value>
+  </data>
+  <data name="CustomTheme.Errors.TooManyElements" xml:space="preserve">
+    <value>Trình khởi chạy tùy chỉnh chỉ được có tối đa {0} phần tử, hiện có {1}</value>
+  </data>
+  <data name="CustomTheme.Errors.VersionNotSet" xml:space="preserve">
+    <value>Chưa đặt phiên bản cho {0}</value>
+  </data>
+  <data name="CustomTheme.Errors.VersionNotNumber" xml:space="preserve">
+    <value>Phiên bản của {0} không phải là số</value>
+  </data>
+  <data name="CustomTheme.Errors.VersionNotSupported" xml:space="preserve">
+    <value>{0} phiên bản {1} không còn được hỗ trợ</value>
+  </data>
+  <data name="CustomTheme.Errors.VersionNotRecognised" xml:space="preserve">
+    <value>Không nhận ra {0} phiên bản {1}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementInvalidChild" xml:space="preserve">
+    <value>{0} không thể chứa phần tử con {1}</value>
+  </data>
+  <data name="CustomTheme.Errors.UnknownElement" xml:space="preserve">
+    <value>Không nhận ra phần tử {0}</value>
+  </data>
+  <data name="CustomTheme.Errors.XMLParseFailed" xml:space="preserve">
+    <value>Không thể phân tích tệp giao diện: {0}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeConversionError" xml:space="preserve">
+    <value>{0} có {1} không hợp lệ: {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMissing" xml:space="preserve">
+    <value>Phần tử {0} thiếu thuộc tính {1}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeInvalidType" xml:space="preserve">
+    <value>{0}.{1} không phải là {2} hợp lệ</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMustBeLargerThanMin" xml:space="preserve">
+    <value>{0}.{1} phải lớn hơn {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMustBeSmallerThanMax" xml:space="preserve">
+    <value>{0}.{1} phải nhỏ hơn {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.UnknownEnumValue" xml:space="preserve">
+    <value>{0}: Không nhận ra {1} '{2}'</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMultipleDefinitions" xml:space="preserve">
+    <value>{0} chỉ được khai báo một {1}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMultipleChildren" xml:space="preserve">
+    <value>{0}.{1} chỉ được có một phần tử con</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementMultipleChildren" xml:space="preserve">
+    <value>{0} chỉ được có một phần tử con</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeMissingChild" xml:space="preserve">
+    <value>{0}.{1} thiếu phần tử con</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeParseError" xml:space="preserve">
+    <value>Không thể chuyển {0}.{1} thành {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeParseErrorNull" xml:space="preserve">
+    <value>{0}.{1} thiếu giá trị {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementAttributeBlacklistedUriScheme" xml:space="preserve">
+    <value>{0}.{1} sử dụng giao thức bị chặn {2}</value>
+  </data>
+  <data name="CustomTheme.Errors.ElementTypeCreationFailed" xml:space="preserve">
+    <value>{0} không thể tạo {1}: {2}</value>
+  </data>
+  <data name="CustomTheme.Editor.Title" xml:space="preserve">
+    <value>Đang chỉnh sửa "{0}"</value>
+  </data>
+  <data name="CustomTheme.Editor.Save.Success" xml:space="preserve">
+    <value>Đã lưu giao diện thành công!</value>
+  </data>
+  <data name="CustomTheme.Editor.Save.Error" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi lưu giao diện của bạn.</value>
+  </data>
+  <data name="CustomTheme.Editor.ConfirmSave" xml:space="preserve">
+    <value>Lưu thay đổi vào {0}?</value>
+  </data>
+  <data name="CustomTheme.Editor.Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="CustomTheme.Editor.Preview" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="CustomTheme.Editor.OpenThemeDirectory" xml:space="preserve">
+    <value>Mở thư mục giao diện</value>
+  </data>
+  <data name="CustomTheme.Add.Title" xml:space="preserve">
+    <value>Thêm giao diện tùy chỉnh</value>
+  </data>
+  <data name="Common.Template" xml:space="preserve">
+    <value>Mẫu</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.NameEmpty" xml:space="preserve">
+    <value>Tên không được để trống</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.NameIllegalCharacters" xml:space="preserve">
+    <value>Tên chứa ký tự không hợp lệ</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.NameReserved" xml:space="preserve">
+    <value>Không thể dùng tên này</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.Unknown" xml:space="preserve">
+    <value>Lỗi không xác định</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.NameTaken" xml:space="preserve">
+    <value>Tên này đã được sử dụng</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.FileNotZip" xml:space="preserve">
+    <value>Tệp phải có định dạng ZIP</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.ZipMissingThemeFile" xml:space="preserve">
+    <value>Không tìm thấy tệp giao diện trong tệp ZIP</value>
+  </data>
+  <data name="CustomTheme.Add.Errors.ZipInvalidData" xml:space="preserve">
+    <value>Tệp ZIP không hợp lệ hoặc bị hỏng</value>
+  </data>
+  <data name="CustomTheme.Errors.NoThemeSelected" xml:space="preserve">
+    <value>Chưa chọn giao diện tùy chỉnh</value>
+  </data>
+  <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
+    <value>Không thể thiết lập trình khởi chạy tùy chỉnh: {0}.
+Sẽ dùng {1} theo mặc định.</value>
+  </data>
+  <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
+    <value>Chưa chọn giao diện tùy chỉnh.</value>
+  </data>
+  <data name="Menu.Appearance.CustomThemes.DeleteFailed" xml:space="preserve">
+    <value>Không thể xóa giao diện tùy chỉnh {0}: {1}</value>
+  </data>
+  <data name="Menu.Appearance.CustomThemes.RenameFailed" xml:space="preserve">
+    <value>Không thể đổi tên giao diện tùy chỉnh {0}: {1}</value>
+  </data>
+  <data name="CustomTheme.Templates.Blank.UIElements" xml:space="preserve">
+    <value>Đặt các thành phần giao diện ở đây</value>
+  </data>
+  <data name="CustomTheme.Templates.Blank.MoreExamples" xml:space="preserve">
+    <value>Bạn có thể xem ví dụ về trình khởi chạy tùy chỉnh tại {0}</value>
+  </data>
+  <data name="CustomTheme.Templates.Simple.MoreExamples" xml:space="preserve">
+    <value>Xem thêm ví dụ về trình khởi chạy tùy chỉnh tại {0}</value>
+  </data>
+  <data name="CustomTheme.DefaultName" xml:space="preserve">
+    <value>Giao diện tùy chỉnh {0}</value>
+  </data>
+  <data name="CustomTheme.Editor.Save.Success.Description" xml:space="preserve">
+    <value>Đã lưu giao diện của bạn!</value>
+  </data>
+  <data name="CustomTheme.Editor.Errors.PreviewFailed" xml:space="preserve">
+    <value>Không thể xem trước giao diện: {0}</value>
+  </data>
+  <data name="Bootstrapper.ModificationsFailed.Title" xml:space="preserve">
+    <value>Không thể áp dụng các bản sửa đổi</value>
+  </data>
+  <data name="Bootstrapper.ModificationsFailed.Message" xml:space="preserve">
+    <value>Một số bản sửa đổi sẽ không có hiệu lực trong lần khởi động này.</value>
+  </data>
+  <data name="Bootstrapper.ExtractionFailed.Title" xml:space="preserve">
+    <value>Không thể giải nén tệp</value>
+  </data>
+  <data name="Bootstrapper.ExtractionFailed.Message" xml:space="preserve">
+    <value>Có thể thiếu một số nội dung. Để khắc phục, hãy chọn Cài lại Roblox từ đầu trong phần cài đặt.</value>
+  </data>
+  <data name="Common.Rename" xml:space="preserve">
+    <value>Đổi tên</value>
+  </data>
+  <data name="Common.CreateNew" xml:space="preserve">
+    <value>Tạo mới</value>
+  </data>
+  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+    <value>Tùy chỉnh cách Sillystrap hoạt động.</value>
+  </data>
+  <data name="Menu.Behaviour.BackgroundUpdates.Title" xml:space="preserve">
+    <value>Cập nhật trong nền</value>
+  </data>
+  <data name="Menu.Behaviour.BackgroundUpdates.Description" xml:space="preserve">
+    <value>Cập nhật Roblox trong nền để bạn không phải chờ. Không nên dùng nếu mạng chậm. Tính năng này cần ít nhất 3 GB dung lượng trống.</value>
+  </data>
+  <data name="Common.Import" xml:space="preserve">
+    <value>Nhập</value>
+  </data>
+  <data name="Common.Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="Menu.FastFlagsDisabled.Header" xml:space="preserve">
+    <value>Đã tạm tắt các tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.FastFlagsDisabled.Description" xml:space="preserve">
+    <value>Xem thông tin cập nhật trong kho mã Sillystrap trên GitHub.</value>
+  </data>
+  <data name="Bootstrapper.Status.WaitingForData" xml:space="preserve">
+    <value>Đang chờ dữ liệu</value>
+  </data>
+  <data name="Menu.FastFlags.EditorInfo" xml:space="preserve">
+    <value>Roblox chỉ áp dụng các tùy chọn nâng cao có trong danh sách cho phép.</value>
+  </data>
+  <data name="Common.Geometry" xml:space="preserve">
+    <value>Hình học</value>
+  </data>
+  <data name="Menu.FastFlags.Geometry.Description" xml:space="preserve">
+    <value>Điều chỉnh cách Roblox hiển thị các hình khối 3D.</value>
+  </data>
+  <data name="Menu.FastFlags.MeshDetail.Header" xml:space="preserve">
+    <value>Độ chi tiết của vật thể 3D</value>
+  </data>
+  <data name="Menu.FastFlags.MeshDetail.Description" xml:space="preserve">
+    <value>Điều chỉnh mức độ chi tiết của vật thể 3D trong trò chơi.</value>
+  </data>
+  <data name="Menu.FastFlags.MeshDetail.LowQualityWarning" xml:space="preserve">
+    <value>Chất lượng thấp có thể khiến vật thể 3D biến mất.</value>
+  </data>
+  <data name="Common.LowestQuality" xml:space="preserve">
+    <value>Chất lượng thấp nhất</value>
+  </data>
+  <data name="Common.HighestQuality" xml:space="preserve">
+    <value>Chất lượng cao nhất</value>
+  </data>
+  <data name="Common.UnknownStatus" xml:space="preserve">
+    <value>Trạng thái không xác định</value>
+  </data>
+  <data name="Common.Unknown" xml:space="preserve">
+    <value>Không rõ</value>
+  </data>
+  <data name="Menu.GPSEditor.FramerateCap.Title" xml:space="preserve">
+    <value>Giới hạn tốc độ khung hình</value>
+  </data>
+  <data name="Menu.GPSEditor.FramerateCap.Description" xml:space="preserve">
+    <value>Chọn số khung hình tối đa mỗi giây. Không nên đặt quá 240.</value>
+  </data>
+  <data name="About.Title" xml:space="preserve">
+    <value>Giới thiệu về Sillystrap</value>
+  </data>
+  <data name="Common.GlobalSettings" xml:space="preserve">
+    <value>Cài đặt chung</value>
+  </data>
+  <data name="Menu.GBSEditor.Description" xml:space="preserve">
+    <value>Điều chỉnh cài đặt trong trò chơi từ trình đơn Sillystrap.</value>
+  </data>
+  <data name="Menu.GBSEditor.UITransparency.Title" xml:space="preserve">
+    <value>Độ trong suốt</value>
+  </data>
+  <data name="Menu.GBSEditor.UITransparency.Description" xml:space="preserve">
+    <value>Tùy chỉnh độ trong suốt của các thành phần giao diện.</value>
+  </data>
+  <data name="Menu.GBSEditor.ReducedMotion.Title" xml:space="preserve">
+    <value>Giảm chuyển động</value>
+  </data>
+  <data name="Menu.GBSEditor.ReducedMotion.Description" xml:space="preserve">
+    <value>Tắt hiệu ứng chuyển động trong trình đơn khi nhấn Esc.</value>
+  </data>
+  <data name="Menu.GBSEditor.FontSize.Title" xml:space="preserve">
+    <value>Cỡ chữ</value>
+  </data>
+  <data name="Menu.GBSEditor.FontSize.Description" xml:space="preserve">
+    <value>Chọn kích thước chữ hiển thị.</value>
+  </data>
+  <data name="Menu.GBSEditor.GraphicsQuality.Title" xml:space="preserve">
+    <value>Chất lượng đồ họa</value>
+  </data>
+  <data name="Common.Other" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="Menu.GBSEditor.MouseSensitivity.Title" xml:space="preserve">
+    <value>Độ nhạy của chuột</value>
+  </data>
+  <data name="Menu.GBSEditor.MouseSensitivity.Description" xml:space="preserve">
+    <value>Điều chỉnh tốc độ di chuyển của góc nhìn trong trò chơi.</value>
+  </data>
+  <data name="Menu.GBSEditor.VREnabled.Title" xml:space="preserve">
+    <value>Bật chế độ thực tế ảo</value>
+  </data>
+  <data name="Menu.GBSEditor.GraphicsQuality.Description" xml:space="preserve">
+    <value>Đặt chất lượng đồ họa cho trò chơi của bạn</value>
+  </data>
+  <data name="Menu.GBSEditor.ReadOnly.Title" xml:space="preserve">
+    <value>Đặt ở chế độ chỉ đọc</value>
+  </data>
+  <data name="Menu.GBSEditor.ReadOnly.Description" xml:space="preserve">
+    <value>Ngăn Roblox ghi đè cài đặt chung.</value>
+  </data>
+  <data name="Menu.FastFlags.FRMQualityOverride.Title" xml:space="preserve">
+    <value>Tự đặt chất lượng đồ họa</value>
+  </data>
+  <data name="Menu.FastFlags.FRMQualityOverride.Description" xml:space="preserve">
+    <value>Chọn mức đồ họa thay vì để Roblox tự điều chỉnh.</value>
+  </data>
+  <data name="Menu.Bootstrapper.AllowCookieAccess.Title" xml:space="preserve">
+    <value>Cho phép Sillystrap truy cập tài khoản Roblox của bạn</value>
+  </data>
+  <data name="Menu.Bootstrapper.AllowCookieAccess.Description" xml:space="preserve">
+    <value>Sillystrap sẽ dùng phiên đăng nhập Roblox đã lưu trên máy để gửi yêu cầu thay bạn. [Sillystrap sẽ truy cập những gì?]({0})</value>
+  </data>
+  <data name="Common.Timestamp" xml:space="preserve">
+    <value>Thời điểm phát hành</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.TwentyFiveDialog" xml:space="preserve">
+    <value>Roblox (~2025)</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.FollowUser" xml:space="preserve">
+    <value>Có vẻ một người bạn của bạn đang chơi trò này. Bạn có muốn chơi cùng không?</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.Title" xml:space="preserve">
+    <value>Tự chọn máy chủ gần bạn</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.Description" xml:space="preserve">
+    <value>Khi bạn vào trò chơi, Sillystrap sẽ ưu tiên máy chủ gần bạn nhất.</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Title" xml:space="preserve">
+    <value>Chọn máy chủ ngẫu nhiên</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Description" xml:space="preserve">
+    <value>Chọn ngẫu nhiên một máy chủ trong danh sách các máy chủ phù hợp nhất.</value>
+  </data>
+  <data name="Menu.Appearance.RobloxTitle.Title" xml:space="preserve">
+    <value>Tiêu đề Roblox</value>
+  </data>
+  <data name="Menu.Appearance.RobloxTitle.Description" xml:space="preserve">
+    <value>Chọn tiêu đề cho cửa sổ Roblox.</value>
+  </data>
+  <data name="Menu.Appearance.RobloxIcon.Title" xml:space="preserve">
+    <value>Biểu tượng Roblox</value>
+  </data>
+  <data name="Menu.Appearance.RobloxIcon.Description" xml:space="preserve">
+    <value>Chọn biểu tượng Roblox hiển thị trên thanh tác vụ.</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.TerminalDialog" xml:space="preserve">
+    <value>Windows Terminal</value>
+  </data>
+  <data name="Common.Acrylic" xml:space="preserve">
+    <value>Nền kính mờ</value>
+  </data>
+  <data name="Menu.Appearance.Acrylic.Description" xml:space="preserve">
+    <value>Làm mờ nền cửa sổ cài đặt và hộp thoại. Không áp dụng trên Windows 11.</value>
+  </data>
+  <data name="Menu.Appearance.AcrylicOpacity.Title" xml:space="preserve">
+    <value>Độ đậm của nền</value>
+  </data>
+  <data name="Menu.Appearance.AcrylicOpacity.Description" xml:space="preserve">
+    <value>Nền càng đậm, bạn càng khó nhìn thấy các cửa sổ phía sau.</value>
+  </data>
+  <data name="Enums.DiscordRPCStatusDisplay.Name" xml:space="preserve">
+    <value>Tên (Đang chơi Roblox)</value>
+  </data>
+  <data name="Enums.DiscordRPCStatusDisplay.Details" xml:space="preserve">
+    <value>Chi tiết (Đang chơi trò chơi)</value>
+  </data>
+  <data name="Menu.Integrations.StatusDisplay.Title" xml:space="preserve">
+    <value>Hiển thị trạng thái Discord</value>
+  </data>
+  <data name="Menu.Integrations.StatusDisplay.Description" xml:space="preserve">
+    <value>Chọn cách hiển thị trạng thái bạn muốn.</value>
+  </data>
+  <data name="Menu.Integrations.EnableWindowManipulation.Title" xml:space="preserve">
+    <value>Cho phép điều khiển cửa sổ</value>
+  </data>
+  <data name="Menu.Integrations.EnableWindowManipulation.Description" xml:space="preserve">
+    <value>Cho phép Sillystrap đổi tiêu đề, biểu tượng và cách hiển thị cửa sổ Roblox.</value>
+  </data>
+  <data name="Menu.Integrations.FakeVulkanBorderless.Title" xml:space="preserve">
+    <value>Bật chế độ toàn màn hình không viền cho Vulkan</value>
+  </data>
+  <data name="Menu.Integrations.FakeVulkanBorderless.Description" xml:space="preserve">
+    <value>Cho phép bạn dùng chế độ toàn màn hình không viền mô phỏng khi sử dụng Vulkan.</value>
+  </data>
+  <data name="Common.WindowManipulation" xml:space="preserve">
+    <value>Điều khiển cửa sổ</value>
+  </data>
+  <data name="Menu.Appearance.WindowManipulationAlert" xml:space="preserve">
+    <value>Bạn cần bật tính năng điều khiển cửa sổ để dùng tính năng này</value>
+  </data>
+  <data name="Enums.RobloxTheme.Default" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="Enums.RobloxTheme.Light" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="Enums.RobloxTheme.Dark" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="Menu.Integrations.RobloxApp" xml:space="preserve">
+    <value>Cài đặt ứng dụng (Roblox)</value>
+  </data>
+  <data name="Menu.Integrations.EnableRobloxBackgroundApp.Title" xml:space="preserve">
+    <value>Cho phép Roblox chạy trong nền</value>
+  </data>
+  <data name="Menu.Integrations.EnableRobloxBackgroundApp.Description" xml:space="preserve">
+    <value>Cho phép Roblox khởi động cùng Windows và tiếp tục chạy trong khu vực thông báo sau khi bạn đóng ứng dụng.</value>
+  </data>
+  <data name="Menu.Integrations.RobloxTheme.Title" xml:space="preserve">
+    <value>Giao diện ứng dụng Roblox</value>
+  </data>
+  <data name="Menu.Integrations.RobloxTheme.Description" xml:space="preserve">
+    <value>Giao diện mà ứng dụng Roblox sử dụng.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Title" xml:space="preserve">
+    <value>Lối tắt trò chơi</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Description" xml:space="preserve">
+    <value>Dán liên kết trò chơi Roblox để thêm lối tắt vào màn hình nền của bạn.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Create" xml:space="preserve">
+    <value>Tạo lối tắt</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Created" xml:space="preserve">
+    <value>Đã thêm {0} vào màn hình nền của bạn.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.InvalidLink" xml:space="preserve">
+    <value>Đây không phải là liên kết trò chơi Roblox.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.NotFound" xml:space="preserve">
+    <value>Không tìm thấy trò chơi đó.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Failed" xml:space="preserve">
+    <value>Không thể tạo lối tắt.</value>
+  </data>
+  <data name="About.Build" xml:space="preserve">
+    <value>Thông tin phiên bản</value>
+  </data>
+  <data name="About.Timestamp" xml:space="preserve">
+    <value>Thời điểm tạo</value>
+  </data>
+  <data name="About.Machine" xml:space="preserve">
+    <value>Máy tạo phiên bản này</value>
+  </data>
+  <data name="About.Hash" xml:space="preserve">
+    <value>Mã bản sửa đổi</value>
+  </data>
+  <data name="About.Ref" xml:space="preserve">
+    <value>Nhánh hoặc thẻ</value>
+  </data>
+  <data name="About.GPL" xml:space="preserve">
+    <value>Giấy phép GPL-3.0</value>
+  </data>
+  <data name="About.BSD" xml:space="preserve">
+    <value>Giấy phép BSD 3 điều khoản</value>
+  </data>
+  <data name="Terminal.Copyright" xml:space="preserve">
+    <value>Bản quyền (C) thuộc Microsoft Corporation. Mọi quyền được bảo lưu.</value>
+  </data>
+  <data name="Terminal.Try" xml:space="preserve">
+    <value>Dùng thử PowerShell mới cho nhiều hệ điều hành: https://aka.ms/pscore6</value>
+  </data>
+  <data name="Menu.Appearance.WindowHint" xml:space="preserve">
+    <value>Thay đổi giao diện cửa sổ Roblox.</value>
+  </data>
+  <data name="Menu.Experimental.Title" xml:space="preserve">
+    <value>Thử nghiệm</value>
+  </data>
+  <data name="Menu.Experimental.Hint" xml:space="preserve">
+    <value>Hãy cân nhắc trước khi bật các tính năng thử nghiệm vì chúng có thể hoạt động không như mong đợi.</value>
+  </data>
+  <data name="Menu.Integrations.Delay" xml:space="preserve">
+    <value>Thời gian chờ</value>
+  </data>
+  <data name="Menu.Integrations.Before" xml:space="preserve">
+    <value>Chạy trước khi mở Roblox</value>
+  </data>
+  <data name="Common.LearnMore" xml:space="preserve">
+    <value>Tìm hiểu thêm</value>
+  </data>
+  <data name="Common.PleaseWait" xml:space="preserve">
+    <value>Vui lòng chờ...</value>
+  </data>
+  <data name="Discord.Private" xml:space="preserve">
+    <value>Đang ở máy chủ riêng</value>
+  </data>
+  <data name="Discord.Reserved" xml:space="preserve">
+    <value>Đang ở máy chủ dành riêng</value>
+  </data>
+  <data name="Discord.Join" xml:space="preserve">
+    <value>Vào máy chủ</value>
+  </data>
+  <data name="Discord.Page" xml:space="preserve">
+    <value>Xem trang trò chơi</value>
+  </data>
+  <data name="Discord.Creator" xml:space="preserve">
+    <value>Tác giả: {0}</value>
+  </data>
+  <data name="Discord.Account" xml:space="preserve">
+    <value>Đang chơi bằng tài khoản {0} (@{1})</value>
+  </data>
+  <data name="CustomTheme.SetupFailed" xml:space="preserve">
+    <value>Không thể dùng giao diện tùy chỉnh: {0}
+Sillystrap sẽ dùng giao diện mặc định.</value>
+  </data>
+  <data name="CustomTheme.PreviewFailed" xml:space="preserve">
+    <value>Không thể xem trước giao diện: {0}</value>
+  </data>
+  <data name="Channel.HttpError" xml:space="preserve">
+    <value>Máy chủ báo lỗi (mã {0}). Hãy thử lại sau.</value>
+  </data>
+</root>

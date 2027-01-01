@@ -1,0 +1,177 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <ApplicationIcon>Resources\IconSillystrap.ico</ApplicationIcon>
+    <Version>3.3.3</Version>
+    <FileVersion>3.3.3</FileVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AssemblyName>Sillystrap</AssemblyName>
+    <Product>$(AssemblyName)</Product>
+    <RootNamespace>Bloxstrap</RootNamespace>
+  </PropertyGroup>
+    
+  <ItemGroup>
+    <Resource Include="$(ApplicationIcon)" />
+    <Resource Include="Resources\BootstrapperStyles\TerminalDialog\Powershell.png" />
+    <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\PlayerLogo.png" />
+    <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Roblox.png" />
+    <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Studio.png" />
+    <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\StudioLogo.png" />
+    <Resource Include="Resources\Fonts\CascadiaCode.ttf" />
+    <Resource Include="Resources\GlobalBasicSettings_Template.xml" />
+    <Resource Include="Resources\LightEditor.xshd" />
+    <Resource Include="Resources\Fonts\NotoSansThai-VariableFont_wdth,wght.ttf" />
+    <Resource Include="Resources\Fonts\Rubik-VariableFont_wght.ttf" />
+    <Resource Include="Resources\BootstrapperStyles\ByfronDialog\ByfronLogoDark.jpg" />
+    <Resource Include="Resources\BootstrapperStyles\ByfronDialog\ByfronLogoLight.jpg" />
+    <Resource Include="Resources\BootstrapperStyles\ByfronDialog\Matt.png" />
+    <Resource Include="Resources\MessageBox\Error.png" />
+    <Resource Include="Resources\MessageBox\Information.png" />
+    <Resource Include="Resources\MessageBox\Question.png" />
+    <Resource Include="Resources\MessageBox\Warning.png" />
+    <EmbeddedResource Include="UI\Style\Editor-Theme-Dark.xshd" />
+    <EmbeddedResource Include="UI\Style\Editor-Theme-Light.xshd" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\CustomBootstrapperSchema.json" />
+    <EmbeddedResource Include="Resources\CustomBootstrapperTemplate.xml" />
+    <EmbeddedResource Include="Resources\CustomBootstrapperTemplate_Blank.xml" />
+    <EmbeddedResource Include="Resources\CustomBootstrapperTemplate_Simple.xml" />
+    <EmbeddedResource Include="Resources\Icon2008.ico" />
+    <EmbeddedResource Include="Resources\Icon2011.ico" />
+    <EmbeddedResource Include="Resources\Icon2017.ico" />
+    <EmbeddedResource Include="Resources\Icon2019.ico" />
+    <EmbeddedResource Include="Resources\Icon2022.ico" />
+    <EmbeddedResource Include="$(ApplicationIcon)" />
+    <EmbeddedResource Include="Resources\IconEarly2015.ico" />
+    <EmbeddedResource Include="Resources\IconLate2015.ico" />
+    <EmbeddedResource Include="Resources\Mods\Cursor\From2006\ArrowCursor.png" />
+    <EmbeddedResource Include="Resources\Mods\Cursor\From2006\ArrowFarCursor.png" />
+    <EmbeddedResource Include="Resources\Mods\Cursor\From2013\ArrowCursor.png" />
+    <EmbeddedResource Include="Resources\Mods\Cursor\From2013\ArrowFarCursor.png" />
+    <EmbeddedResource Include="Resources\Mods\Sounds\OldGetUp.mp3" />
+    <EmbeddedResource Include="Resources\Mods\Sounds\OldJump.mp3" />
+    <EmbeddedResource Include="Resources\Mods\Sounds\OldWalk.mp3" />
+    <EmbeddedResource Include="Resources\Mods\Sounds\Empty.mp3" />
+    <EmbeddedResource Include="Resources\Mods\OldAvatarBackground.rbxl" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AvalonEdit" Version="6.3.0.90" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="DiscordRichPresence" Version="1.6.1.70" />
+    <PackageReference Include="Markdig" Version="0.40.0" />
+    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.183">
+      <!--<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>-->
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="securifybv.ShellLink" Version="0.1.0" />
+    <PackageReference Include="SharpVectors.Wpf" Version="1.8.4.2" />
+    <PackageReference Include="SharpZipLib" Version="1.4.2" />
+    <PackageReference Include="System.Resources.ResourceManager" Version="4.3.0" />
+    <PackageReference Include="XamlAnimatedGif" Version="2.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\wpfui\src\Wpf.Ui\Wpf.Ui.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="Bloxstrap.Models.Attributes.BuildMetadataAttribute">
+      <_Parameter1>$([System.DateTime]::UtcNow.ToString("s"))Z</_Parameter1>
+      <_Parameter2>$(COMPUTERNAME)\$(USERNAME)</_Parameter2>
+      <_Parameter3>$(CommitHash)</_Parameter3>
+      <_Parameter4>$(CommitRef)</_Parameter4>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="NativeMethods.txt" />
+
+    <!-- Provide the path to the winmds used as input into the analyzer. -->
+    <CompilerVisibleProperty Include="CsWin32InputMetadataPaths" />
+    <CompilerVisibleProperty Include="CsWin32InputDocPaths" />
+  </ItemGroup>
+
+  <Target Name="AssembleCsWin32InputPaths" BeforeTargets="GenerateMSBuildEditorConfigFileCore">
+    <!-- Roslyn only allows source generators to see msbuild properties, to lift msbuild items into semicolon-delimited properties. -->
+    <PropertyGroup>
+      <CsWin32InputMetadataPaths>@(ProjectionMetadataWinmd->'%(FullPath)','|')</CsWin32InputMetadataPaths>
+      <CsWin32InputDocPaths>@(ProjectionDocs->'%(FullPath)','|')</CsWin32InputDocPaths>
+    </PropertyGroup>
+  </Target>
+
+  <Target Name="FixMds" BeforeTargets="CoreCompile" Condition="'@(ProjectionMetadataWinmd)'==''">
+    <ItemGroup>
+      <ProjectionMetadataWinmd Include="$(UserProfile)\.nuget\packages\microsoft.windows.sdk.win32metadata\55.0.45-preview\Windows.Win32.winmd" />
+    </ItemGroup>
+  </Target>
+
+  <ItemGroup>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Update="Resources\Strings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Strings.vi.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Keep Vietnamese available even when only the executable is distributed. -->
+    <EmbeddedResource Remove="Resources\Strings*.resx" />
+    <EmbeddedResource Include="Resources\Strings.vi.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>Bloxstrap.Resources.Strings.resources</LogicalName>
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+  <!-- Only the published EXE needs to be able to start without .NET. -->
+  <Target Name="BuildRuntimeBootstrapper" AfterTargets="PrepareForBundle"
+          Condition="'$(RuntimeIdentifier)' == 'win-x64' and '$(PublishSingleFile)' == 'true' and '$(SelfContained)' == 'false'">
+    <PropertyGroup>
+      <HostInclude>$([System.IO.Path]::GetDirectoryName('$(AppHostSourcePath)'))</HostInclude>
+      <RuntimeHost>$(IntermediateOutputPath)RuntimeHost</RuntimeHost>
+    </PropertyGroup>
+    <Exec Condition="'$(OS)' == 'Windows_NT'" ConsoleToMSBuild="true"
+          Command="&quot;$(MSBuildProgramFiles32)\Microsoft Visual Studio\Installer\vswhere.exe&quot; -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -find VC\Auxiliary\Build\vcvars64.bat">
+      <Output TaskParameter="ConsoleOutput" PropertyName="VcVars64" />
+    </Exec>
+    <Error Condition="'$(OS)' == 'Windows_NT' and '$(VcVars64)' == ''" Text="Publishing $(AssemblyName) requires the Visual C++ x64 build tools." />
+    <Exec Condition="'$(OS)' == 'Windows_NT'"
+          Command="call &quot;$(VcVars64)&quot; &amp;&amp; cl /nologo /std:c++17 /utf-8 /MT /O1 /EHsc /I&quot;$(HostInclude)&quot; RuntimeHost.cpp /Fo&quot;$(RuntimeHost).obj&quot; /Fe&quot;$(RuntimeHost).exe&quot; /link /MANIFEST:NO user32.lib shell32.lib advapi32.lib crypt32.lib urlmon.lib ole32.lib uuid.lib" />
+    <!-- CreateAppHost only copies the icon, version and manifest on Windows. -->
+    <Exec Condition="'$(OS)' != 'Windows_NT'"
+          Command="x86_64-w64-mingw32-windres -J coff -O coff &quot;@(IntermediateAssembly)&quot; &quot;$(RuntimeHost).res.o&quot;" />
+    <Exec Condition="'$(OS)' != 'Windows_NT'"
+          Command="x86_64-w64-mingw32-g++ -std=c++17 -Os -s -static -municode -mwindows -I&quot;$(HostInclude)&quot; RuntimeHost.cpp &quot;$(RuntimeHost).res.o&quot; -o &quot;$(RuntimeHost).exe&quot; -lcrypt32 -lurlmon -lole32 -luuid" />
+    <CreateAppHost AppHostSourcePath="$(RuntimeHost).exe" AppHostDestinationPath="$(RuntimeHost).apphost.exe"
+                   AppBinaryName="$(AssemblyName)$(TargetExt)" IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
+                   WindowsGraphicalUserInterface="true" />
+    <ItemGroup>
+      <FilesToBundle Remove="@(FilesToBundle)" Condition="'%(FilesToBundle.RelativePath)' == '$(AppHostFile)'" />
+      <FilesToBundle Include="$(RuntimeHost).apphost.exe" RelativePath="$(AppHostFile)" />
+    </ItemGroup>
+  </Target>
+
+</Project>
