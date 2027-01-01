@@ -66,7 +66,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
                 if (ex.StatusCode == HttpStatusCode.Unauthorized)
                     ChannelInfoLoadingText = Strings.Menu_Channel_Switcher_Unauthorized;
                 else
-                    ChannelInfoLoadingText = $"An http error has occured ({ex.StatusCode})"; // i dont think we need strings for errors
+                    ChannelInfoLoadingText = string.Format(Strings.Channel_HttpError, ex.StatusCode); // i dont think we need strings for errors
 
                 OnPropertyChanged(nameof(ChannelInfoLoadingText));
             }

@@ -1,5 +1,6 @@
 ﻿<base:WpfUiWindow x:Class="Bloxstrap.UI.Elements.Bootstrapper.TerminalDialog"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:resources="clr-namespace:Bloxstrap.Resources"
         xmlns:base="clr-namespace:Bloxstrap.UI.Elements.Base"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -69,9 +70,9 @@
             <ScrollViewer x:Name="ScrollViewer" Margin="12" FontSize="16" ScrollChanged="ScrollViewer_ScrollChanged">
                 <StackPanel>
                     <TextBlock Text="Windows Powershell" Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
-                    <TextBlock Text="Copyright (C) Microsoft Corporation. All rights reserved." Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
+                    <TextBlock Text="{x:Static resources:Strings.Terminal_Copyright}" Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
                     <TextBlock />
-                    <TextBlock Text="Try the new cross-platform PowerShell https://aka.ms/pscore6" Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
+                    <TextBlock Text="{x:Static resources:Strings.Terminal_Try}" Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
                     <TextBlock />
                     <TextBlock x:Name="LaunchArgsTextBox" Text="{Binding LaunchArgText}" TextTrimming="CharacterEllipsis" Height="18" Foreground="White" Opacity="0.95" TextWrapping="Wrap" FontFamily="{StaticResource CascadiaCode}" />
                     <TextBlock />

@@ -9,7 +9,7 @@
     xmlns:resources="clr-namespace:Bloxstrap.Resources"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
     xmlns:viewmodels="clr-namespace:Bloxstrap.UI.ViewModels.Dialogs"
-    Title="Add Custom Theme"
+    Title="{x:Static resources:Strings.CustomTheme_Add_Title}"
     Width="480"
     MinHeight="0"
     d:DataContext="{d:DesignInstance viewmodels:AddCustomThemeViewModel,

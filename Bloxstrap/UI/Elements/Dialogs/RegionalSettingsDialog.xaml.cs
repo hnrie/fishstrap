@@ -16,11 +16,11 @@ using Bloxstrap.UI.ViewModels.Dialogs;
 namespace Bloxstrap.UI.Elements.Dialogs
 {
     /// <summary>
-    /// Interaction logic for LanguageSelectorDialog.xaml
+    /// Interaction logic for RegionalSettingsDialog.xaml
     /// </summary>
-    public partial class LanguageSelectorDialog
+    public partial class RegionalSettingsDialog
     {
-        public LanguageSelectorDialog()
+        public RegionalSettingsDialog()
         {
             var viewModel = new RegionalSettingsViewModel();
 

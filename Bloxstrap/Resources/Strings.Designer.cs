@@ -5194,5 +5194,155 @@ namespace Bloxstrap.Resources {
                 return ResourceManager.GetString("Uninstaller.Uninstall", resourceCulture);
             }
         }
+
+        public static string About_Build {
+            get {
+                return ResourceManager.GetString("About.Build", resourceCulture);
+            }
+        }
+
+        public static string About_Timestamp {
+            get {
+                return ResourceManager.GetString("About.Timestamp", resourceCulture);
+            }
+        }
+
+        public static string About_Machine {
+            get {
+                return ResourceManager.GetString("About.Machine", resourceCulture);
+            }
+        }
+
+        public static string About_Hash {
+            get {
+                return ResourceManager.GetString("About.Hash", resourceCulture);
+            }
+        }
+
+        public static string About_Ref {
+            get {
+                return ResourceManager.GetString("About.Ref", resourceCulture);
+            }
+        }
+
+        public static string About_GPL {
+            get {
+                return ResourceManager.GetString("About.GPL", resourceCulture);
+            }
+        }
+
+        public static string About_BSD {
+            get {
+                return ResourceManager.GetString("About.BSD", resourceCulture);
+            }
+        }
+
+        public static string Terminal_Copyright {
+            get {
+                return ResourceManager.GetString("Terminal.Copyright", resourceCulture);
+            }
+        }
+
+        public static string Terminal_Try {
+            get {
+                return ResourceManager.GetString("Terminal.Try", resourceCulture);
+            }
+        }
+
+        public static string Menu_Appearance_WindowHint {
+            get {
+                return ResourceManager.GetString("Menu.Appearance.WindowHint", resourceCulture);
+            }
+        }
+
+        public static string Menu_Experimental_Title {
+            get {
+                return ResourceManager.GetString("Menu.Experimental.Title", resourceCulture);
+            }
+        }
+
+        public static string Menu_Experimental_Hint {
+            get {
+                return ResourceManager.GetString("Menu.Experimental.Hint", resourceCulture);
+            }
+        }
+
+        public static string Menu_Integrations_Delay {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.Delay", resourceCulture);
+            }
+        }
+
+        public static string Menu_Integrations_Before {
+            get {
+                return ResourceManager.GetString("Menu.Integrations.Before", resourceCulture);
+            }
+        }
+
+        public static string Common_LearnMore {
+            get {
+                return ResourceManager.GetString("Common.LearnMore", resourceCulture);
+            }
+        }
+
+        public static string Common_PleaseWait {
+            get {
+                return ResourceManager.GetString("Common.PleaseWait", resourceCulture);
+            }
+        }
+
+        public static string Discord_Private {
+            get {
+                return ResourceManager.GetString("Discord.Private", resourceCulture);
+            }
+        }
+
+        public static string Discord_Reserved {
+            get {
+                return ResourceManager.GetString("Discord.Reserved", resourceCulture);
+            }
+        }
+
+        public static string Discord_Join {
+            get {
+                return ResourceManager.GetString("Discord.Join", resourceCulture);
+            }
+        }
+
+        public static string Discord_Page {
+            get {
+                return ResourceManager.GetString("Discord.Page", resourceCulture);
+            }
+        }
+
+        public static string Discord_Creator {
+            get {
+                return ResourceManager.GetString("Discord.Creator", resourceCulture);
+            }
+        }
+
+        public static string Discord_Account {
+            get {
+                return ResourceManager.GetString("Discord.Account", resourceCulture);
+            }
+        }
+
+        public static string CustomTheme_SetupFailed {
+            get {
+                return ResourceManager.GetString("CustomTheme.SetupFailed", resourceCulture);
+            }
+        }
+
+        public static string CustomTheme_PreviewFailed {
+            get {
+                return ResourceManager.GetString("CustomTheme.PreviewFailed", resourceCulture);
+            }
+        }
+
+        public static string Channel_HttpError {
+            get {
+                return ResourceManager.GetString("Channel.HttpError", resourceCulture);
+            }
+        }
     }
 }

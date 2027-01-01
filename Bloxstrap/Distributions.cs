@@ -8,7 +8,7 @@ namespace Bloxstrap
 
         public static readonly Dictionary<DistributorType, string> ClientDistributions = new()
         {
-            { DistributorType.Global, "Global (Default)" },
+            { DistributorType.Global, "Quốc tế (mặc định)" },
             { DistributorType.VNGGames, "VNG (Việt Nam)" },
         };
 

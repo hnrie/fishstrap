@@ -1929,4 +1929,80 @@ Press cancel to go back.</value>
   <data name="Menu.Shortcuts.Game.Failed" xml:space="preserve">
     <value>Couldn't create the shortcut.</value>
   </data>
+  <data name="About.Build" xml:space="preserve">
+    <value>Build Information</value>
+  </data>
+  <data name="About.Timestamp" xml:space="preserve">
+    <value>Timestamp</value>
+  </data>
+  <data name="About.Machine" xml:space="preserve">
+    <value>Machine</value>
+  </data>
+  <data name="About.Hash" xml:space="preserve">
+    <value>Commit Hash</value>
+  </data>
+  <data name="About.Ref" xml:space="preserve">
+    <value>Commit Ref</value>
+  </data>
+  <data name="About.GPL" xml:space="preserve">
+    <value>GPL-3.0 License</value>
+  </data>
+  <data name="About.BSD" xml:space="preserve">
+    <value>BSD 3-Clause License</value>
+  </data>
+  <data name="Terminal.Copyright" xml:space="preserve">
+    <value>Copyright (C) Microsoft Corporation. All rights reserved.</value>
+  </data>
+  <data name="Terminal.Try" xml:space="preserve">
+    <value>Try the new cross-platform PowerShell https://aka.ms/pscore6</value>
+  </data>
+  <data name="Menu.Appearance.WindowHint" xml:space="preserve">
+    <value>Customize how the Roblox window looks like.</value>
+  </data>
+  <data name="Menu.Experimental.Title" xml:space="preserve">
+    <value>Experimental</value>
+  </data>
+  <data name="Menu.Experimental.Hint" xml:space="preserve">
+    <value>A collection of experimental settings. Be careful while using them, as they may or may not work as intended.</value>
+  </data>
+  <data name="Menu.Integrations.Delay" xml:space="preserve">
+    <value>Launch Delay</value>
+  </data>
+  <data name="Menu.Integrations.Before" xml:space="preserve">
+    <value>Pre Roblox Launch</value>
+  </data>
+  <data name="Common.LearnMore" xml:space="preserve">
+    <value>Learn more</value>
+  </data>
+  <data name="Common.PleaseWait" xml:space="preserve">
+    <value>Please wait...</value>
+  </data>
+  <data name="Discord.Private" xml:space="preserve">
+    <value>In a private server</value>
+  </data>
+  <data name="Discord.Reserved" xml:space="preserve">
+    <value>In a reserved server</value>
+  </data>
+  <data name="Discord.Join" xml:space="preserve">
+    <value>Join server</value>
+  </data>
+  <data name="Discord.Page" xml:space="preserve">
+    <value>See game page</value>
+  </data>
+  <data name="Discord.Creator" xml:space="preserve">
+    <value>by {0}</value>
+  </data>
+  <data name="Discord.Account" xml:space="preserve">
+    <value>Playing on {0} (@{1})</value>
+  </data>
+  <data name="CustomTheme.SetupFailed" xml:space="preserve">
+    <value>Failed to setup custom bootstrapper: {0}.
+Defaulting to Fluent.</value>
+  </data>
+  <data name="CustomTheme.PreviewFailed" xml:space="preserve">
+    <value>Failed to preview theme: {0}</value>
+  </data>
+  <data name="Channel.HttpError" xml:space="preserve">
+    <value>An http error has occured ({0})</value>
+  </data>
 </root>

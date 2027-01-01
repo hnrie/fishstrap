@@ -75,7 +75,6 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             {
                 Icon = new TaskDialogIcon(App.Settings.Prop.BootstrapperIcon.GetIcon()),
                 Caption = App.Settings.Prop.BootstrapperTitle,
-                RightToLeftLayout = Locale.RightToLeft,
 
                 Buttons = { TaskDialogButton.Cancel },
                 ProgressBar = new TaskDialogProgressBar()
@@ -84,7 +83,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 }
             };
 
-            _message = "Please wait...";
+            _message = Strings.Common_PleaseWait;
             _cancelEnabled = false;
 
             _dialogPage.Buttons[0].Click += ButtonCancel_Click;

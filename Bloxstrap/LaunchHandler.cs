@@ -128,7 +128,7 @@ namespace Bloxstrap
                 Frontend.ShowMessageBox("You are about to install a QA build of Bloxstrap. The red window border indicates that this is a QA build.\n\nQA builds are handled completely separately of your standard installation, like a virtual environment.", MessageBoxImage.Information);
 #endif
 
-                new LanguageSelectorDialog().ShowDialog();
+                new RegionalSettingsDialog().ShowDialog();
 
                 var installer = new UI.Elements.Installer.MainWindow();
                 installer.ShowDialog();

@@ -14,7 +14,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper.Base
         private bool _isClosing;
 
         #region UI Elements
-        protected virtual string _message { get; set; } = "Please wait...";
+        protected virtual string _message { get; set; } = Strings.Common_PleaseWait;
         protected virtual ProgressBarStyle _progressStyle { get; set; }
         protected virtual int _progressValue { get; set; }
         protected virtual int _progressMaximum { get; set; }
@@ -119,12 +119,6 @@ namespace Bloxstrap.UI.Elements.Bootstrapper.Base
         {
             Text = App.Settings.Prop.BootstrapperTitle;
             Icon = App.Settings.Prop.BootstrapperIcon.GetIcon();
-
-            if (Locale.RightToLeft)
-            {
-                this.RightToLeft = RightToLeft.Yes;
-                this.RightToLeftLayout = true;
-            }
         }
 
         #region WinForms event handlers

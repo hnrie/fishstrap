@@ -418,7 +418,7 @@ namespace Bloxstrap.Integrations
                 var userDetails = await UserDetails.Fetch(activity.UserId);
 
                 smallImage = userDetails.Thumbnail.ImageUrl!;
-                smallImageText = $"Playing on {userDetails.Data.DisplayName} (@{userDetails.Data.Name})"; // i.e. "axell (@Axelan_se)"
+                smallImageText = string.Format(Strings.Discord_Account, userDetails.Data.DisplayName, userDetails.Data.Name); // i.e. "axell (@Axelan_se)"
             }
 
             if (!_activityWatcher.InGame || placeId != activity.PlaceId)
@@ -429,9 +429,9 @@ namespace Bloxstrap.Integrations
 
             string status = _activityWatcher.Data.ServerType switch
             {
-                ServerType.Private => "In a private server",
-                ServerType.Reserved => "In a reserved server",
-                _ => $"by {universeDetails.Data.Creator.Name}" + (universeDetails.Data.Creator.HasVerifiedBadge ? " ☑️" : "")
+                ServerType.Private => Strings.Discord_Private,
+                ServerType.Reserved => Strings.Discord_Reserved,
+                _ => string.Format(Strings.Discord_Creator, universeDetails.Data.Creator.Name) + (universeDetails.Data.Creator.HasVerifiedBadge ? " ☑️" : "")
             };
 
             string universeName = universeDetails.Data.Name;
@@ -499,7 +499,7 @@ namespace Bloxstrap.Integrations
                 {
                     buttons.Add(new Button
                     {
-                        Label = "Join server",
+                        Label = Strings.Discord_Join,
                         Url = data.GetInviteDeeplink(true, true)
                     });
                 }
@@ -507,7 +507,7 @@ namespace Bloxstrap.Integrations
 
             buttons.Add(new Button
             {
-                Label = "See game page",
+                Label = Strings.Discord_Page,
                 Url = $"https://www.roblox.com/games/{data.PlaceId}"
             });
 

@@ -118,82 +118,82 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AutoUpdateFailed" xml:space="preserve">
-    <value>Fishstrap không thể tự động cập nhật lên phiên bản {0}. Xin hãy tải về chương trình cài đặt và cập nhật thủ công.</value>
+    <value>Fishstrap không thể tự động cập nhật lên phiên bản {0}. Vui lòng tải Fishstrap từ trang web và chạy để cập nhật thủ công.</value>
   </data>
   <data name="Bootstrapper.ConfirmLaunch" xml:space="preserve">
-    <value>Tiến trình Roblox hiện tại đang chạy, và việc khởi động tiến trình Roblox khác sẽ đóng nó. Bạn có chắc chắn muốn tiếp tục khởi động không?</value>
+    <value>Roblox đang chạy. Nếu bạn mở thêm một phiên Roblox, phiên hiện tại sẽ đóng. Bạn có chắc muốn tiếp tục không?</value>
   </data>
   <data name="Dialog.Connectivity.RobloxDown" xml:space="preserve">
-    <value>Roblox có thể đang có vấn đề. Xem {0} để có thêm thông tin.</value>
+    <value>Roblox có thể đang gặp sự cố. Xem {0} để biết thêm thông tin.</value>
   </data>
   <data name="Dialog.Connectivity.BadConnection" xml:space="preserve">
-    <value>Không thể kết nối, có thể là do kết nối internet kém hoặc bị chặn bởi tường lửa. Nếu kết nối của bạn bình thường, vui lòng kiểm tra lại xem phần mềm diệt virus có chặn Fishstrap không.</value>
+    <value>Không thể kết nối, có thể do mạng Internet yếu hoặc tường lửa chặn kết nối. Nếu mạng vẫn hoạt động tốt, hãy kiểm tra xem phần mềm diệt vi-rút có chặn Fishstrap không.</value>
+  </data>
+  <data name="Dialog.Connectivity.MatchmakingFailed" xml:space="preserve">
+    <value>BetterMatchmaking sẽ bị tắt trong phiên này.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Bạn phải cài đặt Fishstrap trước khi gỡ cài đặt nó.</value>
+    <value>Bạn cần cài đặt Fishstrap trước khi có thể gỡ cài đặt.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Fishstrap không có đủ dung lượng ổ cứng để tải và cài đặt Roblox. Hãy giải phóng dung lượng và thử lại.</value>
+    <value>Không đủ dung lượng ổ đĩa để Fishstrap tải xuống và cài đặt Roblox. Hãy giải phóng bớt dung lượng rồi thử lại.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Đang áp dụng những chỉnh sửa cho Roblox...</value>
+    <value>Đang áp dụng các bản sửa đổi cho Roblox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
-    <value>Đang cấu hình {product}...</value>
+    <value>Đang thiết lập {product}...</value>
   </data>
   <data name="Bootstrapper.Status.Connecting" xml:space="preserve">
-    <value>Đang kết nối đến Roblox...</value>
+    <value>Đang kết nối với Roblox...</value>
   </data>
   <data name="Bootstrapper.Status.Installing" xml:space="preserve">
     <value>Đang cài đặt {product}...</value>
   </data>
   <data name="Bootstrapper.Status.InstallingWebView2" xml:space="preserve">
-    <value>Đang cài đặt WebView2, xin hãy chờ đợi...</value>
+    <value>Đang cài đặt WebView2, vui lòng đợi...</value>
   </data>
   <data name="Bootstrapper.Status.Starting" xml:space="preserve">
     <value>Đang khởi động {product}...</value>
-    <comment>"Starting Roblox" or "Starting Roblox Studio"</comment>
   </data>
   <data name="Bootstrapper.Status.Upgrading" xml:space="preserve">
-    <value>Đang cập nhật {product}...</value>
+    <value>Đang nâng cấp {product}...</value>
   </data>
   <data name="Bootstrapper.Status.WaitingOtherInstances" xml:space="preserve">
-    <value>Đang đợi các tiến trình khác...</value>
+    <value>Đang đợi các phiên khác...</value>
   </data>
   <data name="Bootstrapper.StylePreview.ImageCancel" xml:space="preserve">
-    <value>Đang xem trước thiết kế - Nhấn vào nút X ở trên góc phải để đóng</value>
-    <comment>Text for style previews that use an X button. Currently only applies to Byfron</comment>
+    <value>Xem trước kiểu giao diện - Nhấp vào nút X ở góc trên bên phải để đóng</value>
   </data>
   <data name="Bootstrapper.StylePreview.TextCancel" xml:space="preserve">
-    <value>Xem trước thiết kế - Bấm Hủy để đóng</value>
-    <comment>Text for style previews that use text button that says "Cancel"</comment>
+    <value>Xem trước kiểu giao diện - Nhấp vào Hủy để đóng</value>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Fishstrap đã được gỡ cài đặt thành công</value>
+    <value>Đã gỡ cài đặt Fishstrap thành công</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Bạn phải tắt Roblox trước khi gỡ cài đặt Fishstrap. Bạn có muốn đóng Roblox ngay bây giờ không?</value>
+    <value>Roblox đang chạy. Bạn cần đóng Roblox trước khi gỡ cài đặt Fishstrap. Bạn có muốn đóng Roblox ngay không?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
-    <value>Roblox yêu cầu sử dụng các thành phần của Windows Media Foundation. Có vẻ như bạn đang thiếu chúng, có thể là do bạn đang sử dụng phiên bản N của Windows. Vui lòng cài đặt chúng trước, sau đó khởi chạy Roblox.</value>
+    <value>Roblox cần các thành phần của Windows Media Foundation. Máy bạn có vẻ đang thiếu các thành phần này, có thể do bạn dùng Windows phiên bản N. Hãy cài đặt các thành phần này rồi khởi động Roblox.</value>
   </data>
   <data name="Common.AddSingle" xml:space="preserve">
-    <value>Thêm</value>
+    <value>Thêm một mục</value>
   </data>
   <data name="Common.Browse" xml:space="preserve">
-    <value>Chọn</value>
+    <value>Duyệt</value>
   </data>
   <data name="Common.Cancel" xml:space="preserve">
-    <value>Huỷ</value>
+    <value>Hủy</value>
   </data>
   <data name="Common.Close" xml:space="preserve">
     <value>Đóng</value>
   </data>
   <data name="Common.Delete" xml:space="preserve">
-    <value>Xoá</value>
+    <value>Xóa</value>
   </data>
   <data name="Common.DiscordRichPresence" xml:space="preserve">
-    <value>Trạng thái hoạt động Discord</value>
+    <value>Trạng thái hoạt động trên Discord</value>
   </data>
   <data name="Common.Help" xml:space="preserve">
     <value>Trợ giúp</value>
@@ -202,13 +202,13 @@
     <value>Nhập JSON</value>
   </data>
   <data name="Common.OpenLogFile" xml:space="preserve">
-    <value>Mở tệp log</value>
+    <value>Mở tệp nhật ký</value>
   </data>
   <data name="Common.Miscellaneous" xml:space="preserve">
     <value>Khác</value>
   </data>
   <data name="Common.Name" xml:space="preserve">
-    <value>Tên </value>
+    <value>Tên</value>
   </data>
   <data name="Common.New" xml:space="preserve">
     <value>Mới</value>
@@ -217,14 +217,13 @@
     <value>Không</value>
   </data>
   <data name="Common.OK" xml:space="preserve">
-    <value>OK</value>
+    <value>Đồng ý</value>
   </data>
   <data name="Common.Presets" xml:space="preserve">
-    <value>Các cài đặt định sẵn</value>
+    <value>Thiết lập sẵn</value>
   </data>
   <data name="Common.Reset" xml:space="preserve">
-    <value>Cài đặt lại</value>
-    <comment>In the context of resetting something to a default value</comment>
+    <value>Đặt lại</value>
   </data>
   <data name="Common.Value" xml:space="preserve">
     <value>Giá trị</value>
@@ -239,26 +238,33 @@
     <value>Đóng Roblox</value>
   </data>
   <data name="ContextMenu.CloseRobloxMessage" xml:space="preserve">
-    <value>Bạn có thật sự muốn đóng Roblox? Điều này sẽ buộc kết thúc tiến trình.</value>
+    <value>Bạn có chắc muốn đóng Roblox không? Thao tác này sẽ buộc tiến trình dừng lại.</value>
   </data>
   <data name="ContextMenu.CopyDeeplinkInvite" xml:space="preserve">
-    <value>Sao chép liên kết lời mời trực tiếp</value>
+    <value>Sao chép liên kết mời trực tiếp</value>
   </data>
   <data name="ContextMenu.ServerInformation.CopyInstanceId" xml:space="preserve">
-    <value>Sao chép ID máy chủ</value>
+    <value>Sao chép ID phiên</value>
   </data>
   <data name="ContextMenu.ServerInformation.InstanceId" xml:space="preserve">
-    <value>ID máy chủ</value>
+    <value>ID phiên</value>
   </data>
   <data name="ContextMenu.ServerInformation.Location" xml:space="preserve">
     <value>Vị trí</value>
   </data>
+  <data name="ContextMenu.ServerInformation.Uptime" xml:space="preserve">
+    <value>Thời gian hoạt động</value>
+  </data>
   <data name="ContextMenu.ServerInformation.Notification.Text" xml:space="preserve">
-    <value>Được đặt tại: {0}
-Bấm để biết thêm thông tin</value>
+    <value>Vị trí: {0}
+Nhấp để biết thêm thông tin</value>
+  </data>
+  <data name="ContextMenu.ServerDetails.Notification.Text" xml:space="preserve">
+    <value>Vị trí: {0}
+Thời gian hoạt động: {1}</value>
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Public" xml:space="preserve">
-    <value>Đã kết nối đến máy chủ công khai</value>
+    <value>Đã kết nối với máy chủ công khai</value>
   </data>
   <data name="ContextMenu.ServerInformation.Title" xml:space="preserve">
     <value>Thông tin máy chủ</value>
@@ -267,7 +273,7 @@ Bấm để biết thêm thông tin</value>
     <value>Loại</value>
   </data>
   <data name="Dialog.AddFastFlag.Title" xml:space="preserve">
-    <value>Thêm Fast Flag</value>
+    <value>Thêm tùy chọn nâng cao</value>
   </data>
   <data name="Dialog.Connectivity.MoreInfo" xml:space="preserve">
     <value>Thông tin thêm:</value>
@@ -276,58 +282,57 @@ Bấm để biết thêm thông tin</value>
     <value>Lỗi kết nối</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Fishstrap không thể kết nối tới {0}</value>
-    <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
+    <value>Fishstrap không thể kết nối với {0}</value>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
-    <value>Sao chép dữ liệu log</value>
+    <value>Sao chép nội dung nhật ký</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Một trường hợp ngoại lệ đã xảy ra khi đang chạy Fishstrap</value>
+    <value>Đã xảy ra lỗi khi chạy Fishstrap/Bloxstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Hãy xem qua [Bloxstrap Wiki]({0}) trước để xem nếu vấn đề này đã được khắc phục chưa
+    <value>Trước tiên, hãy xem [Bloxstrap Wiki]({0}) để biết sự cố này đã có cách khắc phục chưa.
 
-Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản copy của tệp log vừa được tạo.</value>
+Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp nhật ký vừa tạo.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Lỗi ngoại lệ Fishstrap</value>
+    <value>Lỗi Fishstrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
-    <value>Tuỳ chỉnh</value>
+    <value>Tùy chỉnh</value>
   </data>
   <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
-    <value>Đầu năm 2015</value>
+    <value></value>
   </data>
   <data name="Enums.BootstrapperIcon.IconLate2015" xml:space="preserve">
     <value>Cuối năm 2015</value>
   </data>
   <data name="Enums.BootstrapperStyle.ByfronDialog" xml:space="preserve">
-    <value>Giả lập Byfron (2023)</value>
+    <value>Mô phỏng Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
     <value>Fishstrap (Cổ điển)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Fishstrap (Xuyên thấu)</value>
+    <value>Fishstrap (Kính)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
-    <value>Legacy (2008-2011)</value>
+    <value>Cổ điển (2008 - 2011)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2011" xml:space="preserve">
-    <value>Legacy (2011 - 2014)</value>
+    <value>Cổ điển (2011 - 2014)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ProgressDialog" xml:space="preserve">
-    <value>Roblox (~2014)</value>
+    <value>Roblox (2014~2025)</value>
   </data>
   <data name="Enums.BootstrapperStyle.VistaDialog" xml:space="preserve">
     <value>Vista (2008 - 2011)</value>
   </data>
   <data name="Enums.CursorType.From2006" xml:space="preserve">
-    <value>2006 (Cartoony)</value>
+    <value>2006 (Hoạt hình)</value>
   </data>
   <data name="Enums.CursorType.From2013" xml:space="preserve">
-    <value>2013 (Angular)</value>
+    <value>2013 (Góc cạnh)</value>
   </data>
   <data name="Enums.EmojiType.Catmoji" xml:space="preserve">
     <value>Catmoji</value>
@@ -345,22 +350,22 @@ Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản co
     <value>Windows 8</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V1" xml:space="preserve">
-    <value>2015 (Phiên bản 1)</value>
+    <value>2015 (V1)</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V2" xml:space="preserve">
-    <value>2020 (Phiên bản 2)</value>
+    <value>2020 (V2)</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4" xml:space="preserve">
-    <value>2023 (Phiên bản 4)</value>
+    <value>2023 (V4)</value>
   </data>
   <data name="Enums.FlagPresets.LightingMode.Default" xml:space="preserve">
-    <value>Được chọn bởi trò chơi</value>
+    <value>Do trò chơi chọn</value>
   </data>
   <data name="Enums.FlagPresets.LightingMode.Future" xml:space="preserve">
-    <value>Future (Giai Đoạn 3)</value>
+    <value>Future (Giai đoạn 3)</value>
   </data>
   <data name="Enums.FlagPresets.LightingMode.ShadowMap" xml:space="preserve">
-    <value>Shadow Map (Giai Đoạn 2)</value>
+    <value>Shadow Map (Giai đoạn 2)</value>
   </data>
   <data name="Enums.FlagPresets.LightingMode.Voxel" xml:space="preserve">
     <value>Voxel (Giai đoạn 1)</value>
@@ -378,7 +383,7 @@ Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản co
     <value>Máy chủ công khai</value>
   </data>
   <data name="Enums.ServerType.Reserved" xml:space="preserve">
-    <value>Máy chủ dự phòng</value>
+    <value>Máy chủ dành riêng</value>
   </data>
   <data name="Enums.Theme.Dark" xml:space="preserve">
     <value>Tối</value>
@@ -387,135 +392,134 @@ Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản co
     <value>Sáng</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Fishstrap đã được cập nhật lên phiên bản v{0}</value>
+    <value>Đã nâng cấp Fishstrap lên v{0}</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Phiên bản Fishstrap bạn đã mở khác với phiên bản đã cài đặt hiện tại.
-Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
+    <value>Phiên bản Fishstrap bạn vừa mở khác với phiên bản đang cài đặt.
+Bạn có muốn nâng cấp phiên bản đang cài đặt không?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
-    <value>Những người đóng góp</value>
+    <value>Người đóng góp</value>
   </data>
   <data name="Menu.About.Contributors.Code" xml:space="preserve">
-    <value>Lập trình</value>
+    <value>Mã nguồn</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Đây là những người có đóng góp nổi bật cho Fishstrap, giúp nó được như bây giờ.</value>
+    <value>Đây là những người đã có nhiều đóng góp quan trọng giúp Fishstrap/Bloxstrap được như ngày nay.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
-    <value>Quyên góp ý tưởng</value>
+    <value>Ý tưởng tính năng</value>
   </data>
   <data name="Menu.About.Contributors.SpecialThanks" xml:space="preserve">
-    <value>Lời cảm ơn sâu sắc</value>
+    <value>Đặc biệt cảm ơn</value>
   </data>
   <data name="Menu.About.Description" xml:space="preserve">
-    <value>Một trình khởi động phụ dành cho Roblox với các tính năng đa dạng.</value>
+    <value>Một nhánh phát triển từ Bloxstrap.</value>
   </data>
   <data name="Menu.About.DiscordServer" xml:space="preserve">
     <value>Máy chủ Discord</value>
   </data>
   <data name="Menu.About.GithubRepository" xml:space="preserve">
-    <value>Trang GitHub</value>
+    <value>Kho mã nguồn GitHub</value>
   </data>
   <data name="Menu.About.HelpInformation" xml:space="preserve">
     <value>Trợ giúp và thông tin</value>
   </data>
   <data name="Menu.About.Licenses" xml:space="preserve">
-    <value>Các giấy phép</value>
+    <value>Giấy phép</value>
   </data>
   <data name="Menu.About.Licenses.BSD2" xml:space="preserve">
-    <value>Giấy phép BSD 2-Clause</value>
+    <value>Giấy phép BSD 2 điều khoản</value>
   </data>
   <data name="Menu.About.Licenses.MIT" xml:space="preserve">
     <value>Giấy phép MIT</value>
   </data>
   <data name="Menu.About.ReportIssue" xml:space="preserve">
-    <value>Báo cáo một vấn đề</value>
+    <value>Báo sự cố</value>
   </data>
   <data name="Menu.About.Title" xml:space="preserve">
-    <value>Thông tin</value>
+    <value>Giới thiệu</value>
   </data>
   <data name="Menu.About.Version" xml:space="preserve">
     <value>Phiên bản {0}</value>
-    <comment>{0} is replaced with the version, i.e. "Version 2.8.0"</comment>
   </data>
   <data name="Menu.AllFiles" xml:space="preserve">
     <value>Tất cả các tệp</value>
   </data>
   <data name="Menu.AlreadyRunning.Caption" xml:space="preserve">
-    <value>Hãy nhớ rằng tất cả những sửa đổi của bạn sẽ không lập tức được áp dụng cho đến khi bạn đóng tất cả các tiến trình Roblox đang chạy hiện tại.</value>
+    <value>Một số thay đổi chỉ có hiệu lực sau khi bạn đóng tất cả các phiên Roblox đang mở.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Fishstrap đang hoạt động</value>
+    <value>Fishstrap đang chạy</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Description" xml:space="preserve">
-    <value>Bạn có thể làm nó khác biệt, có thể theo phong cách cổ điển, hoặc có thể làm nó nhìn y hệt như Roblox.</value>
+    <value>Bạn có thể chọn giao diện độc đáo, cổ điển hoặc giống hệt Roblox.</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Trình khởi động</value>
   </data>
   <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
-    <value>Tùy chỉnh những lựa chọn khác có thể chỉnh sửa.</value>
+    <value>Điều chỉnh các tùy chọn khác.</value>
   </data>
   <data name="Menu.Appearance.Customisation.Title" xml:space="preserve">
     <value>Tùy chỉnh</value>
   </data>
   <data name="Menu.Appearance.CustomisationIcon.Description" xml:space="preserve">
-    <value>Phải là tệp .ico đa dạng về kích thước từ 16px đến 128px. Đặt biểu tượng thành 'Tùy chỉnh' để sử dụng.</value>
+    <value>Bạn phải dùng tệp .ico chứa nhiều kích thước từ 16px đến 128px. Chọn 'Tùy chỉnh' trong mục Biểu tượng để dùng tệp này.</value>
   </data>
   <data name="Menu.Appearance.CustomisationIcon.Title" xml:space="preserve">
-    <value>Biểu tượng</value>
+    <value>Biểu tượng tùy chỉnh</value>
   </data>
   <data name="Menu.Appearance.CustomisationTitle.Description" xml:space="preserve">
-    <value>Văn bản sẽ được hiển thị trên tiêu đề của trình khởi động.</value>
+    <value>Văn bản hiển thị trên thanh tiêu đề của trình khởi động.</value>
   </data>
   <data name="Menu.Appearance.CustomisationTitle.Title" xml:space="preserve">
-    <value>Tiêu đề</value>
+    <value>Tiêu đề trình khởi động</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Chỉnh sửa giao diện của Fishstrap.</value>
+    <value>Tùy chỉnh giao diện Fishstrap.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
-    <value>Giao diện chung</value>
+    <value>Chủ đề chung</value>
   </data>
   <data name="Menu.Appearance.Icon.Description" xml:space="preserve">
-    <value>Chọn biểu tượng nên được sử dụng.</value>
+    <value>Chọn biểu tượng cho trình khởi động.</value>
   </data>
   <data name="Menu.Appearance.Icon.Title" xml:space="preserve">
-    <value>Biểu tượng</value>
+    <value>Biểu tượng trình khởi động</value>
   </data>
   <data name="Menu.Appearance.Preview" xml:space="preserve">
     <value>Xem trước</value>
   </data>
   <data name="Menu.Appearance.Style.Description" xml:space="preserve">
-    <value>Chọn cách hiển thị. Giao diện tối không áp dụng cho Legacy và Vista.</value>
+    <value>Chọn kiểu giao diện. Chủ đề tối không áp dụng cho Cổ điển/Vista.</value>
   </data>
   <data name="Menu.Appearance.Style.Title" xml:space="preserve">
-    <value>Giao diện</value>
+    <value>Kiểu giao diện</value>
   </data>
   <data name="Menu.Appearance.Title" xml:space="preserve">
     <value>Giao diện</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Fishstrap sẽ tự động kiểm tra và cập nhật khi chạy Roblox.</value>
+    <value>Fishstrap sẽ tự động kiểm tra và cài đặt bản cập nhật khi bạn khởi động Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
     <value>Tự động cập nhật Fishstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
-    <value>Ngăn chặn việc tắt trò chơi hiện tại khi bạn vô tình khởi động trò chơi khác.</value>
+    <value>Tránh đóng trò chơi hiện tại khi bạn vô tình mở trò chơi khác.</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Title" xml:space="preserve">
-    <value>Hiển thị thông báo xác nhận khi mở một tiến trình Roblox khác</value>
+    <value>Hỏi xác nhận khi mở thêm một phiên Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Tùy chỉnh Fishstrap sẽ làm gì khi khởi động Roblox.</value>
+    <value>Thiết lập cách Fishstrap hoạt động khi khởi động Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
-    <value>Roblox sẽ cài đặt lại vào lần khởi động tiếp theo.</value>
+    <value>Roblox sẽ được cài đặt lại từ đầu vào lần khởi động tiếp theo.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Title" xml:space="preserve">
-    <value>Bắt buộc cài đặt lại Roblox</value>
+    <value>Buộc cài đặt lại Roblox</value>
   </data>
   <data name="Menu.Behaviour.Title" xml:space="preserve">
     <value>Trình khởi động</value>
@@ -524,143 +528,146 @@ Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
     <value>Thêm mới</value>
   </data>
   <data name="Menu.FastFlagEditor.AlreadyExists" xml:space="preserve">
-    <value>Flag này đã tồn tại.</value>
+    <value>Đã có một cờ mang tên này.</value>
   </data>
   <data name="Menu.FastFlagEditor.Back" xml:space="preserve">
     <value>Quay lại</value>
   </data>
   <data name="Menu.FastFlagEditor.BannerText" xml:space="preserve">
-    <value>Sử dụng sai cách có thể dẫn đến mất ổn định hay những điều không mong muốn.</value>
-    <comment>The element that this string is rendered in *cannot be wrapped* and may be truncated when displayed if too long. If so, try and paraphrase a shortened version.</comment>
+    <value>Dùng sai cách có thể khiến trò chơi hoạt động không ổn định hoặc gặp sự cố ngoài ý muốn.</value>
   </data>
   <data name="Menu.FastFlagEditor.BannerTitle" xml:space="preserve">
-    <value>Sử dụng một cách cẩn thận.</value>
+    <value>Hãy thận trọng khi sử dụng.</value>
   </data>
   <data name="Menu.FastFlagEditor.ConflictingImport" xml:space="preserve">
-    <value>Một số Flag bạn đang nhập vào đã có những giá trị được định sẵn. Bạn có muốn ghi đè giá trị hiện tại của chúng với những giá trị sau đây được đề ra trong bản nhập vào?
+    <value>Một số cờ bạn đang nhập đã có giá trị. Bạn có muốn ghi đè các giá trị hiện tại bằng giá trị mới không?
 
-Có {0} Flag đang xung đột:
+Có {0} cờ bị xung đột:
 {1}</value>
-    <comment>{0} is a number, {1} is a comma-separated list</comment>
   </data>
   <data name="Menu.FastFlagEditor.DeleteSelected" xml:space="preserve">
-    <value>Xoá</value>
+    <value>Xóa các mục đã chọn</value>
   </data>
   <data name="Menu.FastFlagEditor.Description" xml:space="preserve">
-    <value>Quản lý Fast Flag của bạn. Nhấn đúp chuột vào một cột để chỉnh sửa.</value>
+    <value>Quản lý tùy chọn nâng cao của bạn. Nhấp đúp vào một cột để chỉnh sửa.</value>
   </data>
   <data name="Menu.FastFlagEditor.ExportJson" xml:space="preserve">
     <value>Xuất JSON</value>
   </data>
   <data name="Menu.FastFlagEditor.InvalidCharacter" xml:space="preserve">
-    <value>Flag '{0}' không hợp lệ vì tên chỉ có thể chứa chữ cái, số và dấu gạch dưới</value>
+    <value>Mục '{0}' không hợp lệ vì tên chỉ được chứa chữ cái, chữ số và dấu gạch dưới</value>
   </data>
   <data name="Menu.FastFlagEditor.InvalidJSON" xml:space="preserve">
-    <value>JSON mà bạn đã nhập có vẻ không hợp lệ. Vui lòng kiểm tra lần nữa và thử lại.
+    <value>JSON bạn vừa nhập có vẻ không hợp lệ. Hãy kiểm tra lại rồi thử lại.
 
 Thông tin thêm:
 {0}</value>
-    <comment>{0} is an exception message</comment>
   </data>
   <data name="Menu.FastFlagEditor.InvalidPrefix" xml:space="preserve">
-    <value>Flag '{0}' không hợp lệ vì tên phải bắt đầu với FFlag, DFInt, v. v</value>
+    <value>Mục '{0}' không hợp lệ vì tên phải bắt đầu bằng FFlag, DFInt, v.v.</value>
   </data>
   <data name="Menu.FastFlagEditor.JsonCopiedToClipboard" xml:space="preserve">
     <value>Đã sao chép vào bộ nhớ tạm.</value>
   </data>
   <data name="Menu.FastFlagEditor.LargeConfig" xml:space="preserve">
-    <value>Có vẻ như bạn đang nhập một cấu hình rất lớn. Bạn chỉ nên nhập những cấu hình mà bạn chắc chắn hiểu. KHÔNG dán một cách bừa bãi các cấu hình do người khác tạo. Nếu tiếp tục, rất có thể bạn sẽ gặp phải vấn đề về độ ổn định và gặp phải những thay đổi không mong muốn.
+    <value>Có vẻ bạn đang nhập một cấu hình rất lớn. Bạn chỉ nên nhập những cấu hình mà bạn hiểu rõ. KHÔNG dán cấu hình của người khác khi chưa hiểu rõ. Nếu tiếp tục, rất có thể trò chơi sẽ hoạt động không ổn định và có những thay đổi ngoài ý muốn.
 
-Bạn có chắc chắn muốn tiếp tục không?</value>
+Bạn có chắc muốn tiếp tục không?</value>
   </data>
   <data name="Menu.FastFlagEditor.Search" xml:space="preserve">
     <value>Tìm kiếm</value>
   </data>
   <data name="Menu.FastFlagEditor.ShowPresetFlags" xml:space="preserve">
-    <value>Hiển thị các flag cài sẵn</value>
+    <value>Hiện các cờ đã thiết lập sẵn</value>
   </data>
   <data name="Menu.FastFlagEditor.Title" xml:space="preserve">
-    <value>Trình chỉnh sửa Fast Flag</value>
+    <value>Trình chỉnh sửa tùy chọn nâng cao</value>
   </data>
   <data name="Menu.FastFlagEditor.Warning.Back" xml:space="preserve">
     <value>Quay lại</value>
   </data>
   <data name="Menu.FastFlagEditor.Warning.Continue" xml:space="preserve">
-    <value>Tôi biết tôi đang làm gì</value>
+    <value>Tôi biết mình đang làm gì</value>
   </data>
   <data name="Menu.FastFlagEditor.Warning.Header" xml:space="preserve">
-    <value>Bạn có biết bạn đang làm gì không?</value>
+    <value>Bạn có biết mình đang làm gì không?</value>
   </data>
   <data name="Menu.FastFlagEditor.Warning.Text" xml:space="preserve">
-    <value>Fast Flag vô cùng mạnh mẽ vì chúng được thiết kế chỉ dành cho các kỹ sư Roblox sử dụng. Mặc dù có thể rất hữu ích, việc tự mình cài đặt cấu hình và chỉnh sửa có thể gây ra các vấn đề nghiêm trọng về tính ổn định và chức năng. ĐỪNG sử dụng trình chỉnh sửa nếu bạn không biết mình đang làm gì. 
+    <value>Các tùy chọn nâng cao này vốn dành cho kỹ sư Roblox. Nếu chỉnh sai, trò chơi có thể bị treo hoặc một số tính năng có thể ngừng hoạt động. Chỉ chỉnh khi bạn hiểu rõ tác dụng của từng tùy chọn.
 
-ĐỪNG sử dùng chức năng này để nhập những "danh sách flag" lớn được tạo nên bởi người khác với lời hứa cải thiện hiệu năng, chạy mượt hơn hoặc tương tự. Chúng có thể gặp những vấn đề được nêu ở trên và sẽ gây ra vấn đề nếu bạn thực sự không biết chúng đang thay đổi gì. Nếu bạn đang định làm điều đó, HÃY QUAY TRỞ LẠI.</value>
+Đừng nhập cả danh sách tùy chọn do người khác chia sẻ, dù họ hứa trò chơi sẽ chạy mượt hơn. Bạn khó biết danh sách đó thay đổi những gì và có thể gặp các lỗi kể trên. Nếu bạn định nhập một danh sách như vậy, hãy quay lại.</value>
   </data>
   <data name="Menu.FastFlags.Description" xml:space="preserve">
-    <value>Kiểm soát cụ thể các cấu hình, các thông số và tính năng của Roblox.</value>
+    <value>Điều chỉnh một số thông số và tính năng của bộ máy trò chơi Roblox.</value>
   </data>
   <data name="Menu.FastFlags.Editor.Description" xml:space="preserve">
-    <value>Quản lý Fast Flag của bạn. Sử dụng với sự thận trọng.</value>
-    <comment>Title is Menu.FastFlagEditor.Title</comment>
+    <value>Quản lý tùy chọn nâng cao của bạn. Hãy thận trọng khi sử dụng.</value>
   </data>
   <data name="Menu.FastFlags.Help.Description" xml:space="preserve">
-    <value>Tìm hiểu thêm về Fast Flag, tác dụng của các cài đặt này và cách sử dụng chúng.</value>
-    <comment>Title is Common.Help</comment>
+    <value>Tìm hiểu thêm về tùy chọn nâng cao, tác dụng và cách dùng các thiết lập sẵn này.</value>
   </data>
   <data name="Menu.FastFlags.Presets.D3DExclusiveFullscreenInfo" xml:space="preserve">
-    <value>Direct3D [toàn màn hình]({0}) bằng Alt+Enter đã được bật theo mặc định.</value>
+    <value>Theo mặc định, bạn có thể nhấn Alt+Enter để bật chế độ toàn màn hình độc quyền của Direct3D.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Description" xml:space="preserve">
-    <value>Roblox giảm chất lượng hiển thị của bạn tùy thuộc vào cách hiển thị được điều chỉnh trong Windows.</value>
+    <value>Roblox giảm chất lượng kết xuất hình ảnh tùy theo tỷ lệ hiển thị bạn đặt trong Windows.</value>
   </data>
   <data name="Menu.FastFlags.Presets.FixDisplayScaling.Title" xml:space="preserve">
-    <value>Giữ chất lượng hiển thị với tỷ lệ hiển thị</value>
+    <value>Giữ nguyên chất lượng kết xuất khi thay đổi tỷ lệ hiển thị</value>
   </data>
   <data name="Menu.FastFlags.Presets.RenderingMode.Title" xml:space="preserve">
     <value>Chế độ kết xuất</value>
   </data>
   <data name="Menu.FastFlags.Title" xml:space="preserve">
-    <value>Cài đặt Engine</value>
+    <value>Tùy chọn nâng cao</value>
   </data>
   <data name="Menu.FontFiles" xml:space="preserve">
-    <value>Các tệp phông chữ</value>
+    <value>Tệp phông chữ</value>
   </data>
   <data name="Menu.IconFiles" xml:space="preserve">
-    <value>Các tệp biểu tượng</value>
+    <value>Tệp biểu tượng</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Fishstrap không thể được cài đặt ở đây. Vui lòng chọn một vị trí khác, hoặc sử dụng vị trí mặc định bằng cách nhấp vào nút đặt lại.</value>
+    <value>Không thể cài đặt Fishstrap tại đây. Hãy chọn vị trí khác hoặc nhấp vào nút Đặt lại để dùng vị trí mặc định.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Thư mục bạn chọn cài đặt Fishstrap đã tồn tại và KHÔNG trống rỗng. Chúng tôi đặc biệt khuyến khích cài đặt Fishstrap vào thư mục độc lập của riêng nó.
+    <value>Thư mục bạn chọn để cài đặt Fishstrap đã tồn tại và KHÔNG trống. Bạn nên cài đặt Fishstrap trong một thư mục riêng.
 
-Đề xuất thay đổi sang vị trí như này:
+Vị trí đề xuất:
 {0}
 
-Bạn có muốn thay đổi đến vị trí được đề xuất không?
-Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</value>
-    <comment>{0} is a file path</comment>
+Bạn có muốn chuyển sang vị trí đề xuất không?
+Chọn 'Không' để bỏ qua cảnh báo này và tiếp tục cài đặt.</value>
   </data>
   <data name="Menu.InstallLocation.NotSet" xml:space="preserve">
-    <value>Bạn phải chọn địa điểm cài đặt</value>
+    <value>Bạn phải chọn vị trí cài đặt</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Fishstrap không có quyền ghi vào vị trí cài đặt mà bạn đã chọn. Vui lòng chọn địa điểm khác.</value>
+    <value>Fishstrap không có quyền ghi vào vị trí cài đặt bạn đã chọn. Hãy chọn vị trí khác.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Theo dõi hoạt động</value>
   </data>
   <data name="Menu.Integrations.AllowActivityJoining.Description" xml:space="preserve">
-    <value>Cho phép mọi người tham gia trò chơi bạn đang chơi hiện tại thông qua Discord của bạn.</value>
+    <value>Cho phép bất kỳ ai tham gia trò chơi bạn đang chơi qua hồ sơ Discord của bạn.</value>
   </data>
   <data name="Menu.Integrations.AllowActivityJoining.Title" xml:space="preserve">
-    <value>Cho phép tham gia hoạt động</value>
+    <value>Cho phép người khác chơi cùng</value>
+  </data>
+  <data name="Menu.Integrations.DiscordInvites.Title" xml:space="preserve">
+    <value>Cho phép lời mời qua Discord</value>
+  </data>
+  <data name="Menu.Integrations.DiscordInvites.Description" xml:space="preserve">
+    <value>Cho phép bạn bè chơi cùng bạn qua Discord. Tính năng này hoạt động trên máy chủ công khai và các máy chủ riêng bạn đã tham gia từ trang web.</value>
+  </data>
+  <data name="Dialog.DiscordInvites.JoinRequest" xml:space="preserve">
+    <value>{0} muốn tham gia trò chơi của bạn.</value>
   </data>
   <data name="Menu.Integrations.ShowAccountOnProfile.Description" xml:space="preserve">
-    <value>Hiển thị tài khoản Roblox bạn đang sử dụng lên trang cá nhân Discord của bạn.</value>
+    <value>Hiển thị tài khoản Roblox bạn đang dùng để chơi trên hồ sơ Discord của bạn.</value>
   </data>
   <data name="Menu.Integrations.ShowAccountOnProfile.Title" xml:space="preserve">
-    <value>Hiển thị tài khoản Roblox</value>
+    <value>Hiện tài khoản Roblox</value>
   </data>
   <data name="Menu.Integrations.Custom.AppLocation" xml:space="preserve">
     <value>Vị trí ứng dụng</value>
@@ -669,204 +676,185 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Tự động đóng khi Roblox đóng</value>
   </data>
   <data name="Menu.Integrations.Custom.Description" xml:space="preserve">
-    <value>Tại đây, bạn có thể chỉnh sửa các phần mềm sẽ được khởi động cùng Roblox khi Roblox khởi động.</value>
+    <value>Tại đây, bạn có thể thiết lập để các chương trình khác tự động khởi động cùng Roblox.</value>
   </data>
   <data name="Menu.Integrations.Custom.LaunchArgs" xml:space="preserve">
-    <value>Giá trị khởi chạy</value>
+    <value>Tham số khởi động</value>
   </data>
   <data name="Menu.Integrations.Custom.LaunchArgs.Placeholder" xml:space="preserve">
-    <value>Roblox hiện đang chạy!</value>
+    <value>Roblox đang chạy!</value>
   </data>
   <data name="Menu.Integrations.Custom.NewIntegration" xml:space="preserve">
     <value>Tích hợp mới</value>
   </data>
   <data name="Menu.Integrations.Custom.NoneSelected" xml:space="preserve">
-    <value>Không có tích hợp nào được lựa chọn, xin hãy chọn hoặc thêm một cái mới</value>
+    <value>Bạn chưa chọn tích hợp nào. Hãy chọn một tích hợp hoặc thêm tích hợp mới</value>
   </data>
   <data name="Menu.Integrations.Custom.Title" xml:space="preserve">
     <value>Tích hợp tùy chỉnh</value>
   </data>
   <data name="Menu.Integrations.Description" xml:space="preserve">
-    <value>Cấu hình chức năng bổ sung để đi kèm với Roblox.</value>
+    <value>Thiết lập các tính năng bổ sung để dùng cùng Roblox.</value>
   </data>
   <data name="Menu.Integrations.DesktopApp.Description" xml:space="preserve">
-    <value>Roblox sẽ đóng hoàn toàn khi thoát game thay vì về màn hình chính. [Có thể sẽ xảy ra lỗi!]({0})</value>
+    <value>Khi bạn rời trò chơi, Roblox sẽ đóng hoàn toàn thay vì quay lại ứng dụng. [Một số tính năng sẽ không hoạt động!]({0})</value>
   </data>
   <data name="Menu.Integrations.DesktopApp.Title" xml:space="preserve">
-    <value>Không thoát ra màn hình chính của Roblox</value>
+    <value>Không quay lại ứng dụng trên máy tính khi thoát</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Cho phép Fishstrap phát hiện bạn đang chơi trò Roblox gì. Một vài chức năng yêu cầu tính năng này.</value>
+    <value>Cho phép Fishstrap nhận biết bạn đang chơi trò chơi nào trên Roblox. Một số tính năng có thể cần thông tin này.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Bật theo dõi hoạt động</value>
   </data>
   <data name="Menu.Integrations.RequiresActivityTracking" xml:space="preserve">
-    <value>Tính năng này yêu cầu phải bật theo dõi hoạt động và ứng dụng Discord đã được cài đặt và đang chạy.
-[Tìm hiểu thêm]({0}).</value>
+    <value>Để dùng tính năng này, bạn cần bật theo dõi hoạt động, cài đặt và mở ứng dụng Discord trên máy tính. [Tìm hiểu thêm]({0}).</value>
   </data>
   <data name="Menu.Integrations.ShowGameActivity.Description" xml:space="preserve">
-    <value>Trò chơi Roblox mà bạn đang chơi sẽ hiện trên trang cá nhân Discord của bạn. [Không hoạt động?]({0})</value>
+    <value>Trò chơi Roblox bạn đang chơi sẽ hiện trên hồ sơ Discord của bạn. [Không hoạt động?]({0})</value>
   </data>
   <data name="Menu.Integrations.ShowGameActivity.Title" xml:space="preserve">
     <value>Hiển thị trò chơi đang chơi</value>
   </data>
   <data name="Menu.Integrations.QueryServerLocation.Description" xml:space="preserve">
-    <value>Khi ở trong trò chơi, bạn sẽ thấy được địa chỉ máy chủ của bạn thông qua [ipinfo.io]({0}).</value>
+    <value>Khi chơi, bạn có thể xem vị trí máy chủ qua [rovalra.com]({0}). Một số thông tin khác về máy chủ có thể được gửi đi.</value>
   </data>
   <data name="Menu.Integrations.QueryServerLocation.Title" xml:space="preserve">
-    <value>Tìm địa điểm của máy chủ</value>
+    <value>Tra cứu thông tin máy chủ</value>
   </data>
   <data name="Menu.Integrations.Title" xml:space="preserve">
-    <value>Các tích hợp</value>
+    <value>Tích hợp</value>
   </data>
   <data name="Menu.Mods.Description" xml:space="preserve">
-    <value>Quản lý và áp dụng các tệp mod cho Roblox.</value>
+    <value>Quản lý và áp dụng các bản sửa đổi cho tệp Roblox.</value>
   </data>
   <data name="Menu.Mods.Help.Description" xml:space="preserve">
-    <value>Xem thông tin về cách quản lý và tạo mod.</value>
-    <comment>Title is Common.Help</comment>
+    <value>Xem hướng dẫn quản lý và tạo bản sửa đổi.</value>
   </data>
   <data name="Menu.Mods.Misc.CustomFont.Choose" xml:space="preserve">
     <value>Chọn phông chữ...</value>
   </data>
   <data name="Menu.Mods.Misc.CustomFont.Description" xml:space="preserve">
-    <value>Kích cỡ phong chữ có thể được điều chỉnh trong phần Cài Đặt Engine.</value>
+    <value>Bạn có thể chỉnh cỡ chữ trong thẻ Cài đặt bộ máy trò chơi.</value>
   </data>
   <data name="Menu.Mods.Misc.CustomFont.Invalid" xml:space="preserve">
-    <value>Tệp bạn đã chọn có vẻ không phải là tệp phông chữ hợp lệ.</value>
+    <value>Tệp bạn chọn có vẻ không phải là tệp phông chữ hợp lệ.</value>
   </data>
   <data name="Menu.Mods.Misc.CustomFont.Remove" xml:space="preserve">
-    <value>Xoá phông chữ đã áp dụng</value>
+    <value>Gỡ phông chữ đang dùng</value>
   </data>
   <data name="Menu.Mods.Misc.CustomFont.Title" xml:space="preserve">
-    <value>Dùng phông chữ tuỳ chỉnh</value>
+    <value>Dùng phông chữ tùy chỉnh</value>
   </data>
   <data name="Menu.Mods.OpenModsFolder.Description" xml:space="preserve">
-    <value>Quản lí và tùy chỉnh mod Roblox ở đây.</value>
+    <value>Quản lý các bản sửa đổi Roblox tùy chỉnh tại đây.</value>
   </data>
   <data name="Menu.Mods.OpenModsFolder.Title" xml:space="preserve">
-    <value>Mở thư mục Mod</value>
+    <value>Mở thư mục Mods</value>
   </data>
   <data name="Menu.Mods.Presets.EmojiType.Description" xml:space="preserve">
-    <value>Lựa chọn loại emoji Roblox sẽ dùng.</value>
+    <value>Chọn kiểu biểu tượng cảm xúc cho Roblox.</value>
   </data>
   <data name="Menu.Mods.Presets.EmojiType.Title" xml:space="preserve">
-    <value>Loại emoji yêu thích</value>
+    <value>Kiểu biểu tượng cảm xúc ưa thích</value>
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Description" xml:space="preserve">
-    <value>Chọn giữa hai loại trỏ chuột Roblox cổ điển.</value>
+    <value>Chọn một trong hai kiểu con trỏ chuột cổ điển của Roblox.</value>
   </data>
   <data name="Menu.Mods.Presets.MouseCursor.Title" xml:space="preserve">
     <value>Con trỏ chuột</value>
   </data>
   <data name="Menu.Mods.Presets.OldAvatarEditor.Description" xml:space="preserve">
-    <value>Mang lại nền chỉnh sửa avatar cũ được sử dụng trong Roblox trước 2020.</value>
+    <value>Khôi phục hình nền của trình chỉnh sửa nhân vật trong ứng dụng Roblox trước năm 2020.</value>
   </data>
   <data name="Menu.Mods.Presets.OldAvatarEditor.Title" xml:space="preserve">
-    <value>Sử dụng nền chỉnh sửa avatar cũ</value>
+    <value>Dùng hình nền cũ của trình chỉnh sửa nhân vật</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Description" xml:space="preserve">
-    <value>Một nỗ lực nhằm khôi phục lại những âm thanh nhân vật được sử dụng trước năm 2014.</value>
+    <value>Mô phỏng gần giống âm thanh nhân vật trước năm 2014.</value>
   </data>
   <data name="Menu.Mods.Presets.OldCharacterSounds.Title" xml:space="preserve">
-    <value>Mang lại âm thanh nhân vật cũ</value>
+    <value>Mô phỏng âm thanh nhân vật cũ</value>
   </data>
   <data name="Menu.Mods.Title" xml:space="preserve">
-    <value>Mod</value>
+    <value>Bản sửa đổi</value>
   </data>
   <data name="Menu.MoreInfo" xml:space="preserve">
-    <value>Bấm để biết thêm về tùy chọn này.</value>
+    <value>Nhấp để tìm hiểu thêm về tùy chọn này.</value>
   </data>
   <data name="Menu.Save" xml:space="preserve">
     <value>Lưu</value>
   </data>
   <data name="Menu.SettingsSaved.Message" xml:space="preserve">
-    <value>Các thay đổi sẽ có hiệu lực vào lần khởi động Roblox tiếp theo.</value>
+    <value>Các thay đổi sẽ có hiệu lực vào lần tới bạn mở Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Các chỉnh sửa đã được lưu!</value>
+    <value>Đã lưu cài đặt!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Cài Đặt Fishstrap</value>
+    <value>Cài đặt Fishstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Chọn ngôn ngữ ưa thích</value>
   </data>
   <data name="Dialog.LanguageSelector.Subtext" xml:space="preserve">
-    <value>Chọn một ngôn ngữ trước khi tiếp tục cài đặt.</value>
+    <value>Chọn ngôn ngữ trước khi tiếp tục cài đặt.
+Một số nội dung có thể chưa được dịch sang ngôn ngữ bạn chọn.</value>
   </data>
   <data name="Menu.Appearance.Language.Title" xml:space="preserve">
     <value>Ngôn ngữ</value>
   </data>
   <data name="Menu.Appearance.Language.Description" xml:space="preserve">
-    <value>Cần khởi động lại để áp dụng các thay đổi.</value>
+    <value>Bạn cần mở lại ứng dụng để các thay đổi có hiệu lực. Một số nội dung có thể chưa được dịch sang ngôn ngữ bạn chọn.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxLanguage.Title" xml:space="preserve">
-    <value>Cho phép sử dụng các ngôn ngữ không được hỗ trợ</value>
+    <value>Cho phép dùng ngôn ngữ mà Roblox không hỗ trợ</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxLanguage.Description" xml:space="preserve">
-    <value>Chỉ áp dụng với các trò chơi được khởi động từ trang web Roblox.</value>
+    <value>Chỉ áp dụng cho trò chơi mở từ trang web Roblox.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
-    <value>2023 (Phiên bản 4 + Giao diện người dùng mới)</value>
+    <value>2023 (V4 + giao diện mới)</value>
   </data>
   <data name="Menu.FastFlags.Presets.Categories.Rendering" xml:space="preserve">
-    <value>Kết xuất và chất lượng</value>
+    <value>Kết xuất và đồ họa</value>
   </data>
   <data name="Menu.FastFlags.Presets.Categories.UserInterface" xml:space="preserve">
-    <value>Giao diện người dùng và bố cục</value>
+    <value>Giao diện và bố cục</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Cho phép Fishstrap quản lý Fast Flag</value>
+    <value>Cho phép Fishstrap quản lý tùy chọn nâng cao</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
-    <value>Tắt tính năng này sẽ ngăn bất kỳ cài đặt nào ở đây được áp dụng vào Roblox.</value>
+    <value>Nếu bạn tắt tùy chọn này, mọi cài đặt ở đây sẽ không được áp dụng cho Roblox.</value>
   </data>
   <data name="Menu.FastFlags.Presets.MSAA.Title" xml:space="preserve">
     <value>Chất lượng khử răng cưa (MSAA)</value>
   </data>
   <data name="Menu.FastFlags.Presets.FullscreenTitlebar.Description" xml:space="preserve">
-    <value>Ngăn không cho thanh tiêu đề hiển thị mỗi khi bạn di chuyển chuột lên đầu màn hình.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.TextureQuality.Title" xml:space="preserve">
-    <value>Chất lượng bề mặt</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level0" xml:space="preserve">
-    <value>Mức 0 (Thấp nhất)</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level1" xml:space="preserve">
-    <value>Mức 1</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level2" xml:space="preserve">
-    <value>Mức 2</value>
-  </data>
-  <data name="Enums.FlagPresets.TextureQuality.Level3" xml:space="preserve">
-    <value>Mức 3 (Cao nhất)</value>
+    <value>Ngăn thanh này hiện ra khi bạn di chuột lên mép trên màn hình.</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownload" xml:space="preserve">
-    <value>Fishstrap không thể tải xuống Roblox</value>
+    <value>Fishstrap không thể tải Roblox xuống</value>
   </data>
   <data name="Dialog.Connectivity.UnableToDownloadReason" xml:space="preserve">
-    <value>Không thể tải xuống Roblox ngay bây giờ. Xin hãy đọc trang trợ giúp để biết thêm thông tin: {0}</value>
-    <comment>{0} is a URL</comment>
+    <value>Hiện không thể tải Roblox xuống. Vui lòng xem trang trợ giúp sau để biết thêm thông tin: {0}</value>
   </data>
   <data name="Common.ImportFromFile" xml:space="preserve">
     <value>Nhập từ tệp</value>
   </data>
   <data name="FileTypes.JSONFiles" xml:space="preserve">
-    <value>Các tệp JSON</value>
-    <comment>Shown in the open file dialog, where the file type selection dropdown is, e.g. "JSON files (*.json)"</comment>
+    <value>Tệp JSON</value>
   </data>
   <data name="Menu.FastFlagEditor.InvalidBoolValue" xml:space="preserve">
-    <value>Giá trị '{0}' không hợp lệ vì giá trị phải là boolean ("True" hoặc "False")</value>
-    <comment>Do not translate 'True' and 'False', those must stay in English</comment>
+    <value>Mục '{0}' không hợp lệ vì giá trị phải là kiểu logic ('True' hoặc 'False')</value>
   </data>
   <data name="Menu.FastFlagEditor.InvalidNumberValue" xml:space="preserve">
-    <value>Giá trị '{0}' không hợp lệ vì giá trị phải là một chữ số</value>
+    <value>Mục '{0}' không hợp lệ vì giá trị phải là một số</value>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Tệp log mới sẽ không được tạo cho lần khởi chạy này vì Fishstrap không thể ghi vào thư mục tại '{0}'</value>
+    <value>Lần khởi chạy này sẽ không có tệp nhật ký vì Fishstrap không thể ghi vào thư mục tại '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Mặc định</value>
@@ -875,23 +863,22 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Tự động</value>
   </data>
   <data name="Common.SystemDefault" xml:space="preserve">
-    <value>Mặc định hệ thống</value>
+    <value>Mặc định của hệ thống</value>
   </data>
   <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
-    <value>Giá trị '{0}' không hợp lệ vì bộ lọc trải nghiệm không được định dạng đúng.</value>
+    <value>Mục '{0}' không hợp lệ vì bộ lọc địa điểm sai định dạng.</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
     <value>Trình cài đặt Fishstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
-    <value>Chào mừng</value>
+    <value>Chào mừng bạn</value>
   </data>
   <data name="Installer.Install.Title" xml:space="preserve">
     <value>Cài đặt</value>
-    <comment>Refers to "Install" as a verb</comment>
   </data>
   <data name="Installer.Completion.Title" xml:space="preserve">
-    <value>Quá trình hoàn thành</value>
+    <value>Hoàn tất</value>
   </data>
   <data name="Common.Navigation.Back" xml:space="preserve">
     <value>Quay lại</value>
@@ -900,210 +887,206 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Tiếp theo</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Cảm ơn bạn đã tải xuống Fishstrap.
+    <value>Cảm ơn bạn đã tải Fishstrap.
 
-Các trang web chính thức duy nhất để tải Fishstrap là {0} và {1}, vì vậy hãy đảm bảo rằng bạn đã tải từ nguồn chính thức.
+Chỉ có hai trang web chính thức để tải Fishstrap là {0} và {1}. Hãy kiểm tra xem bạn đã tải từ một trong hai trang này chưa.
 
-Quá trình cài đặt này sẽ nhanh chóng và đơn giản, và sau khi cài đặt, bạn sẽ có thể cấu hình bất kỳ cài đặt nào của Fishstrap.</value>
-    <comment>{0} and {1} are URLs</comment>
+Quá trình cài đặt rất nhanh và đơn giản. Sau khi cài đặt, bạn có thể tùy chỉnh mọi cài đặt của Fishstrap.</value>
   </data>
   <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
-    <value>Bấm 'Tiếp' để tiếp tục.</value>
+    <value>Nhấp vào 'Tiếp theo' để tiếp tục.</value>
   </data>
   <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>Bạn đang cố cài đặt phiên bản {0} của Fishstrap, nhưng phiên bản mới nhất hiện tại là {1}. Bạn có muốn tải về không?</value>
+    <value>Bạn đang cài đặt Fishstrap phiên bản {0}, nhưng phiên bản mới nhất là {1}. Bạn có muốn tải phiên bản mới nhất không?</value>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
-    <value>Chọn nơi để cài đặt</value>
+    <value>Chọn nơi cài đặt</value>
   </data>
   <data name="Installer.Install.Location.Text" xml:space="preserve">
-    <value>Roblox sẽ được cài đặt đến mục này. Thay đổi nếu bạn muốn tải tất cả những trò chơi của bạn đến một ổ khác. Nếu không thì, khuyến khích là bạn giữ nguyên nó.</value>
+    <value>Roblox cũng sẽ được cài đặt tại đây. Nếu muốn cài đặt tất cả trò chơi trên một ổ đĩa riêng, bạn có thể đổi đường dẫn này. Nếu không, bạn nên giữ nguyên.</value>
   </data>
   <data name="Installer.Install.Location.DataFound" xml:space="preserve">
-    <value>Đã tìm thấy dữ liệu hiện có. Mod và cài đặt của bạn sẽ được khôi phục.</value>
+    <value>Đã tìm thấy dữ liệu cũ. Các bản sửa đổi và cài đặt của bạn sẽ được khôi phục.</value>
   </data>
   <data name="Common.Shortcuts" xml:space="preserve">
-    <value>Phím tắt</value>
+    <value>Lối tắt</value>
   </data>
   <data name="Common.Shortcuts.Desktop" xml:space="preserve">
-    <value>Biểu tượng màn hình chính</value>
+    <value>Biểu tượng trên màn hình nền</value>
   </data>
   <data name="Common.Shortcuts.StartMenu" xml:space="preserve">
-    <value>Biểu tượng Start Menu</value>
+    <value>Biểu tượng trong trình đơn Bắt đầu</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Fishstrap đã được cài đặt thành công.
+    <value>Đã cài đặt Fishstrap thành công.
 
-Roblox vẫn chưa được cài đặt, điều đó sẽ xảy ra khi bạn khởi chạy nó bằng Fishstrap lần đầu tiên. Tuy nhiên, trước khi thực hiện, có thể 
-bạn sẽ muốn định cấu hình cài đặt của Fishstrap trước.
+Roblox chưa được cài đặt. Fishstrap sẽ cài đặt Roblox vào lần đầu bạn mở Roblox bằng Fishstrap. Trước đó, bạn có thể tùy chỉnh cài đặt của Fishstrap.
 
-Ngoài ra, tránh sử dụng phím tắt "Roblox Player" để khởi chạy Roblox, vì Fishstrap sẽ không khởi chạy cùng Roblox. Nếu bạn không thấy Fishstrap hiển thị khi khởi chạy từ trang web, chỉ cần khởi chạy Roblox bằng Fishstrap một lần từ màn hình chính để khắc phục sự cố.
+Bạn cũng nên tránh mở Roblox bằng lối tắt "Roblox Player" vì Fishstrap sẽ không chạy cùng Roblox. Nếu Fishstrap không hiện khi bạn mở Roblox từ trang web, hãy mở Roblox bằng Fishstrap một lần từ màn hình nền để khắc phục.
 
 Bạn muốn làm gì?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Cấu hình cài đặt Fishstrap</value>
+    <value>Tùy chỉnh cài đặt Fishstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
-    <value>Chỉnh sửa tất cả những tính năng được cung cấp</value>
+    <value>Tùy chỉnh mọi tính năng của Fishstrap</value>
   </data>
   <data name="Installer.Completion.Launch.Title" xml:space="preserve">
-    <value>Cài đặt và khởi chạy Roblox</value>
+    <value>Cài đặt và mở Roblox</value>
   </data>
   <data name="Installer.Completion.Launch.Description" xml:space="preserve">
-    <value>Sẽ đưa bạn đến ứng dụng màn hình nền một khi tất cả đã xong</value>
+    <value>Ứng dụng trên máy tính sẽ mở khi mọi thứ hoàn tất</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
     <value>Gỡ cài đặt Fishstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Gỡ cài đặt Fishstrap sẽ xóa nó khỏi hệ thống của bạn, và tự động cấu hình lại trình khởi chạy mặc định của Roblox nếu nó vẫn được cài đặt.
+    <value>Thao tác này sẽ gỡ Fishstrap khỏi máy tính và tự động thiết lập lại trình khởi chạy mặc định của Roblox nếu trình này vẫn còn trên máy.
 
-Nếu bạn đang gỡ cài đặt hoặc cài đặt lại vì gặp sự cố với Roblox, hãy đọc [trang trợ giúp này]({0}) trước.
+Nếu bạn định gỡ hoặc cài đặt lại vì gặp sự cố với Roblox, hãy đọc [trang trợ giúp này]({0}) trước.
 
-Quá trình gỡ cài đặt có thể không tự dọn dẹp hoàn toàn, vì vậy có thể bạn sẽ cần phải dọn dẹp thủ công các tệp còn sót lại nơi Fishstrap đã được cài đặt.
+Trình gỡ cài đặt có thể không xóa hết các tệp. Bạn có thể cần tự xóa các tệp còn lại trong thư mục cài đặt Fishstrap.
 
 Fishstrap đã được cài đặt tại "{1}".</value>
   </data>
   <data name="Uninstaller.KeepData.Label" xml:space="preserve">
-    <value>Giữ lại các cài đặt và mod của tôi</value>
+    <value>Giữ lại cài đặt và các bản sửa đổi của tôi</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Chúng sẽ được giữ lại nơi Fishstrap đã được cài đặt, và sẽ tự động khôi phục sau khi cài đặt lại.</value>
+    <value>Các mục này sẽ được giữ trong thư mục cài đặt Fishstrap và tự động khôi phục khi bạn cài đặt lại.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Gỡ cài đặt</value>
   </data>
   <data name="LaunchMenu.LaunchRoblox" xml:space="preserve">
-    <value>Khởi chạy Roblox</value>
+    <value>Mở Roblox</value>
   </data>
   <data name="LaunchMenu.ConfigureSettings" xml:space="preserve">
-    <value>Cài đặt cấu hình</value>
+    <value>Tùy chỉnh cài đặt</value>
   </data>
   <data name="LaunchMenu.Wiki.Title" xml:space="preserve">
-    <value>Đang gặp vấn đề?</value>
+    <value>Bạn gặp sự cố?</value>
   </data>
   <data name="LaunchMenu.Wiki.Description" xml:space="preserve">
-    <value>Xem trang Wiki để tìm trợ giúp</value>
+    <value>Xem Wiki để được trợ giúp</value>
   </data>
   <data name="Bootstrapper.WebView2NotFound" xml:space="preserve">
-    <value>Hiện tại bạn chưa cài đặt WebView2 runtime. Một số tính năng của Roblox sẽ không hoạt động bình thường nếu không có nó, chẳng hạn như ứng dụng trên màn hình chính. Bạn có muốn tải nó ngay bây giờ không?</value>
+    <value>Bạn chưa cài đặt môi trường chạy WebView2. Nếu thiếu WebView2, một số tính năng của Roblox như ứng dụng trên máy tính sẽ không hoạt động bình thường. Bạn có muốn tải xuống ngay không?</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Fishstrap không thể tạo phím tắt cho màn hình chính và Start Menu. Hãy thử tạo chúng thông qua cài đặt.</value>
+    <value>Fishstrap không thể tạo lối tắt trên màn hình nền và trong trình đơn Bắt đầu. Hãy thử tạo lại sau trong phần cài đặt.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tìm xem [Bloxstrap Wiki]({0}) trước để xem nếu vấn đề này đã có phương pháp giải quyết.
+    <value>Trước tiên, hãy xem [Bloxstrap Wiki]({0}) để biết sự cố này đã có cách khắc phục chưa.
 
-Nếu không, thì hãy báo cáo vấn đề này đến người quản lí của bản sao này. ĐỪNG báo cáo vấn đề này đến GitHub của Fishstrap, bởi vì đây là một bản sao không chính thức.</value>
-    <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
+Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo lỗi trên GitHub của Bloxstrap vì đây là phiên bản không chính thức.</value>
   </data>
   <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
-    <value>Đây là các phím tắt chung giúp mở menu khởi chạy với nhiều lựa chọn. Các phím tắt cho các chức năng cụ thể có thể được tạo sau trong phần cài đặt.</value>
+    <value>Các lối tắt chung này mở trình đơn với nhiều tùy chọn khởi chạy. Bạn có thể tạo lối tắt cho từng chức năng sau trong phần cài đặt.</value>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Cấu hình cách Fishstrap có thể được khởi chạy.</value>
+    <value>Chọn cách mở nhanh Fishstrap.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Chung</value>
   </data>
   <data name="Menu.Shortcuts.General.Description" xml:space="preserve">
-    <value>Đây là những phím tắt mở ra menu chạy nhiều lựa chọn.</value>
+    <value>Các lối tắt này mở trình đơn với nhiều tùy chọn khởi chạy.</value>
   </data>
   <data name="Menu.Shortcuts.Function.Title" xml:space="preserve">
     <value>Chức năng</value>
   </data>
   <data name="Menu.Shortcuts.Function.Description" xml:space="preserve">
-    <value>Tạo phím tắt để truy cập nhanh vào các chức năng cụ thể. Chúng sẽ được đặt ở màn hình nền.</value>
+    <value>Tạo lối tắt để truy cập nhanh từng chức năng. Tất cả lối tắt sẽ nằm trên màn hình nền.</value>
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Private" xml:space="preserve">
-    <value>Đã kết nối đến máy chủ riêng</value>
+    <value>Đã kết nối với máy chủ riêng tư</value>
   </data>
   <data name="ContextMenu.ServerInformation.Notification.Title.Reserved" xml:space="preserve">
-    <value>Đã kết nối đến máy chủ dự phòng</value>
+    <value>Đã kết nối với máy chủ đặt trước</value>
   </data>
   <data name="Menu.Mods.Presets.EmojiType.Error" xml:space="preserve">
-    <value>Mod biểu cảm không thể được áp dụng tại thời điểm này.</value>
+    <value>Hiện không thể áp dụng bản sửa đổi biểu tượng cảm xúc.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Installer" xml:space="preserve">
-    <value>Hãy đợi cho quá trình cài đặt được hoàn thành.</value>
+    <value>Vui lòng chờ cài đặt xong.</value>
   </data>
   <data name="Dialog.AlreadyRunning.Uninstaller" xml:space="preserve">
-    <value>Hãy đợi cho quá trình gỡ cài đặt được hoàn thành.</value>
+    <value>Vui lòng chờ gỡ cài đặt xong.</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
-    <value>Các giấy phép</value>
-    <comment>Referring to code licenses; see https://opensource.org/licenses for example</comment>
+    <value>Giấy phép</value>
   </data>
   <data name="About.Translators.Title" xml:space="preserve">
-    <value>Các phiên dịch viên</value>
+    <value>Người dịch</value>
   </data>
   <data name="Menu.UnsavedChanges" xml:space="preserve">
-    <value>Bạn có những thay đổi chưa được lưu. Bạn có chắc chắn muốn đóng mà không lưu không?</value>
+    <value>Bạn có thay đổi chưa lưu. Bạn có chắc muốn đóng mà không lưu không?</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Phiên bản Fishstrap mà bạn khởi chạy cũ hơn so với phiên bản bạn đã cài đặt.
-Có thể xảy ra sự cố và các tùy chỉnh của bạn có thể bị thay đổi. Khuyến khích nên cài đặt lại.
-Bạn có muốn tiếp tục không?</value>
+    <value>Phiên bản Fishstrap bạn vừa mở cũ hơn phiên bản đang được cài đặt.
+Bạn có thể gặp sự cố và cài đặt của bạn có thể bị thay đổi. Bạn nên cài đặt lại.
+Bạn có chắc muốn tiếp tục không?</value>
   </data>
   <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
-    <value>Không thể khởi chạy Roblox.</value>
+    <value>Không thể mở Roblox.</value>
   </data>
   <data name="Dialog.PlayerError.Crash" xml:space="preserve">
-    <value>Roblox đã sập.</value>
+    <value>Roblox đã gặp sự cố và đóng đột ngột.</value>
   </data>
   <data name="Dialog.PlayerError.HelpInformation" xml:space="preserve">
-    <value>Để biết thông tin về lý do tại sao lại phát sinh lỗi này và cách giải quyết nó, vui lòng đọc [trợ giúp]({0}).
+    <value>Để tìm hiểu nguyên nhân và cách khắc phục, hãy đọc [bài viết trợ giúp này]({0}).
 
-Kiểm tra xem Roblox có hoạt động với [trình khởi chạy gốc]({1}) không. Nếu không, thì đây không phải là lỗi của Fishstrap. Nếu có, hãy tham khảo bài viết trợ giúp.</value>
+Hãy kiểm tra xem Roblox có chạy được với [trình khởi chạy gốc]({1}) không. Nếu không, sự cố không phải do Fishstrap. Nếu có, hãy xem bài viết trợ giúp.</value>
   </data>
   <data name="Common.NetworkError" xml:space="preserve">
-    <value>Không thể tải dữ liệu vì lỗi mạng.</value>
+    <value>Không thể tải dữ liệu do lỗi mạng.</value>
   </data>
   <data name="Common.Loading" xml:space="preserve">
-    <value>Đang tải, xin vui lòng chờ...</value>
+    <value>Đang tải, vui lòng chờ...</value>
   </data>
   <data name="About.Supporters.Title" xml:space="preserve">
-    <value>Những người hỗ trợ</value>
+    <value>Người ủng hộ Fishstrap</value>
   </data>
   <data name="About.Supporters.Description" xml:space="preserve">
-    <value>Đây là những người đã hỗ trợ Fishstrap qua Ko-fi. Một lời cảm ơn tới tất cả mọi người ở đây!
-Thứ hạng của mỗi người ở đây dựa vào mức đóng góp của họ.</value>
+    <value>Đây là những người đã ủng hộ Fishstrap qua Ko-fi. Chân thành cảm ơn tất cả các bạn!
+Danh sách được xếp theo tổng số tiền mỗi người đã cam kết ủng hộ.</value>
   </data>
   <data name="JsonManager.SettingsLoadFailed" xml:space="preserve">
-    <value>Không thể tải những Cài Đặt của bạn. Chúng đã được đặt lại về cấu hình mặc định.</value>
+    <value>Không thể tải cài đặt của bạn. Các cài đặt đã được đặt lại về mặc định.</value>
   </data>
   <data name="JsonManager.FastFlagsLoadFailed" xml:space="preserve">
-    <value>Không thể tải Fast Flag của bạn. Chúng đã được đặt lại về cấu hình mặc định.</value>
+    <value>Không tải được các tùy chọn nâng cao. Fishstrap đã khôi phục giá trị mặc định.</value>
   </data>
   <data name="ContextMenu.GameHistory.Title" xml:space="preserve">
-    <value>Lịch sử trò chơi</value>
+    <value>Lịch sử chơi</value>
   </data>
   <data name="ContextMenu.GameHistory.Rejoin" xml:space="preserve">
     <value>Tham gia lại</value>
   </data>
   <data name="ActivityWatcher.RichPresenceLoadFailed" xml:space="preserve">
-    <value>Trò chơi hiện tại của bạn sẽ không hiển thị trên Discord vì đã xảy ra lỗi khi tải thông tin trò chơi.</value>
+    <value>Trò chơi hiện tại sẽ không hiện trên trạng thái Discord của bạn vì đã xảy ra lỗi khi tải thông tin trò chơi.</value>
   </data>
   <data name="ContextMenu.GameHistory.Description" xml:space="preserve">
-    <value>Lịch sử trò chơi chỉ được ghi lại cho phiên Roblox hiện tại. Trò chơi sẽ xuất hiện ở đây khi bạn thoát hoặc dịch chuyển trong đó. Không phải tất cả máy chủ có thể được tham gia lại.</value>
+    <value>Lịch sử chơi chỉ được ghi lại trong phiên Roblox hiện tại. Trò chơi sẽ hiện ở đây khi bạn rời trò chơi hoặc dịch chuyển trong trò chơi. Không phải máy chủ nào cũng cho phép bạn tham gia lại.</value>
   </data>
   <data name="ActivityWatcher.LocationQueryFailed" xml:space="preserve">
-    <value>Không thể truy vấn vị trí máy chủ. Có thể bạn đang tham gia trò chơi quá nhanh.</value>
+    <value>Không thể tra cứu vị trí máy chủ. Có thể bạn đang vào các trò chơi liên tiếp quá nhanh.</value>
   </data>
   <data name="Dialog.Connectivity.TryAgainLater" xml:space="preserve">
     <value>Vui lòng thử lại sau.</value>
   </data>
   <data name="Dialog.Connectivity.RobloxUpgradeSkip" xml:space="preserve">
-    <value>Trong lần chạy này, Roblox sẽ không được kiểm tra để cập nhật, và những thay đổi đối với các mod sẽ không áp dụng.</value>
+    <value>Trong lần mở này, Fishstrap sẽ không kiểm tra bản cập nhật Roblox hay áp dụng các thay đổi cho bản sửa đổi.</value>
   </data>
   <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
-    <value>Vì Roblox cần được cài đặt hoặc cập nhật, Fishstrap không thể tiếp tục.</value>
+    <value>Fishstrap không thể tiếp tục vì Roblox cần được cài đặt hoặc cập nhật.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Fishstrap đã được cài đặt vào vị trí này trước đây và vẫn còn ở đó, tuy nhiên trình cài đặt không thể ghi đè lên tệp cài đặt cũ. 
+    <value>Thư mục này vẫn còn bản Fishstrap cũ. Trình cài đặt không thể ghi đè lên tệp Fishstrap.exe.
 
-Vui lòng xóa thủ công Fishstrap.exe khỏi vị trí cài đặt hoặc thử khởi động lại hệ thống của bạn, sau đó thử cài đặt lại sau đó.</value>
+Hãy tự xóa Fishstrap.exe khỏi thư mục cài đặt hoặc thử khởi động lại máy tính, rồi thử cài đặt lại.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Không có sẵn</value>
@@ -1112,128 +1095,329 @@ Vui lòng xóa thủ công Fishstrap.exe khỏi vị trí cài đặt hoặc th�
     <value>Quản lý cài đặt tương thích</value>
   </data>
   <data name="Menu.Mods.Misc.CompatibilitySettings.Description" xml:space="preserve">
-    <value>Cấu hình các thông số ứng dụng như hành vi thay đổi tỷ lệ DPI và [tối ưu hóa toàn màn hình]({0}).</value>
+    <value>Điều chỉnh các thông số ứng dụng như cách thay đổi tỷ lệ theo DPI và [tối ưu hóa toàn màn hình]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox chưa được cài đặt. Vui lòng khởi chạy Roblox bằng Fishstrap ít nhất một lần trước khi thử sử dụng tùy chọn này.</value>
+    <value>Roblox chưa được cài đặt. Hãy mở Roblox bằng Fishstrap ít nhất một lần trước khi dùng tùy chọn này.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
-    <value>Bạn có chắc chắn muốn hủy cài đặt không?</value>
+    <value>Bạn có chắc muốn hủy cài đặt không?</value>
   </data>
   <data name="Bootstrapper.JsonManagerSaveFailed" xml:space="preserve">
-    <value>Lưu thất bại {0}: {1}</value>
+    <value>Không thể lưu {0}: {1}</value>
   </data>
   <data name="Dialog.IconLoadFailed" xml:space="preserve">
-    <value>Không thể tải biểu tượng trình khởi động đã chọn.
+    <value>Không thể tải biểu tượng đã chọn cho trình khởi chạy.
 
 {0}</value>
-    <comment>{0} is an exception message</comment>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Title" xml:space="preserve">
     <value>Trích xuất biểu tượng Roblox vào thư mục</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Cho phép bạn sử dụng các biểu tượng Roblox có sẵn trong Fishstrap cho các phím tắt của bạn. [Xem cách.]({0})</value>
+    <value>Cho phép bạn dùng bộ biểu tượng Roblox của Fishstrap cho các lối tắt. [Xem hướng dẫn.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Fishstrap không thể ghi vào Registry của Windows. Có thể một phần mềm diệt virus đang can thiệp và gây ra vấn đề. Vui lòng kiểm tra để đảm bảo không có gì làm ảnh hưởng Fishstrap.</value>
+    <value>Fishstrap không thể ghi vào Windows Registry. Có thể phần mềm diệt vi-rút đang gây trở ngại. Hãy kiểm tra xem có gì đang hạn chế hoạt động của Fishstrap không.</value>
   </data>
   <data name="About.Supporters.Monthly" xml:space="preserve">
-    <value>Hàng tháng</value>
+    <value>Hằng tháng</value>
   </data>
   <data name="About.Supporters.OneOff" xml:space="preserve">
     <value>Một lần</value>
   </data>
   <data name="Common.Analytics" xml:space="preserve">
-    <value>Phân tích</value>
+    <value>Phân tích dữ liệu</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
-    <value>Đặt tất cả cài đặt về mặc định</value>
+    <value>Đặt lại tất cả về mặc định</value>
   </data>
   <data name="Dialog.Exception.Report" xml:space="preserve">
-    <value>Báo cáo lỗi</value>
+    <value>Báo lỗi</value>
   </data>
   <data name="Menu.TestMode" xml:space="preserve">
     <value>Chế độ thử nghiệm</value>
-    <comment>See the prompt for more context</comment>
   </data>
   <data name="Menu.TestMode.Prompt" xml:space="preserve">
-    <value>Chế độ thử nghiệm giúp bạn dễ dàng kiểm tra các cài đặt ảnh hưởng đến Roblox như thế nào.
+    <value>Chế độ thử nghiệm giúp bạn xem các cài đặt ảnh hưởng đến Roblox như thế nào.
 
-Khi được bật, nó sẽ tự động khởi chạy Roblox sau khi đóng Cài Đặt, và mở lại Cài Đặt sau khi đóng Roblox, lặp lại theo chu kỳ cho đến khi bạn tắt chế độ này.
+Khi bật chế độ này, Fishstrap sẽ tự động mở Roblox sau khi bạn đóng phần Cài đặt và mở lại phần Cài đặt sau khi bạn đóng Roblox. Chu trình này sẽ lặp lại cho đến khi bạn tắt chế độ thử nghiệm.
 
 Bạn có muốn bật chế độ thử nghiệm không?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
-    <value>Tất cả các bản dịch của Fishstrap đều được đóng góp từ cộng đồng thông qua [Crowdin]({0}). Tất cả những người được liệt kê ở đây đều đã tự nguyện dành thời gian và công sức để giúp dịch Fishstrap. Xin gửi lời cảm ơn chân thành đến tất cả mọi người!</value>
+    <value>Tất cả bản dịch của Fishstrap đều do cộng đồng đóng góp qua [Crowdin]({0}). Những người có tên ở đây đã tình nguyện dành thời gian và công sức để dịch Fishstrap. Chân thành cảm ơn tất cả các bạn!</value>
   </data>
   <data name="Common.Navigation.Install" xml:space="preserve">
     <value>Cài đặt</value>
-    <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
+  </data>
+  <data name="LaunchMenu.Discord" xml:space="preserve">
+    <value>Tham gia máy chủ Discord của chúng tôi</value>
   </data>
   <data name="Paths.Icons" xml:space="preserve">
     <value>Biểu tượng</value>
-    <comment>Name of the folder that gets created according to the "create shortcut icons" option. Ensure that it is a valid folder name.</comment>
+  </data>
+  <data name="Enums.FlagPresets.RenderingMode.Vulkan" xml:space="preserve">
+    <value>Vulkan</value>
+  </data>
+  <data name="Common_FastFlags" xml:space="preserve">
+    <value>Trình chỉnh sửa tùy chọn nâng cao</value>
+  </data>
+  <data name="Menu.Load" xml:space="preserve">
+    <value>Tải</value>
+  </data>
+  <data name="Bootstrapper.Status.CancelUpgrade" xml:space="preserve">
+    <value>Đang hủy cập nhật Roblox.</value>
+  </data>
+  <data name="Menu.Behaviour.Channel.Title" xml:space="preserve">
+    <value>Kênh</value>
   </data>
   <data name="LaunchMenu.LaunchRobloxStudio" xml:space="preserve">
-    <value>Khởi chạy Roblox Studio</value>
+    <value>Mở Roblox Studio</value>
   </data>
   <data name="Dialog.Exception.Version" xml:space="preserve">
     <value>Phiên bản {0}</value>
   </data>
   <data name="Enums.BootstrapperStyle.CustomDialog" xml:space="preserve">
-    <value>Tuỳ chọn</value>
+    <value>Tùy chỉnh</value>
   </data>
   <data name="Bootstrapper.FilesInUse" xml:space="preserve">
-    <value>Fishstrap không thể cập nhật Roblox vì các tập tin của Roblox đang được sử dụng
+    <value>Fishstrap đã thử cập nhật Roblox nhưng không thể tiếp tục vì các tệp của Roblox vẫn đang được sử dụng.
 
-Xin hãy đóng các ứng dụng đang sử dụng các tập tin của Roblox, và khởi động động lại.</value>
-    <comment>This is *not* for when Roblox is still running when trying to upgrade. This applies to files being open (i.e. image assets)</comment>
+Hãy đóng mọi ứng dụng có thể đang dùng tệp của Roblox rồi mở lại Fishstrap.</value>
   </data>
   <data name="FileTypes.ZipArchive" xml:space="preserve">
-    <value>Nén thành tệp Zip</value>
-    <comment>Shown in the save file dialog, where the file type selection dropdown is, e.g. "Zip archive (*.zip)"</comment>
+    <value>Tệp nén ZIP</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
-    <value>Xuất ra</value>
-    <comment>Currently used under the "Fishstrap" settings tab for the button to export diagnostic data</comment>
+    <value>Xuất</value>
   </data>
   <data name="Dialog.Connectivity.Preventing" xml:space="preserve">
-    <value>Có gì đó đang ngăn chặn Fishstrap kết nối đến Internet.</value>
+    <value></value>
   </data>
   <data name="Dialog.Connectivity.TimedOut" xml:space="preserve">
-    <value>Kết nối đã bị gián đoạn, có thể là bởi kết nối mạng không ổn định hoặc là đã bị chặn bởi tường lửa.</value>
+    <value></value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Menu.Channel.Description" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.Channel.Description" xml:space="preserve">
+    <value>Thay đổi cài đặt triển khai và cài đặt phần mềm cho Roblox và Fishstrap.</value>
   </data>
-  <data name="Common.Channel" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.Channel" xml:space="preserve">
+    <value>Kênh</value>
   </data>
-  <data name="Menu.ChannelChanger.Description" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.ChannelChanger.Description" xml:space="preserve">
+    <value>Chọn kênh triển khai. Chỉ thay đổi nếu bạn hiểu rõ tác dụng của tùy chọn này.</value>
   </data>
-  <data name="Common.Version" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.Version" xml:space="preserve">
+    <value>Phiên bản</value>
   </data>
-  <data name="Common.VersionGuid" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.VersionGuid" xml:space="preserve">
+    <value>Mã phiên bản</value>
+  </data>
+  <data name="Menu.Channel.StaticDirectory.Title" xml:space="preserve">
+    <value>Thư mục cố định</value>
+  </data>
+  <data name="Menu.Channel.StaticDirectory.Description" xml:space="preserve">
+    <value>Chuyển từ thư mục cài đặt dạng version-xxx sang thư mục dựa trên BinaryType.</value>
+  </data>
+  <data name="Bootstrapper.Status.Downloading" xml:space="preserve">
+    <value>Đang tải xuống</value>
+  </data>
+  <data name="Bootstrapper.Status.DownloadingPackages" xml:space="preserve">
+    <value>Đang tải xuống - {0} trên {1}</value>
+  </data>
+  <data name="Menu.Appearance.BootstrapperDownloading.Title" xml:space="preserve">
+    <value>Trạng thái tải xuống của trình khởi chạy</value>
+  </data>
+  <data name="Menu.Appearance.BootstrapperDownloading.Description" xml:space="preserve">
+    <value>Thay đổi thông báo tải xuống. {0} là tên gói, {1} là dung lượng các gói đã tải xuống và {2} là tổng dung lượng các gói.</value>
+  </data>
+  <data name="Menu.FlagProfiles.ClearFlags" xml:space="preserve">
+    <value>Xóa tùy chọn nâng cao</value>
+  </data>
+  <data name="Common.Debug" xml:space="preserve">
+    <value>Gỡ lỗi</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.IngameMenu" xml:space="preserve">
+    <value>Menu Roblox</value>
+  </data>
+  <data name="Menu.FastFlags.Presets.Categories.IngameMenu.Description" xml:space="preserve">
+    <value>Dùng tùy chọn nâng cao để loại bỏ các mục không cần thiết trong trình đơn Roblox</value>
+  </data>
+  <data name="Common.Deployment" xml:space="preserve">
+    <value>Triển khai</value>
+  </data>
+  <data name="Common.Studio" xml:space="preserve">
+    <value>Studio</value>
+  </data>
+  <data name="Common.RobloxStudio" xml:space="preserve">
+    <value>Roblox Studio</value>
+  </data>
+  <data name="Menu.Context.PlayerLogs.Description" xml:space="preserve">
+    <value>Hiển thị những người chơi rời hoặc tham gia máy chủ của bạn.</value>
+  </data>
+  <data name="Common.Type" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="Menu.Channel.VersionHash.Title" xml:space="preserve">
+    <value>Mã băm phiên bản</value>
+  </data>
+  <data name="Menu.Channel.VersionHash.Desription" xml:space="preserve">
+    <value>Buộc Fishstrap tải phiên bản theo mã băm cụ thể. Đừng thay đổi nếu bạn chưa hiểu tác dụng của tùy chọn này.</value>
+  </data>
+  <data name="Menu.SaveAndLaunch" xml:space="preserve">
+    <value>Lưu và mở</value>
+  </data>
+  <data name="Bootstrapper.Dialog.NoUpgradeWithoutClient" xml:space="preserve">
+    <value>Đã tắt cập nhật nhưng máy chưa có ứng dụng Roblox.
+	Để tránh sự cố, quá trình cập nhật sẽ tiếp tục.</value>
+  </data>
+  <data name="ContextMenu.PlayerLogs.Title" xml:space="preserve">
+    <value>Nhật ký Roblox Player</value>
+  </data>
+  <data name="Common.Message" xml:space="preserve">
+    <value>Thông báo</value>
+  </data>
+  <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
+    <value>Rất tiếc</value>
+  </data>
+  <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
+    <value>Fishstrap không còn hỗ trợ Bloxshade.
+Để biết thêm thông tin, hãy tham gia máy chủ Discord của Bloxshade.</value>
+  </data>
+  <data name="Common.Profiles" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="Menu.Deployment.Channel.OutOfDate" xml:space="preserve">
+    <value>Kênh này đã lỗi thời và có thể không còn được cập nhật. Hãy dùng kênh khác.</value>
+  </data>
+  <data name="Bootstrapper.Dialog.ChannelOutOfDate" xml:space="preserve">
+    <value>Kênh bạn đang dùng ({0}) đã lỗi thời và có vẻ không còn nhận được bản cập nhật.
+Bạn có muốn chuyển sang kênh mặc định ({1}) không?</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Title" xml:space="preserve">
+    <value>Cách xử lý khi tự động đổi kênh</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Description" xml:space="preserve">
+    <value>Roblox hoặc Fishstrap có thể yêu cầu đổi kênh ưa thích của bạn.</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Automatic" xml:space="preserve">
+    <value>Tự động đổi</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Prompt" xml:space="preserve">
+    <value>Luôn hỏi</value>
+  </data>
+  <data name="Menu.Channel.ChangeAction.Ignore" xml:space="preserve">
+    <value>Không bao giờ đổi</value>
+  </data>
+  <data name="Bootstrapper.Bootstrapper.Dialog.PromptChannelChange" xml:space="preserve">
+    <value>Roblox đang cố đặt kênh của bạn thành {0}, nhưng kênh ưa thích hiện tại của bạn là {1}.
+
+
+Bạn có muốn đổi kênh ưa thích sang {0} không?</value>
+  </data>
+  <data name="Menu.FastFlagEditor.ExportJson.IncludePresets" xml:space="preserve">
+    <value>Bạn có muốn đưa cả các tùy chọn nâng cao đặt sẵn vào không?</value>
   </data>
   <data name="App.OSDeprecation.Win7_81" xml:space="preserve">
-    <value>Roblox không còn hỗ trợ Windows 7 hoặc 8.1 nữa. Xin hãy nâng cấp lên Windows 10 hoặc mới hơn.</value>
+    <value>Roblox không còn hỗ trợ Windows 7 và 8.1. Để tiếp tục chơi Roblox, bạn cần nâng cấp lên Windows 10 trở lên.</value>
+  </data>
+  <data name="Boostrapper.Dialog.UnauthorizedChannel" xml:space="preserve">
+    <value>Kênh bạn đang dùng ({0}) không còn mở cho mọi người. Bạn sẽ được chuyển sang kênh mặc định ({1}).</value>
+  </data>
+  <data name="Menu.Channel.Switcher.Fetching" xml:space="preserve">
+    <value>Đang lấy thông tin về bản phát hành mới nhất, vui lòng đợi...</value>
+  </data>
+  <data name="Menu.Channel.Switcher.Unauthorized" xml:space="preserve">
+    <value>Kênh bạn chọn không tồn tại hoặc là kênh riêng tư</value>
+  </data>
+  <data name="Installer.FailedToImportSettings" xml:space="preserve">
+    <value>Không thể nhập cài đặt từ Bloxstrap.
+
+{0}</value>
+  </data>
+  <data name="Installer.ImportSettings" xml:space="preserve">
+    <value>Nhập cài đặt từ Bloxstrap</value>
+  </data>
+  <data name="Installer.InstallationNotFound" xml:space="preserve">
+    <value>Không tìm thấy bản cài đặt Bloxstrap.</value>
   </data>
   <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
-    <value>Đang tải xuống phiên bản mới nhất của Fishstrap...</value>
+    <value>Đang tải phiên bản Fishstrap mới nhất...</value>
   </data>
   <data name="Menu.Fishstrap.Description" xml:space="preserve">
-    <value>Tùy chỉnh những lựa chọn liên quan tới cách hoạt động của Fishstrap.</value>
+    <value>Tùy chỉnh cách Fishstrap hoạt động.</value>
   </data>
   <data name="Menu.Fishstrap.Analytics.Title" xml:space="preserve">
-    <value>Bật gửi dữ liệu phân tích</value>
+    <value>Cho phép gửi dữ liệu phân tích cho Fishstrap</value>
   </data>
   <data name="Menu.Fishstrap.Analytics.Description" xml:space="preserve">
-    <value>Mọi thứ đều ẩn danh và không có gì xấu xa cả, thật đấy. Để biết chúng tôi thu thập những gì và lý do, hãy xem [chính sách quyền riêng tư]({0}) của chúng tôi.</value>
+    <value>Dữ liệu này ẩn danh và chúng tôi hứa sẽ không dùng vào việc xấu. Để biết Fishstrap thu thập những gì và vì sao, hãy xem [chính sách quyền riêng tư]({0}) của Fishstrap.</value>
+  </data>
+  <data name="Menu.Fishstrap.ExportData.Title" xml:space="preserve">
+    <value>Xuất dữ liệu chẩn đoán</value>
+  </data>
+  <data name="Menu.Fishstrap.ExportData.Description" xml:space="preserve">
+    <value>Thu thập thông tin để bạn có thể tải lên mạng khi cần hỗ trợ khắc phục sự cố.</value>
+  </data>
+  <data name="Menu.Fishstrap.ExportData.ExportConfig" xml:space="preserve">
+    <value>Cấu hình Fishstrap</value>
+  </data>
+  <data name="Menu.Fishstrap.ExportData.ExportLogs" xml:space="preserve">
+    <value>Tất cả nhật ký Fishstrap</value>
+  </data>
+  <data name="Menu.Bootstrapper.CleanUp.Title" xml:space="preserve">
+    <value>Dọn dẹp</value>
+  </data>
+  <data name="Menu.Bootstrapper.CleanUp.Description" xml:space="preserve">
+    <value>Fishstrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
+  </data>
+  <data name="Enums.CleanerOptions.Never" xml:space="preserve">
+    <value>Không bao giờ</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneDay" xml:space="preserve">
+    <value>Sau 1 ngày</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneWeek" xml:space="preserve">
+    <value>Sau 1 tuần</value>
+  </data>
+  <data name="Enums.CleanerOptions.TwoWeeks" xml:space="preserve">
+    <value>Sau 2 tuần</value>
+  </data>
+  <data name="Enums.CleanerOptions.OneMonth" xml:space="preserve">
+    <value>Sau 1 tháng</value>
+  </data>
+  <data name="Enums.CleanerOptions.TwoMonths" xml:space="preserve">
+    <value>Sau 2 tháng</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Age.Title" xml:space="preserve">
+    <value>Thời điểm xóa tệp</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Age.Description" xml:space="preserve">
+    <value>Các tệp cũ hơn thời hạn đã đặt sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Cache.Title" xml:space="preserve">
+    <value>Bộ nhớ đệm</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Cache.Description" xml:space="preserve">
+    <value>Các tệp tải xuống từ trước sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.StudioCache.Title" xml:space="preserve">
+    <value>Bộ nhớ đệm Studio</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.StudioCache.Description" xml:space="preserve">
+    <value>Các tệp Studio tải xuống từ trước sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Logs.Title" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.Logs.Description" xml:space="preserve">
+    <value>Các tệp nhật ký cũ sẽ bị xóa.</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Title" xml:space="preserve">
+    <value>Nhật ký Fishstrap</value>
+  </data>
+  <data name="Menu.Bootstrapper.Cleaner.IncludeBloxstrap.Description" xml:space="preserve">
+    <value>Nhật ký Fishstrap sẽ bị xóa.</value>
   </data>
   <data name="Enums.CustomThemeTemplate.Blank" xml:space="preserve">
     <value>Trống</value>
@@ -1242,110 +1426,88 @@ Xin hãy đóng các ứng dụng đang sử dụng các tập tin của Roblox,
     <value>Đơn giản</value>
   </data>
   <data name="CustomTheme.Errors.InvalidRoot" xml:space="preserve">
-    <value>Gốc XML của giao diện không phải là {0}</value>
-    <comment>{0} is the element name (e.g. Button)</comment>
+    <value>Phần tử gốc trong XML của giao diện không phải là {0}</value>
   </data>
   <data name="CustomTheme.Errors.DialogAlreadyInitialised" xml:space="preserve">
     <value>Hộp thoại tùy chỉnh đã được khởi tạo</value>
   </data>
   <data name="CustomTheme.Errors.TooManyElements" xml:space="preserve">
-    <value>Các trình khởi động tùy chỉnh chỉ có thể có tối đa {0} thành phần, nhận được {1}</value>
-    <comment>{0} and {1} are numbers</comment>
+    <value>Trình khởi động tùy chỉnh chỉ được có tối đa {0} phần tử, hiện có {1}</value>
   </data>
   <data name="CustomTheme.Errors.VersionNotSet" xml:space="preserve">
-    <value>{0} phiên bản chưa được thiết lập</value>
-    <comment>{0} is the element name (e.g. Button)</comment>
+    <value>Chưa đặt phiên bản cho {0}</value>
   </data>
   <data name="CustomTheme.Errors.VersionNotNumber" xml:space="preserve">
-    <value>Phiên bản {0} không phải là một con số</value>
-    <comment>{0} is the element name (e.g. Button)</comment>
+    <value>Phiên bản của {0} không phải là số</value>
   </data>
   <data name="CustomTheme.Errors.VersionNotSupported" xml:space="preserve">
-    <value>Phiên bản {0} {1} không còn được hỗ trợ</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the version number</comment>
+    <value>{0} phiên bản {1} không còn được hỗ trợ</value>
   </data>
   <data name="CustomTheme.Errors.VersionNotRecognised" xml:space="preserve">
-    <value>Phiên bản {0} {1} không nhận diện được</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the version number</comment>
+    <value>Không nhận ra {0} phiên bản {1}</value>
   </data>
   <data name="CustomTheme.Errors.ElementInvalidChild" xml:space="preserve">
-    <value>{0} không thể có một phần tử con kiểu {1}</value>
-    <comment>{0} and {1} are element names (e.g. Button)</comment>
+    <value>{0} không thể chứa phần tử con {1}</value>
   </data>
   <data name="CustomTheme.Errors.UnknownElement" xml:space="preserve">
-    <value>Không xác định được nguyên tố {0}</value>
-    <comment>{0} is the element name (e.g. Button)</comment>
+    <value>Không nhận ra phần tử {0}</value>
   </data>
   <data name="CustomTheme.Errors.XMLParseFailed" xml:space="preserve">
-    <value>Không phân tích được tệp chủ đề: {0}</value>
+    <value>Không thể phân tích tệp giao diện: {0}</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeConversionError" xml:space="preserve">
-    <value>{0} có không hợp lệ {1}: {2}</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the attribute name (e.g. Text), {2} is the error reason</comment>
+    <value>{0} có {1} không hợp lệ: {2}</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMissing" xml:space="preserve">
-    <value>Nguyên tố {0} đang thiếu thuộc tính {1}</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the attribute name (e.g. Text)</comment>
+    <value>Phần tử {0} thiếu thuộc tính {1}</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeInvalidType" xml:space="preserve">
     <value>{0}.{1} không phải là {2} hợp lệ</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is the type name (e.g. string)</comment>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMustBeLargerThanMin" xml:space="preserve">
     <value>{0}.{1} phải lớn hơn {2}</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is a number</comment>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMustBeSmallerThanMax" xml:space="preserve">
     <value>{0}.{1} phải nhỏ hơn {2}</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is a number</comment>
   </data>
   <data name="CustomTheme.Errors.UnknownEnumValue" xml:space="preserve">
-    <value>{0} Không xác định {1} '{2}'</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the enum name (e.g. WindowCornerType), {2} is the value</comment>
+    <value>{0}: Không nhận ra {1} '{2}'</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMultipleDefinitions" xml:space="preserve">
-    <value>{0} chỉ có thể có một khai báo {1}</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the attribute name (e.g. Text)</comment>
+    <value>{0} chỉ được khai báo một {1}</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMultipleChildren" xml:space="preserve">
-    <value>{0}.{1} chỉ có thể có một phần tử con</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text)</comment>
+    <value>{0}.{1} chỉ được có một phần tử con</value>
   </data>
   <data name="CustomTheme.Errors.ElementMultipleChildren" xml:space="preserve">
-    <value>{0} chỉ có thể có một phần tử con</value>
-    <comment>{0} is the element name (e.g. Button)</comment>
+    <value>{0} chỉ được có một phần tử con</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeMissingChild" xml:space="preserve">
-    <value>{0}.{1} đang thiếu phần tử con</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text)</comment>
+    <value>{0}.{1} thiếu phần tử con</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeParseError" xml:space="preserve">
-    <value>{0}.{1} không thể được phân tích thành {2}</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is the type name (e.g. string)</comment>
+    <value>Không thể chuyển {0}.{1} thành {2}</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeParseErrorNull" xml:space="preserve">
-    <value>{0}.{1} {2} bị vô hiệu hóa</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is the type name (e.g. string)</comment>
+    <value>{0}.{1} {2} có giá trị null</value>
   </data>
   <data name="CustomTheme.Errors.ElementAttributeBlacklistedUriScheme" xml:space="preserve">
-    <value>{0}.{1} sử dụng sơ đồ bị cấm {2}</value>
-    <comment>{0}.{1} is the element &amp; attribute name (e.g. Button.Text), {2} is the URI scheme (e.g. http)</comment>
+    <value>{0}.{1} sử dụng giao thức bị chặn {2}</value>
   </data>
   <data name="CustomTheme.Errors.ElementTypeCreationFailed" xml:space="preserve">
     <value>{0} không thể tạo {1}: {2}</value>
-    <comment>{0} is the element name (e.g. Button), {1} is the attribute name (e.g. Text), {2} is the error reason</comment>
   </data>
   <data name="CustomTheme.Editor.Title" xml:space="preserve">
     <value>Đang chỉnh sửa "{0}"</value>
   </data>
   <data name="CustomTheme.Editor.Save.Success" xml:space="preserve">
-    <value>Đã lưu chủ đề!</value>
+    <value>Đã lưu giao diện thành công!</value>
   </data>
   <data name="CustomTheme.Editor.Save.Error" xml:space="preserve">
-    <value>Đã có lỗi xảy ra khi đang lưu chủ đề.</value>
+    <value>Đã xảy ra lỗi khi lưu giao diện của bạn.</value>
   </data>
   <data name="CustomTheme.Editor.ConfirmSave" xml:space="preserve">
-    <value>Lưu thay đổi cho {0}?</value>
+    <value>Lưu thay đổi vào {0}?</value>
   </data>
   <data name="CustomTheme.Editor.Save" xml:space="preserve">
     <value>Lưu</value>
@@ -1354,103 +1516,98 @@ Xin hãy đóng các ứng dụng đang sử dụng các tập tin của Roblox,
     <value>Xem trước</value>
   </data>
   <data name="CustomTheme.Editor.OpenThemeDirectory" xml:space="preserve">
-    <value>Mở thư mục chủ đề</value>
+    <value>Mở thư mục giao diện</value>
   </data>
   <data name="CustomTheme.Add.Title" xml:space="preserve">
-    <value>Thêm chủ đề tùy chỉnh</value>
+    <value>Thêm giao diện tùy chỉnh</value>
   </data>
   <data name="Common.Template" xml:space="preserve">
-    <value>Bảng mẫu</value>
+    <value>Mẫu</value>
   </data>
   <data name="CustomTheme.Add.Errors.NameEmpty" xml:space="preserve">
-    <value>Không thể để tên trống</value>
+    <value>Tên không được để trống</value>
   </data>
   <data name="CustomTheme.Add.Errors.NameIllegalCharacters" xml:space="preserve">
-    <value>Tên chưa ký tự không hợp lệ</value>
+    <value>Tên chứa ký tự không hợp lệ</value>
   </data>
   <data name="CustomTheme.Add.Errors.NameReserved" xml:space="preserve">
-    <value>Không thể sử dụng tên</value>
+    <value>Không thể dùng tên này</value>
   </data>
   <data name="CustomTheme.Add.Errors.Unknown" xml:space="preserve">
     <value>Lỗi không xác định</value>
   </data>
   <data name="CustomTheme.Add.Errors.NameTaken" xml:space="preserve">
-    <value>Tên đã được dùng</value>
+    <value>Tên này đã được sử dụng</value>
   </data>
   <data name="CustomTheme.Add.Errors.FileNotZip" xml:space="preserve">
-    <value>Tệp phải ở định dạng ZIP</value>
+    <value>Tệp phải có định dạng ZIP</value>
   </data>
   <data name="CustomTheme.Add.Errors.ZipMissingThemeFile" xml:space="preserve">
-    <value>Không tìm thấy tệp chủ đề trong tệp ZIP</value>
+    <value>Không tìm thấy tệp giao diện trong tệp ZIP</value>
   </data>
   <data name="CustomTheme.Add.Errors.ZipInvalidData" xml:space="preserve">
     <value>Tệp ZIP không hợp lệ hoặc bị hỏng</value>
   </data>
   <data name="CustomTheme.Errors.NoThemeSelected" xml:space="preserve">
-    <value>Chưa chọn chủ đề tùy chỉnh nào</value>
+    <value>Chưa chọn giao diện tùy chỉnh</value>
   </data>
   <data name="CustomTheme.Errors.SetupFailed" xml:space="preserve">
     <value>Không thể thiết lập trình khởi động tùy chỉnh: {0}.
-Mặc định về {1}.</value>
-    <comment>{0} is the error reason, {1} is the theme name (e.g. Bloxstrap (Classic))</comment>
+Sẽ dùng {1} theo mặc định.</value>
   </data>
   <data name="Menu.Appearance.CustomThemes.NoneSelected" xml:space="preserve">
-    <value>Chưa chọn chủ đề tùy chỉnh nào.</value>
+    <value>Chưa chọn giao diện tùy chỉnh.</value>
   </data>
   <data name="Menu.Appearance.CustomThemes.DeleteFailed" xml:space="preserve">
-    <value>Không thể xóa chủ đề tùy chỉnh {0}: {1}</value>
+    <value>Không thể xóa giao diện tùy chỉnh {0}: {1}</value>
   </data>
   <data name="Menu.Appearance.CustomThemes.RenameFailed" xml:space="preserve">
-    <value>Không thể đổi tên chủ đề tùy chỉnh {0}: {1}</value>
+    <value>Không thể đổi tên giao diện tùy chỉnh {0}: {1}</value>
   </data>
   <data name="CustomTheme.Templates.Blank.UIElements" xml:space="preserve">
-    <value>Đặt các thành phần giao diện tại đây</value>
+    <value>Đặt các thành phần giao diện ở đây</value>
   </data>
   <data name="CustomTheme.Templates.Blank.MoreExamples" xml:space="preserve">
-    <value>Ví dụ trình khởi động tùy chỉnh có thể được tìm thấy tại {0}</value>
+    <value>Bạn có thể xem ví dụ về trình khởi động tùy chỉnh tại {0}</value>
   </data>
   <data name="CustomTheme.Templates.Simple.MoreExamples" xml:space="preserve">
-    <value>Tìm thêm ví dụ trình khởi động tuỳ chỉnh tại {0}</value>
+    <value>Xem thêm ví dụ về trình khởi động tùy chỉnh tại {0}</value>
   </data>
   <data name="CustomTheme.DefaultName" xml:space="preserve">
-    <value>Giao diện tuỳ chỉnh {0}</value>
-    <comment>{0} is a string (e.g. '1', '1-1234')</comment>
+    <value>Giao diện tùy chỉnh {0}</value>
   </data>
   <data name="CustomTheme.Editor.Save.Success.Description" xml:space="preserve">
-    <value>Giao diện của bạn đã được lưu!</value>
+    <value>Đã lưu giao diện của bạn!</value>
   </data>
   <data name="CustomTheme.Editor.Errors.PreviewFailed" xml:space="preserve">
     <value>Không thể xem trước giao diện: {0}</value>
   </data>
   <data name="Bootstrapper.ModificationsFailed.Title" xml:space="preserve">
-    <value>Không thể áp dụng các chỉnh sửa</value>
+    <value>Không thể áp dụng các bản sửa đổi</value>
   </data>
   <data name="Bootstrapper.ModificationsFailed.Message" xml:space="preserve">
-    <value>Các chỉnh sửa sẽ không được áp dụng trong lần chạy này.</value>
+    <value>Một số bản sửa đổi sẽ không có hiệu lực trong lần khởi động này.</value>
   </data>
   <data name="Bootstrapper.ExtractionFailed.Title" xml:space="preserve">
-    <value>Không thể giải nén các tập tin</value>
+    <value>Không thể giải nén tệp</value>
   </data>
   <data name="Bootstrapper.ExtractionFailed.Message" xml:space="preserve">
-    <value>Một số nội dung có thể bị thiếu. Cài đặt lại Roblox để sửa lỗi này.</value>
-  </data>
-  <data name="Menu.Integrations.MultiInstanceLaunching.Title" xml:space="preserve">
-    <value>Cho phép mở nhiều tiến trình</value>
-  </data>
-  <data name="Menu.Integrations.MultiInstanceLaunching.Description" xml:space="preserve">
-    <value>Cho phép mở hơn một tiến trình Roblox cùng một lúc.</value>
+    <value>Có thể thiếu một số nội dung. Để khắc phục, hãy chọn buộc cài đặt lại Roblox trong phần cài đặt.</value>
   </data>
   <data name="Common.Rename" xml:space="preserve">
     <value>Đổi tên</value>
   </data>
   <data name="Common.CreateNew" xml:space="preserve">
-    <value>Khởi tạo</value>
+    <value>Tạo mới</value>
+  </data>
+  <data name="Menu.Bloxstrap.Description" xml:space="preserve">
+    <value>Tùy chỉnh cách Fishstrap hoạt động.</value>
   </data>
   <data name="Menu.Behaviour.BackgroundUpdates.Title" xml:space="preserve">
-    <value>Cập nhật ở nền</value>
+    <value>Cập nhật trong nền</value>
   </data>
   <data name="Menu.Behaviour.BackgroundUpdates.Description" xml:space="preserve">
-    <value>Cập nhật Roblox ở nền thay vì đợi. Không khuyến khích cho mạng chậm. Cần ít nhất 3GB bộ nhớ trống để tính năng này hoạt động.</value>
+    <value>Cập nhật Roblox trong nền để bạn không phải chờ. Không nên dùng nếu mạng chậm. Tính năng này cần ít nhất 3 GB dung lượng trống.</value>
   </data>
   <data name="Common.Import" xml:space="preserve">
     <value>Nhập</value>
@@ -1458,100 +1615,339 @@ Mặc định về {1}.</value>
   <data name="Common.Edit" xml:space="preserve">
     <value>Chỉnh sửa</value>
   </data>
-  <data name="About.Title" xml:space="preserve">
-    <value>Về Fishstrap</value>
+  <data name="Menu.FastFlagsDisabled.Header" xml:space="preserve">
+    <value>Đã tạm tắt các tùy chọn nâng cao</value>
   </data>
-  <data name="Enums.BootstrapperStyle.TwentyFiveDialog" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlagsDisabled.Description" xml:space="preserve">
+    <value>Tham gia máy chủ Discord của Fishstrap để biết thêm thông tin</value>
   </data>
-  <data name="Bootstrapper.Experimental.BetterMatchmaking.FollowUser" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Bootstrapper.Status.WaitingForData" xml:space="preserve">
+    <value>Đang chờ dữ liệu</value>
   </data>
-  <data name="Bootstrapper.Experimental.BetterMatchmaking.Title" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlags.EditorInfo" xml:space="preserve">
+    <value>Roblox chỉ áp dụng các tùy chọn nâng cao có trong danh sách cho phép.</value>
   </data>
-  <data name="Bootstrapper.Experimental.BetterMatchmaking.Description" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.Geometry" xml:space="preserve">
+    <value>Hình học</value>
   </data>
-  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Title" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlags.Geometry.Description" xml:space="preserve">
+    <value>Điều chỉnh cách Roblox hiển thị các hình khối 3D.</value>
   </data>
-  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Description" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlags.MeshDetail.Header" xml:space="preserve">
+    <value>Độ chi tiết của lưới 3D</value>
   </data>
-  <data name="Menu.Integrations.MultiInstanceLaunching.Warning" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlags.MeshDetail.Description" xml:space="preserve">
+    <value>Điều chỉnh mức độ chi tiết của lưới 3D trong trò chơi.</value>
   </data>
-  <data name="Enums.BootstrapperStyle.TerminalDialog" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.FastFlags.MeshDetail.LowQualityWarning" xml:space="preserve">
+    <value>Chất lượng thấp có thể khiến lưới 3D biến mất.</value>
   </data>
-  <data name="Enums.DiscordRPCStatusDisplay.Name" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.LowestQuality" xml:space="preserve">
+    <value>Chất lượng thấp nhất</value>
   </data>
-  <data name="Enums.DiscordRPCStatusDisplay.Details" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.HighestQuality" xml:space="preserve">
+    <value>Chất lượng cao nhất</value>
   </data>
-  <data name="Menu.Channel.RobloxUpgrades" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Common.UnknownStatus" xml:space="preserve">
+    <value>Trạng thái không xác định</value>
   </data>
-  <data name="Menu.FastFlags.Presets.EscapeMenuVersion.Title" xml:space="preserve">
-    <value>Phiên bản menu thoát ưa thích</value>
+  <data name="Common.Unknown" xml:space="preserve">
+    <value>Không rõ</value>
   </data>
-  <data name="Menu.FastFlags.Presets.FPSLimit.Description" xml:space="preserve">
-    <value>Đặt thành 0 nếu muốn sử dụng bộ mở khóa khung hình mặc định của Roblox.</value>
-  </data>
-  <data name="Menu.FastFlags.Presets.FPSLimit.Title" xml:space="preserve">
+  <data name="Menu.GPSEditor.FramerateCap.Title" xml:space="preserve">
     <value>Giới hạn tốc độ khung hình</value>
   </data>
-  <data name="Menu.FastFlags.Presets.HideGuis.Description" xml:space="preserve">
-    <value>Bật/Tắt bằng [tổ hợp phím]({0}). Chỉ hoạt động nếu đang ở trong [Nhóm Fishstrap]({1}).</value>
+  <data name="Menu.GPSEditor.FramerateCap.Description" xml:space="preserve">
+    <value>Gỡ giới hạn tốc độ khung hình của Roblox. Không nên đặt trên 240 FPS.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.HideGuis.Title" xml:space="preserve">
-    <value>Bật tính năng ẩn giao diện người dùng</value>
+  <data name="About.Title" xml:space="preserve">
+    <value>Giới thiệu về Fishstrap</value>
   </data>
-  <data name="Menu.FastFlags.Presets.LightingTechnology.Description" xml:space="preserve">
-    <value>Chọn một cái sẽ bắc buộc bật trong tất cả các trò chơi. [Hãy cẩn thận, có thể gây ra các lỗi ánh sáng!]({0})</value>
+  <data name="Common.GlobalSettings" xml:space="preserve">
+    <value>Cài đặt chung</value>
   </data>
-  <data name="Menu.FastFlags.Presets.LightingTechnology.Title" xml:space="preserve">
-    <value>Công nghệ ánh sáng ưa thích</value>
+  <data name="Menu.GBSEditor.Description" xml:space="preserve">
+    <value>Điều chỉnh cài đặt trong trò chơi từ trình đơn Fishstrap.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.DisablePostFX.Title" xml:space="preserve">
-    <value>Vô hiệu hóa các hiệu ứng xử lý hậu kỳ</value>
+  <data name="Menu.GBSEditor.UITransparency.Title" xml:space="preserve">
+    <value>Độ trong suốt</value>
   </data>
-  <data name="Menu.FastFlags.Presets.FullscreenTitlebar.Title" xml:space="preserve">
-    <value>Tắt thanh tiêu đề toàn màn hình</value>
+  <data name="Menu.GBSEditor.UITransparency.Description" xml:space="preserve">
+    <value>Tùy chỉnh độ trong suốt của các thành phần giao diện.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.DisablePlayerShadows.Title" xml:space="preserve">
-    <value>Vô hiệu hóa bóng của người chơi</value>
+  <data name="Menu.GBSEditor.ReducedMotion.Title" xml:space="preserve">
+    <value>Giảm chuyển động</value>
   </data>
-  <data name="Menu.FastFlags.Presets.FontPadding.Title" xml:space="preserve">
-    <value>Kích cỡ phông chữ</value>
+  <data name="Menu.GBSEditor.ReducedMotion.Description" xml:space="preserve">
+    <value>Tắt hiệu ứng chuyển động trong trình đơn khi nhấn Esc.</value>
   </data>
-  <data name="Menu.FastFlags.Presets.FontPadding.Description" xml:space="preserve">
-    <value>Giá trị mặc định là 1. Điều chỉnh nó nếu bạn dùng phông chữ tùy chình.</value>
+  <data name="Menu.GBSEditor.FontSize.Title" xml:space="preserve">
+    <value>Cỡ chữ</value>
   </data>
-  <data name="Menu.FastFlags.Presets.DisableTerrainTextures.Title" xml:space="preserve">
-    <value>Vô hiệu hóa cấu tạo bề mặt địa hình</value>
+  <data name="Menu.GBSEditor.FontSize.Description" xml:space="preserve">
+    <value>Chọn kích thước chữ hiển thị.</value>
   </data>
-  <data name="Menu.About.Licenses.Apache" xml:space="preserve">
-    <value>Giấy phép Apache 2.0</value>
+  <data name="Menu.GBSEditor.GraphicsQuality.Title" xml:space="preserve">
+    <value>Chất lượng đồ họa</value>
   </data>
-  <data name="Menu.GBSEditor.Title" xml:space="preserve">
-    <value />
+  <data name="Common.Other" xml:space="preserve">
+    <value>Khác</value>
   </data>
-  <data name="Menu.GBSEditor.Transparency.Title" xml:space="preserve">
-    <value />
+  <data name="Menu.GBSEditor.MouseSensitivity.Title" xml:space="preserve">
+    <value>Độ nhạy của chuột</value>
   </data>
-  <data name="Menu.GBSEditor.Transparency.Description" xml:space="preserve">
-    <value />
+  <data name="Menu.GBSEditor.MouseSensitivity.Description" xml:space="preserve">
+    <value>Điều chỉnh tốc độ di chuyển của camera trong trò chơi.</value>
   </data>
-  <data name="Menu.GBSEditor.Graphics.Description" xml:space="preserve">
-    <value />
+  <data name="Menu.GBSEditor.VREnabled.Title" xml:space="preserve">
+    <value>Bật VR</value>
   </data>
-  <data name="Menu.Integrations.StatusDisplay.Title" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.GBSEditor.GraphicsQuality.Description" xml:space="preserve">
+    <value>Đặt chất lượng đồ họa cho trò chơi của bạn</value>
   </data>
-  <data name="Menu.Integrations.StatusDisplay.Description" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="Menu.GBSEditor.ReadOnly.Title" xml:space="preserve">
+    <value>Đặt ở chế độ chỉ đọc</value>
+  </data>
+  <data name="Menu.GBSEditor.ReadOnly.Description" xml:space="preserve">
+    <value>Ngăn Roblox ghi đè cài đặt chung.</value>
+  </data>
+  <data name="Menu.FastFlags.FRMQualityOverride.Title" xml:space="preserve">
+    <value>Ghi đè chất lượng FRM</value>
+  </data>
+  <data name="Menu.FastFlags.FRMQualityOverride.Description" xml:space="preserve">
+    <value>Chọn mức chất lượng FRM cho Roblox.</value>
+  </data>
+  <data name="Menu.Bootstrapper.AllowCookieAccess.Title" xml:space="preserve">
+    <value>Cho phép Fishstrap truy cập tài khoản Roblox của bạn</value>
+  </data>
+  <data name="Menu.Bootstrapper.AllowCookieAccess.Description" xml:space="preserve">
+    <value>Cho phép truy cập các API của Roblox bằng cookie xác thực của bạn. [Fishstrap sẽ truy cập những gì?]({0})</value>
+  </data>
+  <data name="Common.Timestamp" xml:space="preserve">
+    <value>Dấu thời gian</value>
+  </data>
+  <data name="Menu.Channel.RobloxDomain.Title" xml:space="preserve">
+    <value>Tên miền Roblox</value>
+  </data>
+  <data name="Menu.Channel.RobloxDomain.Description" xml:space="preserve">
+    <value>Đặt tên miền cho Roblox và Fishstrap. Chỉ nhập tên miền đáng tin cậy.</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.TwentyFiveDialog" xml:space="preserve">
+    <value>Roblox (~2025)</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.FollowUser" xml:space="preserve">
+    <value>Có vẻ một người bạn của bạn đang chơi trò này. Bạn có muốn chơi cùng không?</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.Title" xml:space="preserve">
+    <value>Bật BetterMatchmaking</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.Description" xml:space="preserve">
+    <value>Để Fishstrap chọn máy chủ cho bạn. Fishstrap sẽ ưu tiên máy chủ gần bạn nhất.</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Title" xml:space="preserve">
+    <value>Chọn máy chủ ngẫu nhiên với BetterMatchmaking</value>
+  </data>
+  <data name="Bootstrapper.Experimental.BetterMatchmaking.RandomizeServer.Description" xml:space="preserve">
+    <value>Chọn ngẫu nhiên một máy chủ trong danh sách các máy chủ phù hợp nhất.</value>
+  </data>
+  <data name="Menu.Appearance.RobloxTitle.Title" xml:space="preserve">
+    <value>Tiêu đề Roblox</value>
+  </data>
+  <data name="Menu.Appearance.RobloxTitle.Description" xml:space="preserve">
+    <value>Chọn tiêu đề cho cửa sổ Roblox.</value>
+  </data>
+  <data name="Menu.Appearance.RobloxIcon.Title" xml:space="preserve">
+    <value>Biểu tượng Roblox</value>
+  </data>
+  <data name="Menu.Appearance.RobloxIcon.Description" xml:space="preserve">
+    <value>Chọn biểu tượng Roblox hiển thị trên thanh tác vụ.</value>
+  </data>
+  <data name="Enums.BootstrapperStyle.TerminalDialog" xml:space="preserve">
+    <value>Windows Terminal</value>
+  </data>
+  <data name="Common.Acrylic" xml:space="preserve">
+    <value>Nền Acrylic</value>
+  </data>
+  <data name="Menu.Appearance.Acrylic.Description" xml:space="preserve">
+    <value>Bật nền Acrylic cho trình đơn cài đặt và các hộp thoại khác. (Lưu ý: Không hoạt động trên Windows 11)</value>
+  </data>
+  <data name="Menu.Appearance.AcrylicOpacity.Title" xml:space="preserve">
+    <value>Độ mờ đục của nền Acrylic</value>
+  </data>
+  <data name="Menu.Appearance.AcrylicOpacity.Description" xml:space="preserve">
+    <value>Đặt độ mờ đục cho nền Acrylic.</value>
+  </data>
+  <data name="Enums.DiscordRPCStatusDisplay.Name" xml:space="preserve">
+    <value>Tên (Đang chơi Roblox)</value>
+  </data>
+  <data name="Enums.DiscordRPCStatusDisplay.Details" xml:space="preserve">
+    <value>Chi tiết (Đang chơi trò chơi)</value>
+  </data>
+  <data name="Menu.Integrations.StatusDisplay.Title" xml:space="preserve">
+    <value>Hiển thị trạng thái Discord</value>
+  </data>
+  <data name="Menu.Integrations.StatusDisplay.Description" xml:space="preserve">
+    <value>Chọn cách hiển thị trạng thái bạn muốn.</value>
+  </data>
+  <data name="Menu.Channel.RobloxDomain.InvalidDomain" xml:space="preserve">
+    <value>Tên miền bạn nhập có vẻ không hợp lệ.
+Chỉ thay đổi cài đặt này nếu bạn hiểu rõ tác dụng của nó.</value>
+  </data>
+  <data name="Menu.Integrations.EnableWindowManipulation.Title" xml:space="preserve">
+    <value>Cho phép điều khiển cửa sổ</value>
+  </data>
+  <data name="Menu.Integrations.EnableWindowManipulation.Description" xml:space="preserve">
+    <value>Cho phép Fishstrap truy cập mã định danh cửa sổ Roblox để có thêm tính năng và tùy chọn tùy chỉnh.</value>
+  </data>
+  <data name="Menu.Integrations.FakeVulkanBorderless.Title" xml:space="preserve">
+    <value>Bật chế độ toàn màn hình không viền cho Vulkan</value>
+  </data>
+  <data name="Menu.Integrations.FakeVulkanBorderless.Description" xml:space="preserve">
+    <value>Cho phép bạn dùng chế độ toàn màn hình không viền mô phỏng khi sử dụng Vulkan.</value>
+  </data>
+  <data name="Common.WindowManipulation" xml:space="preserve">
+    <value>Điều khiển cửa sổ</value>
+  </data>
+  <data name="Menu.Appearance.WindowManipulationAlert" xml:space="preserve">
+    <value>Bạn cần bật tính năng điều khiển cửa sổ để dùng tính năng này</value>
+  </data>
+  <data name="Enums.RobloxTheme.Default" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="Enums.RobloxTheme.Light" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="Enums.RobloxTheme.Dark" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="Menu.Integrations.RobloxApp" xml:space="preserve">
+    <value>Cài đặt ứng dụng (Roblox)</value>
+  </data>
+  <data name="Menu.Integrations.EnableRobloxBackgroundApp.Title" xml:space="preserve">
+    <value>Cho phép Roblox chạy trong nền</value>
+  </data>
+  <data name="Menu.Integrations.EnableRobloxBackgroundApp.Description" xml:space="preserve">
+    <value>Cho phép Roblox khởi động cùng Windows và tiếp tục chạy trong khu vực thông báo sau khi bạn đóng ứng dụng.</value>
+  </data>
+  <data name="Menu.Integrations.RobloxTheme.Title" xml:space="preserve">
+    <value>Giao diện ứng dụng Roblox</value>
+  </data>
+  <data name="Menu.Integrations.RobloxTheme.Description" xml:space="preserve">
+    <value>Giao diện mà ứng dụng Roblox sử dụng.</value>
+  </data>
+  <data name="Dialog.DistributorSelector.Header" xml:space="preserve">
+    <value>Chọn phiên bản Roblox</value>
+  </data>
+  <data name="Dialog.DistributorSelector.Subtext" xml:space="preserve">
+    <value>Chọn bản phân phối Roblox mà Fishstrap sẽ sử dụng.</value>
+  </data>
+  <data name="Menu.Channel.ClientDistribution.Title" xml:space="preserve">
+    <value>Phiên bản Roblox</value>
+  </data>
+  <data name="Menu.Channel.ClientDistribution.Description" xml:space="preserve">
+    <value>Chọn bản phát hành Roblox mà Fishstrap sẽ sử dụng. Lưu ý rằng sau khi đồng ý với các điều khoản Roblox hiển thị, bạn có thể không khôi phục được trạng thái tài khoản trước đó.</value>
+  </data>
+  <data name="Dialog.DistributorSelector.VNGWarning" xml:space="preserve">
+    <value>Không nên dùng bản phân phối VNG bên ngoài Việt Nam.
+Việc đồng ý với các điều khoản của VNGGames có thể khiến tài khoản Roblox của bạn thay đổi vĩnh viễn.
+
+Nhấn Hủy để quay lại.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Title" xml:space="preserve">
+    <value>Lối tắt trò chơi</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Description" xml:space="preserve">
+    <value>Dán liên kết trò chơi Roblox để thêm lối tắt vào màn hình nền của bạn.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Create" xml:space="preserve">
+    <value>Tạo lối tắt</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Created" xml:space="preserve">
+    <value>Đã thêm {0} vào màn hình nền của bạn.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.InvalidLink" xml:space="preserve">
+    <value>Đây không phải là liên kết trò chơi Roblox.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.NotFound" xml:space="preserve">
+    <value>Không tìm thấy trò chơi đó.</value>
+  </data>
+  <data name="Menu.Shortcuts.Game.Failed" xml:space="preserve">
+    <value>Không thể tạo lối tắt.</value>
+  </data>
+  <data name="About.Build" xml:space="preserve">
+    <value>Thông tin bản dựng</value>
+  </data>
+  <data name="About.Timestamp" xml:space="preserve">
+    <value>Thời điểm tạo</value>
+  </data>
+  <data name="About.Machine" xml:space="preserve">
+    <value>Máy tạo bản dựng</value>
+  </data>
+  <data name="About.Hash" xml:space="preserve">
+    <value>Mã bản sửa đổi</value>
+  </data>
+  <data name="About.Ref" xml:space="preserve">
+    <value>Nhánh hoặc thẻ</value>
+  </data>
+  <data name="About.GPL" xml:space="preserve">
+    <value>Giấy phép GPL-3.0</value>
+  </data>
+  <data name="About.BSD" xml:space="preserve">
+    <value>Giấy phép BSD 3 điều khoản</value>
+  </data>
+  <data name="Terminal.Copyright" xml:space="preserve">
+    <value>Bản quyền (C) thuộc Microsoft Corporation. Mọi quyền được bảo lưu.</value>
+  </data>
+  <data name="Terminal.Try" xml:space="preserve">
+    <value>Dùng thử PowerShell mới cho nhiều hệ điều hành: https://aka.ms/pscore6</value>
+  </data>
+  <data name="Menu.Appearance.WindowHint" xml:space="preserve">
+    <value>Thay đổi giao diện cửa sổ Roblox.</value>
+  </data>
+  <data name="Menu.Experimental.Title" xml:space="preserve">
+    <value>Thử nghiệm</value>
+  </data>
+  <data name="Menu.Experimental.Hint" xml:space="preserve">
+    <value>Hãy cân nhắc trước khi bật các tính năng thử nghiệm vì chúng có thể hoạt động không như mong đợi.</value>
+  </data>
+  <data name="Menu.Integrations.Delay" xml:space="preserve">
+    <value>Thời gian chờ</value>
+  </data>
+  <data name="Menu.Integrations.Before" xml:space="preserve">
+    <value>Chạy trước khi mở Roblox</value>
+  </data>
+  <data name="Common.LearnMore" xml:space="preserve">
+    <value>Tìm hiểu thêm</value>
+  </data>
+  <data name="Common.PleaseWait" xml:space="preserve">
+    <value>Vui lòng chờ...</value>
+  </data>
+  <data name="Discord.Private" xml:space="preserve">
+    <value>Đang ở máy chủ riêng</value>
+  </data>
+  <data name="Discord.Reserved" xml:space="preserve">
+    <value>Đang ở máy chủ dành riêng</value>
+  </data>
+  <data name="Discord.Join" xml:space="preserve">
+    <value>Vào máy chủ</value>
+  </data>
+  <data name="Discord.Page" xml:space="preserve">
+    <value>Xem trang trò chơi</value>
+  </data>
+  <data name="Discord.Creator" xml:space="preserve">
+    <value>Tác giả: {0}</value>
+  </data>
+  <data name="Discord.Account" xml:space="preserve">
+    <value>Đang chơi bằng tài khoản {0} (@{1})</value>
+  </data>
+  <data name="CustomTheme.SetupFailed" xml:space="preserve">
+    <value>Không thể dùng giao diện tùy chỉnh: {0}.
+Fishstrap sẽ dùng giao diện Fluent.</value>
+  </data>
+  <data name="CustomTheme.PreviewFailed" xml:space="preserve">
+    <value>Không thể xem trước giao diện: {0}</value>
+  </data>
+  <data name="Channel.HttpError" xml:space="preserve">
+    <value>Lỗi kết nối HTTP ({0})</value>
   </data>
 </root>

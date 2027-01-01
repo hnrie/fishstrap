@@ -327,14 +327,6 @@ namespace Bloxstrap
                 if (Settings.Prop.AllowCookieAccess)
                     Task.Run(Cookies.LoadCookies);
 
-                if (!Locale.SupportedLocales.ContainsKey(Settings.Prop.Locale))
-                {
-                    Settings.Prop.Locale = "nil";
-                    Settings.Save();
-                }
-
-                Locale.Set(Settings.Prop.Locale);
-
                 if (!LaunchSettings.BypassUpdateCheck)
                     Installer.HandleUpgrade();
 
