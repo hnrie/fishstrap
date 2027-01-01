@@ -107,7 +107,7 @@ static bool verifyInstaller(HANDLE file)
     return valid;
 }
 
-static DWORD installRuntime(bool quiet)
+static DWORD installRuntime()
 {
     const wchar_t* url = L"https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/6.0.36/windowsdesktop-runtime-6.0.36-win-x64.exe";
     wchar_t temp[MAX_PATH], folder[MAX_PATH];
@@ -118,44 +118,33 @@ static DWORD installRuntime(bool quiet)
 
     wstring installer = wstring(folder) + L"\\windowsdesktop-runtime-6.0.36-win-x64.exe";
     HRESULT initialized = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
-    IProgressDialog* progress = nullptr;
-    if (!quiet && SUCCEEDED(CoCreateInstance(CLSID_ProgressDialog, nullptr, CLSCTX_INPROC_SERVER,
-                                             IID_IProgressDialog, reinterpret_cast<void**>(&progress))))
-    {
-        progress->SetTitle(L"Fishstrap");
-        progress->SetLine(1, L"Đang tải .NET Desktop Runtime 6 từ Microsoft…", FALSE, nullptr);
-        progress->StartProgressDialog(nullptr, nullptr, PROGDLG_MARQUEEPROGRESS | PROGDLG_NOTIME | PROGDLG_NOCANCEL, nullptr);
-    }
-
     HRESULT download = URLDownloadToFileW(nullptr, url, installer.c_str(), 0, nullptr);
-    if (progress)
-    {
-        progress->StopProgressDialog();
-        progress->Release();
-    }
-    if (SUCCEEDED(initialized))
-        CoUninitialize();
 
     // Keep the verified file locked against replacement until setup exits.
     DWORD result = ERROR_INVALID_DATA;
     HANDLE file = CreateFileW(installer.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
     if (SUCCEEDED(download) && file != INVALID_HANDLE_VALUE && verifyInstaller(file))
     {
-        wstring command = L"\"" + installer + L"\" /install /norestart " + (quiet ? L"/quiet" : L"/passive");
-        STARTUPINFOW startup = { sizeof(startup) };
-        PROCESS_INFORMATION process;
-        if (CreateProcessW(installer.c_str(), command.data(), nullptr, nullptr, FALSE, 0, nullptr, folder, &startup, &process))
+        SHELLEXECUTEINFOW setup = { sizeof(setup) };
+        setup.fMask = SEE_MASK_NOCLOSEPROCESS | SEE_MASK_FLAG_NO_UI;
+        setup.lpVerb = L"runas";
+        setup.lpFile = installer.c_str();
+        setup.lpParameters = L"/install /quiet /norestart";
+        setup.lpDirectory = folder;
+        setup.nShow = SW_HIDE;
+        if (ShellExecuteExW(&setup))
         {
-            CloseHandle(process.hThread);
-            WaitForSingleObject(process.hProcess, INFINITE);
-            GetExitCodeProcess(process.hProcess, &result);
-            CloseHandle(process.hProcess);
+            WaitForSingleObject(setup.hProcess, INFINITE);
+            GetExitCodeProcess(setup.hProcess, &result);
+            CloseHandle(setup.hProcess);
         }
         else
             result = GetLastError();
     }
     if (file != INVALID_HANDLE_VALUE)
         CloseHandle(file);
+    if (SUCCEEDED(initialized))
+        CoUninitialize();
     DeleteFileW(installer.c_str());
     RemoveDirectoryW(folder);
     return result;
@@ -167,30 +156,19 @@ int wmain(int argc, wchar_t** argv)
     auto run = findRuntime(root);
     if (!run)
     {
-        bool quiet = false;
-        for (int i = 1; i < argc; i++)
-            quiet |= !wcscmp(argv[i], L"-quiet");
-
         HANDLE mutex = CreateMutexW(nullptr, FALSE, L"Local\\Fishstrap-DesktopRuntime");
         if (!mutex || WaitForSingleObject(mutex, INFINITE) == WAIT_FAILED)
             return ERROR_INSTALL_ALREADY_RUNNING;
 
         run = findRuntime(root);
-        DWORD result = run ? ERROR_SUCCESS : installRuntime(quiet);
+        DWORD result = run ? ERROR_SUCCESS : installRuntime();
         if (!run && (result == ERROR_SUCCESS || result == ERROR_SUCCESS_REBOOT_REQUIRED))
             run = findRuntime(root);
         ReleaseMutex(mutex);
         CloseHandle(mutex);
 
         if (!run)
-        {
-            if (!quiet && result != ERROR_INSTALL_USEREXIT && result != ERROR_CANCELLED)
-                MessageBoxW(nullptr, result == ERROR_SUCCESS_REBOOT_REQUIRED
-                    ? L"Hãy khởi động lại máy để hoàn tất cài đặt .NET, sau đó mở lại Fishstrap."
-                    : L"Không thể tải hoặc cài đặt .NET Desktop Runtime 6 (x64). Hãy kiểm tra kết nối mạng rồi thử lại hoặc cài đặt từ trang web của Microsoft.",
-                    L"Fishstrap", MB_OK | MB_ICONERROR);
             return result ? result : ERROR_INSTALL_FAILURE;
-        }
     }
 
     wchar_t executable[32768], assembly[1025];

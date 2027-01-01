@@ -1,4 +1,4 @@
-using Bloxstrap.Distribution;
+using Bloxstrap.AppData;
 using Microsoft.Win32;
 using System.Reflection;
 using System.Security.Cryptography;
@@ -73,8 +73,6 @@ namespace Bloxstrap
                 new HttpClientHandler { AutomaticDecompression = DecompressionMethods.All }
             )
         );
-
-        public static IDistribution Distribution => Distributions.Get();
 
         private static bool _showingExceptionDialog = false;
 
@@ -292,17 +290,20 @@ namespace Bloxstrap
                 }
             }
 
+            bool firstRun = installLocation is null;
             if (installLocation is null)
             {
+                LaunchSettings.QuietFlag.Active = true;
                 Logger.Initialize(true);
                 AssertWindowsOSVersion();
-                Logger.WriteLine(LOG_IDENT, "Not installed, launching the installer");
-                AssertWindowsOSVersion(); // prevent new installs from unsupported operating systems
                 LaunchHandler.LaunchInstaller();
             }
             else
             {
                 Paths.Initialize(installLocation);
+
+                if (e.Args.Length == 0 && Paths.Process != Paths.Application)
+                    LaunchSettings.QuietFlag.Active = true;
 
                 // ensure executable is in the install directory
                 if (Paths.Process != Paths.Application && !File.Exists(Paths.Application))
@@ -315,29 +316,50 @@ namespace Bloxstrap
                     Logger.WriteLine(LOG_IDENT, "Possible duplicate launch detected, terminating.");
                     Terminate();
                 }
-
-                Settings.Load();
-
-                State.Load();
-                RobloxState.Load();
-                FastFlags.Load();
-                GlobalSettings.Load();
-
-                Logger.WriteLine(LOG_IDENT, $"Distributor: {Settings.Prop.DistributorType}");
-
-                if (Settings.Prop.AllowCookieAccess)
-                    Task.Run(Cookies.LoadCookies);
-
-                if (!LaunchSettings.BypassUpdateCheck)
-                    Installer.HandleUpgrade();
-
-                Task.Run(App.RemoteData.LoadData); // ok
-
-                WindowsRegistry.RegisterApis(); // we want to register those early on
-                                                // so we wont have any issues with bloxshade
-
-                LaunchHandler.ProcessLaunchArgs();
             }
+
+            RobloxState.Load(!firstRun);
+            Settings.Load(!firstRun);
+
+            // A downloaded copy starts Player directly. Retry incomplete installs the same way.
+            if (e.Args.Length == 0 && (LaunchSettings.QuietFlag.Active || Settings.Prop.LegacyDistributor != 0 ||
+                String.IsNullOrEmpty(RobloxState.Prop.Player.VersionGuid) || !File.Exists(new RobloxPlayerData().ExecutablePath)))
+            {
+                LaunchSettings.QuietFlag.Active = true;
+                LaunchSettings.RobloxLaunchMode = LaunchMode.Player;
+            }
+
+            State.Load(!firstRun);
+            FastFlags.Load(!firstRun);
+            GlobalSettings.Load();
+
+            if (firstRun && FastFlags.Changed)
+                FastFlags.Save();
+
+            if (!firstRun && !LaunchSettings.BypassUpdateCheck)
+                Installer.HandleUpgrade();
+
+            WindowsRegistry.RegisterApis();
+
+            // Regional and global players can share a version ID but have different packages.
+            if (Settings.Prop.LegacyDistributor != 0)
+            {
+                RobloxState.Prop.Player = new();
+                RobloxState.Save();
+                WindowsRegistry.RegisterClientLocation(false, null);
+                Settings.Prop.LegacyDistributor = 0;
+                Settings.Save();
+            }
+
+            if (Settings.Prop.AllowCookieAccess)
+                Task.Run(Cookies.LoadCookies);
+
+            Task.Run(RemoteData.LoadData);
+
+            if ((firstRun || fixInstallLocation) && IsStudioVisible)
+                WindowsRegistry.RegisterStudio();
+
+            LaunchHandler.ProcessLaunchArgs();
 
             // you must *explicitly* call terminate when everything is done, it won't be called implicitly
         }

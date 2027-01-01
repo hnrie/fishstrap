@@ -11,7 +11,7 @@ namespace Bloxstrap
 {
     public static class LaunchHandler
     {
-        public static void ProcessNextAction(NextAction action, bool isUnfinishedInstall = false)
+        public static void ProcessNextAction(NextAction action)
         {
             const string LOG_IDENT = "LaunchHandler::ProcessNextAction";
 
@@ -34,7 +34,7 @@ namespace Bloxstrap
 
                 default:
                     App.Logger.WriteLine(LOG_IDENT, "Closing");
-                    App.Terminate(isUnfinishedInstall ? ErrorCode.ERROR_INSTALL_USEREXIT : ErrorCode.ERROR_SUCCESS);
+                    App.Terminate();
                     break;
             }
         }
@@ -110,35 +110,11 @@ namespace Bloxstrap
                 return;
             }
 
-            if (App.LaunchSettings.QuietFlag.Active)
-            {
-                var installer = new Installer();
+            var installer = new Installer();
+            if (!installer.CheckInstallLocation())
+                App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
 
-                if (!installer.CheckInstallLocation())
-                    App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
-
-                installer.DoInstall();
-
-                interlock.Dispose();
-
-                ProcessLaunchArgs();
-            }
-            else
-            {
-#if QA_BUILD
-                Frontend.ShowMessageBox("Bạn sắp cài bản thử nghiệm của Fishstrap. Các cửa sổ của bản này có viền đỏ.\n\nBản thử nghiệm được cài riêng và không dùng chung cài đặt với bản chính thức.", MessageBoxImage.Information);
-#endif
-
-                new RegionalSettingsDialog().ShowDialog();
-
-                var installer = new UI.Elements.Installer.MainWindow();
-                installer.ShowDialog();
-
-                interlock.Dispose();
-
-                ProcessNextAction(installer.CloseAction, !installer.Finished);
-            }
-
+            installer.DoInstall();
         }
 
         public static void LaunchUninstaller()
@@ -227,34 +203,25 @@ namespace Bloxstrap
             string mediaFoundation = Path.Combine(Paths.System, "mfplat.dll");
             if (!File.Exists(mediaFoundation))
             {
-                if (App.LaunchSettings.QuietFlag.Active)
-                    App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
-
-                var result = Frontend.ShowMessageBox(
-                    "Roblox cần Windows Media Foundation. Bạn có muốn tải và cài đặt Media Feature Pack qua Windows Update không? Bạn có thể cần khởi động lại máy.",
-                    MessageBoxImage.Question, MessageBoxButton.YesNo);
-
-                if (result != MessageBoxResult.Yes)
-                    App.Terminate(ErrorCode.ERROR_CANCELLED);
-
                 try
                 {
                     using var setup = Process.Start(new ProcessStartInfo
                     {
                         FileName = Path.Combine(Paths.System, "dism.exe"),
                         WorkingDirectory = Paths.System,
-                        Arguments = "/Online /Add-Capability /CapabilityName:Media.MediaFeaturePack~~~~0.0.1.0 /NoRestart",
+                        Arguments = "/Online /Add-Capability /CapabilityName:Media.MediaFeaturePack~~~~0.0.1.0 /Quiet /NoRestart",
                         UseShellExecute = true,
+                        WindowStyle = ProcessWindowStyle.Hidden,
                         Verb = "runas"
                     })!;
                     setup.WaitForExit();
                     App.Logger.WriteLine(LOG_IDENT, $"Media Feature Pack setup exited with code {setup.ExitCode}");
 
                     if (setup.ExitCode == (int)ErrorCode.ERROR_SUCCESS_REBOOT_REQUIRED || (setup.ExitCode == 0 && !File.Exists(mediaFoundation)))
-                    {
-                        Frontend.ShowMessageBox("Hãy khởi động lại máy để hoàn tất cài đặt Media Feature Pack rồi mở lại Roblox.", MessageBoxImage.Information);
                         App.Terminate(ErrorCode.ERROR_SUCCESS_REBOOT_REQUIRED);
-                    }
+
+                    if (setup.ExitCode != 0)
+                        App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
                 }
                 catch (Win32Exception ex) when (ex.NativeErrorCode == (int)ErrorCode.ERROR_CANCELLED)
                 {
@@ -263,17 +230,11 @@ namespace Bloxstrap
                 catch (Win32Exception ex)
                 {
                     App.Logger.WriteException(LOG_IDENT, ex);
-                }
-
-                if (!File.Exists(mediaFoundation))
-                {
-                    Frontend.ShowMessageBox(Strings.Bootstrapper_WMFNotFound, MessageBoxImage.Error);
-                    Utilities.ShellExecute("https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a");
-                    App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
+                    App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
                 }
             }
 
-            if (App.Settings.Prop.ConfirmLaunches && Utilities.IsRobloxRunning() && launchMode != LaunchMode.Studio)
+            if (!App.LaunchSettings.QuietFlag.Active && App.Settings.Prop.ConfirmLaunches && Utilities.IsRobloxRunning() && launchMode != LaunchMode.Studio)
             {
                 // this currently doesn't work very well since it relies on checking the existence of the singleton mutex
                 // which often hangs around for a few seconds after the window closes

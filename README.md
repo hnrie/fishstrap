@@ -31,14 +31,16 @@ post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
 
 ## First launch
 
-Open `Fishstrap.exe` while connected to the internet. If the x64 .NET 6 Desktop
-Runtime is missing, Fishstrap downloads it from Microsoft, verifies the installer
-and runs it. Windows may ask for administrator approval.
+Open `Fishstrap.exe` while connected to the internet. Fishstrap installs to
+`%LOCALAPPDATA%\Fishstrap`, adds desktop and Start menu shortcuts, registers
+Roblox links, then installs and opens the Global Roblox Player. There is no
+setup wizard. Run `Fishstrap.exe -nolaunch` to install without opening Roblox.
 
-When you launch Roblox, Fishstrap also checks for WebView2. It downloads the
-runtime from Microsoft if needed, unless you previously declined it. On Windows N,
-Fishstrap asks before installing the Media Feature Pack through Windows Update.
-You may need to restart Windows afterward.
+Fishstrap downloads and verifies missing Microsoft runtimes (.NET 6 Desktop
+x64 and WebView2), unless you previously declined WebView2. On Windows N it
+also installs the Media Feature Pack through Windows Update. Windows may ask
+for administrator approval. If a restart is required, restart Windows and open
+Fishstrap again.
 
 To publish the single EXE from source, use the pinned .NET SDK and the Visual C++
 x64 build tools with the Windows SDK, or `x86_64-w64-mingw32-g++` when

@@ -174,9 +174,6 @@
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
     <value>Roblox đang chạy. Bạn cần đóng Roblox trước khi gỡ cài đặt Fishstrap. Bạn có muốn đóng Roblox ngay không?</value>
   </data>
-  <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
-    <value>Roblox cần các thành phần của Windows Media Foundation. Máy bạn có vẻ đang thiếu các thành phần này, có thể do bạn dùng Windows phiên bản N. Hãy cài đặt các thành phần này rồi khởi động Roblox.</value>
-  </data>
   <data name="Common.AddSingle" xml:space="preserve">
     <value>Thêm một mục</value>
   </data>
@@ -390,13 +387,6 @@ Nếu chưa, hãy [báo lỗi trên GitHub]({1}) và đính kèm bản sao tệp
   </data>
   <data name="Enums.Theme.Light" xml:space="preserve">
     <value>Sáng</value>
-  </data>
-  <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Đã nâng cấp Fishstrap lên v{0}</value>
-  </data>
-  <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Phiên bản Fishstrap bạn vừa mở khác với phiên bản đang cài đặt.
-Bạn có muốn nâng cấp phiên bản đang cài đặt không?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>Người đóng góp</value>
@@ -627,24 +617,6 @@ Bạn có chắc muốn tiếp tục không?</value>
   <data name="Menu.IconFiles" xml:space="preserve">
     <value>Tệp biểu tượng</value>
   </data>
-  <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Không thể cài đặt Fishstrap tại đây. Hãy chọn vị trí khác hoặc nhấp vào nút Đặt lại để dùng vị trí mặc định.</value>
-  </data>
-  <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Thư mục này đã có tệp khác. Bạn nên cài Fishstrap vào một thư mục riêng.
-
-Vị trí đề xuất:
-{0}
-
-Bạn có muốn chuyển sang vị trí đề xuất không?
-Chọn “Không” để cài vào thư mục bạn đã chọn.</value>
-  </data>
-  <data name="Menu.InstallLocation.NotSet" xml:space="preserve">
-    <value>Bạn phải chọn vị trí cài đặt</value>
-  </data>
-  <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Fishstrap không có quyền ghi vào vị trí cài đặt bạn đã chọn. Hãy chọn vị trí khác.</value>
-  </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Theo dõi hoạt động</value>
   </data>
@@ -868,46 +840,6 @@ Ngôn ngữ của Roblox do Roblox quản lý.</value>
   <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
     <value>Mục '{0}' không hợp lệ vì bộ lọc địa điểm sai định dạng.</value>
   </data>
-  <data name="Installer.Title" xml:space="preserve">
-    <value>Trình cài đặt Fishstrap</value>
-  </data>
-  <data name="Installer.Welcome.Title" xml:space="preserve">
-    <value>Chào mừng bạn</value>
-  </data>
-  <data name="Installer.Install.Title" xml:space="preserve">
-    <value>Cài đặt</value>
-  </data>
-  <data name="Installer.Completion.Title" xml:space="preserve">
-    <value>Hoàn tất</value>
-  </data>
-  <data name="Common.Navigation.Back" xml:space="preserve">
-    <value>Quay lại</value>
-  </data>
-  <data name="Common.Navigation.Next" xml:space="preserve">
-    <value>Tiếp theo</value>
-  </data>
-  <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Cảm ơn bạn đã tải Fishstrap.
-
-Chỉ có hai trang web chính thức để tải Fishstrap là {0} và {1}. Hãy kiểm tra xem bạn đã tải từ một trong hai trang này chưa.
-
-Sau khi cài xong, bạn có thể mở Roblox hoặc đổi cài đặt Fishstrap.</value>
-  </data>
-  <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
-    <value>Nhấp vào 'Tiếp theo' để tiếp tục.</value>
-  </data>
-  <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>Bạn đang cài đặt Fishstrap phiên bản {0}, nhưng phiên bản mới nhất là {1}. Bạn có muốn tải phiên bản mới nhất không?</value>
-  </data>
-  <data name="Installer.Install.Location.Title" xml:space="preserve">
-    <value>Chọn nơi cài đặt</value>
-  </data>
-  <data name="Installer.Install.Location.Text" xml:space="preserve">
-    <value>Roblox cũng sẽ được cài đặt tại đây. Nếu muốn cài đặt tất cả trò chơi trên một ổ đĩa riêng, bạn có thể đổi đường dẫn này. Nếu không, bạn nên giữ nguyên.</value>
-  </data>
-  <data name="Installer.Install.Location.DataFound" xml:space="preserve">
-    <value>Đã tìm thấy dữ liệu cũ. Các bản sửa đổi và cài đặt của bạn sẽ được khôi phục.</value>
-  </data>
   <data name="Common.Shortcuts" xml:space="preserve">
     <value>Lối tắt</value>
   </data>
@@ -916,27 +848,6 @@ Sau khi cài xong, bạn có thể mở Roblox hoặc đổi cài đặt Fishstr
   </data>
   <data name="Common.Shortcuts.StartMenu" xml:space="preserve">
     <value>Biểu tượng trong trình đơn Bắt đầu</value>
-  </data>
-  <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Đã cài đặt Fishstrap thành công.
-
-Chọn “Cài đặt và mở Roblox” để bắt đầu chơi. Nếu muốn đổi cài đặt trước, hãy chọn “Tùy chỉnh cài đặt Fishstrap”.
-
-Hãy mở trò chơi bằng Fishstrap thay vì dùng lối tắt “Roblox Player”. Nếu trang web Roblox không mở Fishstrap, hãy mở Roblox từ Fishstrap một lần rồi thử lại.
-
-Bạn muốn làm gì?</value>
-  </data>
-  <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Tùy chỉnh cài đặt Fishstrap</value>
-  </data>
-  <data name="Installer.Completion.Settings.Description" xml:space="preserve">
-    <value>Tùy chỉnh mọi tính năng của Fishstrap</value>
-  </data>
-  <data name="Installer.Completion.Launch.Title" xml:space="preserve">
-    <value>Cài đặt và mở Roblox</value>
-  </data>
-  <data name="Installer.Completion.Launch.Description" xml:space="preserve">
-    <value>Ứng dụng trên máy tính sẽ mở khi mọi thứ hoàn tất</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
     <value>Gỡ cài đặt Fishstrap</value>
@@ -982,9 +893,6 @@ Fishstrap đã được cài đặt tại "{1}".</value>
 
 Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo lỗi trên GitHub của Bloxstrap vì đây là phiên bản không chính thức.</value>
   </data>
-  <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
-    <value>Các lối tắt chung này mở trình đơn với nhiều tùy chọn khởi chạy. Bạn có thể tạo lối tắt cho từng chức năng sau trong phần cài đặt.</value>
-  </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
     <value>Chọn cách mở nhanh Fishstrap.</value>
   </data>
@@ -1023,11 +931,6 @@ Nếu chưa, hãy báo lỗi cho nhóm duy trì phiên bản này. KHÔNG báo l
   </data>
   <data name="Menu.UnsavedChanges" xml:space="preserve">
     <value>Bạn có thay đổi chưa lưu. Bạn có chắc muốn đóng mà không lưu không?</value>
-  </data>
-  <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Phiên bản Fishstrap bạn vừa mở cũ hơn phiên bản đang được cài đặt.
-Bạn có thể gặp sự cố và cài đặt của bạn có thể bị thay đổi. Bạn nên cài đặt lại.
-Bạn có chắc muốn tiếp tục không?</value>
   </data>
   <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
     <value>Không thể mở Roblox.</value>
@@ -1083,11 +986,6 @@ Danh sách được xếp theo tổng số tiền mỗi người đã cam kết 
   <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
     <value>Fishstrap không thể tiếp tục vì Roblox cần được cài đặt hoặc cập nhật.</value>
   </data>
-  <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Thư mục này vẫn còn bản Fishstrap cũ. Trình cài đặt không thể ghi đè lên tệp Fishstrap.exe.
-
-Hãy tự xóa Fishstrap.exe khỏi thư mục cài đặt hoặc thử khởi động lại máy tính, rồi thử cài đặt lại.</value>
-  </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Không có sẵn</value>
   </data>
@@ -1099,9 +997,6 @@ Hãy tự xóa Fishstrap.exe khỏi thư mục cài đặt hoặc thử khởi �
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox chưa được cài đặt. Hãy mở Roblox bằng Fishstrap ít nhất một lần trước khi dùng tùy chọn này.</value>
-  </data>
-  <data name="Installer.ShouldCancel" xml:space="preserve">
-    <value>Bạn có chắc muốn hủy cài đặt không?</value>
   </data>
   <data name="Bootstrapper.JsonManagerSaveFailed" xml:space="preserve">
     <value>Không thể lưu {0}: {1}</value>
@@ -1147,9 +1042,6 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
     <value>Tất cả bản dịch của Fishstrap đều do cộng đồng đóng góp qua [Crowdin]({0}). Những người có tên ở đây đã tình nguyện dành thời gian và công sức để dịch Fishstrap. Chân thành cảm ơn tất cả các bạn!</value>
-  </data>
-  <data name="Common.Navigation.Install" xml:space="preserve">
-    <value>Cài đặt</value>
   </data>
   <data name="LaunchMenu.Discord" xml:space="preserve">
     <value>Tham gia máy chủ Discord của chúng tôi</value>
@@ -1329,17 +1221,6 @@ Bạn có muốn đổi kênh ưa thích sang {0} không?</value>
   </data>
   <data name="Menu.Channel.Switcher.Unauthorized" xml:space="preserve">
     <value>Kênh bạn chọn không tồn tại hoặc là kênh riêng tư</value>
-  </data>
-  <data name="Installer.FailedToImportSettings" xml:space="preserve">
-    <value>Không thể nhập cài đặt từ Bloxstrap.
-
-{0}</value>
-  </data>
-  <data name="Installer.ImportSettings" xml:space="preserve">
-    <value>Nhập cài đặt từ Bloxstrap</value>
-  </data>
-  <data name="Installer.InstallationNotFound" xml:space="preserve">
-    <value>Không tìm thấy bản cài đặt Bloxstrap.</value>
   </data>
   <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
     <value>Đang tải phiên bản Fishstrap mới nhất...</value>
@@ -1726,12 +1607,6 @@ Sẽ dùng {1} theo mặc định.</value>
   <data name="Common.Timestamp" xml:space="preserve">
     <value>Thời điểm phát hành</value>
   </data>
-  <data name="Menu.Channel.RobloxDomain.Title" xml:space="preserve">
-    <value>Tên miền Roblox</value>
-  </data>
-  <data name="Menu.Channel.RobloxDomain.Description" xml:space="preserve">
-    <value>Đặt tên miền cho Roblox và Fishstrap. Chỉ nhập tên miền đáng tin cậy.</value>
-  </data>
   <data name="Enums.BootstrapperStyle.TwentyFiveDialog" xml:space="preserve">
     <value>Roblox (~2025)</value>
   </data>
@@ -1789,10 +1664,6 @@ Sẽ dùng {1} theo mặc định.</value>
   <data name="Menu.Integrations.StatusDisplay.Description" xml:space="preserve">
     <value>Chọn cách hiển thị trạng thái bạn muốn.</value>
   </data>
-  <data name="Menu.Channel.RobloxDomain.InvalidDomain" xml:space="preserve">
-    <value>Tên miền bạn nhập có vẻ không hợp lệ.
-Chỉ thay đổi cài đặt này nếu bạn hiểu rõ tác dụng của nó.</value>
-  </data>
   <data name="Menu.Integrations.EnableWindowManipulation.Title" xml:space="preserve">
     <value>Cho phép điều khiển cửa sổ</value>
   </data>
@@ -1834,24 +1705,6 @@ Chỉ thay đổi cài đặt này nếu bạn hiểu rõ tác dụng của nó.
   </data>
   <data name="Menu.Integrations.RobloxTheme.Description" xml:space="preserve">
     <value>Giao diện mà ứng dụng Roblox sử dụng.</value>
-  </data>
-  <data name="Dialog.DistributorSelector.Header" xml:space="preserve">
-    <value>Chọn phiên bản Roblox</value>
-  </data>
-  <data name="Dialog.DistributorSelector.Subtext" xml:space="preserve">
-    <value>Chọn bản Roblox quốc tế hoặc bản VNG dành cho Việt Nam.</value>
-  </data>
-  <data name="Menu.Channel.ClientDistribution.Title" xml:space="preserve">
-    <value>Phiên bản Roblox</value>
-  </data>
-  <data name="Menu.Channel.ClientDistribution.Description" xml:space="preserve">
-    <value>Chọn bản phát hành Roblox mà Fishstrap sẽ sử dụng. Lưu ý rằng sau khi đồng ý với các điều khoản Roblox hiển thị, bạn có thể không khôi phục được trạng thái tài khoản trước đó.</value>
-  </data>
-  <data name="Dialog.DistributorSelector.VNGWarning" xml:space="preserve">
-    <value>Nếu bạn ở ngoài Việt Nam, hãy dùng bản quốc tế.
-Việc đồng ý với các điều khoản của VNGGames có thể khiến tài khoản Roblox của bạn thay đổi vĩnh viễn.
-
-Nhấn Hủy để quay lại.</value>
   </data>
   <data name="Menu.Shortcuts.Game.Title" xml:space="preserve">
     <value>Lối tắt trò chơi</value>

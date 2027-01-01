@@ -1,5 +1,4 @@
 ﻿using Bloxstrap.RobloxInterfaces;
-using System.Windows;
 
 namespace Bloxstrap.UI.ViewModels.Settings
 {
@@ -12,13 +11,6 @@ namespace Bloxstrap.UI.ViewModels.Settings
             Task.Run(() => LoadChannelDeployInfo(App.Settings.Prop.Channel));
         }
         
-        private bool ValidateDomain(string domain)
-        {
-            const string domainPattern = @"^([a-zA-Z0-9.-]+)\.([a-zA-Z0-9]+)$";
-
-            return Regex.IsMatch(domain, domainPattern);
-        }
-
         private async Task LoadChannelDeployInfo(string channel)
         {
             ShowLoadingError = false;
@@ -106,35 +98,6 @@ namespace Bloxstrap.UI.ViewModels.Settings
         {
             get => App.Settings.Prop.StaticDirectory;
             set => App.Settings.Prop.StaticDirectory = value;
-        }
-
-        public static List<string> ClientDistributions => Distributions.GetDistributions();
-
-        public string SelectedDistribution
-        {
-            get => Distributions.ClientDistributions[App.Settings.Prop.DistributorType];
-            set
-            {
-                DistributorType distributor = Distributions.GetDistributionFromName(value);
-
-                Distributions.Set(distributor);
-                OnPropertyChanged(nameof(RobloxDomain));
-            }
-        }
-
-        public string RobloxDomain
-        {
-            get => App.Settings.Prop.RobloxDomain;
-            set
-            {
-                if (value.Equals("libstanpreg.so", StringComparison.OrdinalIgnoreCase))
-                    Frontend.ShowMessageBox("libstanpreg.so có thật.", MessageBoxImage.Hand);
-
-                if (ValidateDomain(value))
-                    App.Settings.Prop.RobloxDomain = value;
-                else
-                    Frontend.ShowMessageBox(Strings.Menu_Channel_RobloxDomain_InvalidDomain, MessageBoxImage.Warning, MessageBoxButton.OK);
-            }
         }
 
         public IReadOnlyDictionary<string, ChannelChangeMode> ChannelChangeModes => new Dictionary<string, ChannelChangeMode>

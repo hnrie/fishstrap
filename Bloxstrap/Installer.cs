@@ -1,47 +1,17 @@
-﻿using System.IO;
 using System.Windows;
-using System.Xml.Linq;
-using Bloxstrap.AppData;
 using Microsoft.Win32;
 
 namespace Bloxstrap
 {
     internal class Installer
     {
-        /// <summary>
-        /// Should this version automatically open the release notes page?
-        /// Recommended for major updates only.
-        /// </summary>
-        private const bool OpenReleaseNotes = true;
-
         private static string DesktopShortcut => Path.Combine(Paths.Desktop, $"{App.ProjectName}.lnk");
 
         private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, $"{App.ProjectName}.lnk");
 
-        public string BloxstrapInstallDirectory = Path.Combine(Paths.LocalAppData, "Bloxstrap"); // default directory for bloxstrap
-                                                                                                 // TODO dynamically fetch from uninstall/player registry keys
-        public string InstallLocation = Path.Combine(Paths.LocalAppData, App.ProjectName);
+        public string InstallLocation { get; init; } = Path.Combine(Paths.LocalAppData, App.ProjectName);
 
-        public bool ExistingDataPresent => File.Exists(Path.Combine(InstallLocation, "Settings.json"));
-
-        public bool CreateDesktopShortcuts = true;
-
-        public bool CreateStartMenuShortcuts = true;
-
-        public bool ImportSettings = Directory.Exists(Path.Combine(Paths.LocalAppData, "Bloxstrap")); // if bloxstrap isnt detected this will be set to false
-                                                                                                      // another scenerio is user simply toggling it off
-
-        public bool IsImplicitInstall = false;
-
-        public string InstallLocationError { get; set; } = "";
-
-        // anything we want copied should be put in here
-        // root directory only
-        public string[] FilesForImporting = {
-            "CustomThemes", // from feature/custom-bootstrappers
-            "Modifications",
-            "Settings.json"
-        };
+        public bool IsImplicitInstall { get; init; }
 
         public void DoInstall()
         {
@@ -49,27 +19,12 @@ namespace Bloxstrap
 
             App.Logger.WriteLine(LOG_IDENT, "Beginning installation");
 
-            // should've been created earlier from the write test anyway
-            Directory.CreateDirectory(InstallLocation);
-
             Paths.Initialize(InstallLocation);
 
-            if (!IsImplicitInstall)
+            if (!IsImplicitInstall && !Paths.Process.Equals(Paths.Application, StringComparison.OrdinalIgnoreCase))
             {
                 Filesystem.AssertReadOnly(Paths.Application);
-
-                try
-                {
-                    File.Copy(Paths.Process, Paths.Application, true);
-                }
-                catch (Exception ex)
-                {
-                    App.Logger.WriteLine(LOG_IDENT, "Could not overwrite executable");
-                    App.Logger.WriteException(LOG_IDENT, ex);
-
-                    Frontend.ShowMessageBox(Strings.Installer_Install_CannotOverwrite, MessageBoxImage.Error);
-                    App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
-                }
+                File.Copy(Paths.Process, Paths.Application, true);
             }
 
             using (var uninstallKey = Registry.CurrentUser.CreateSubKey(App.UninstallKey))
@@ -93,49 +48,23 @@ namespace Bloxstrap
                 uninstallKey.SetValueSafe("URLUpdateInfo", App.ProjectDownloadLink);
             }
 
-            WindowsRegistry.RegisterApis();
-
-            // only register player, for the scenario where the user installs bloxstrap, closes it,
-            // and then launches from the website expecting it to work
-            // studio can be implicitly registered when it's first launched manually
             WindowsRegistry.RegisterPlayer();
+            Shortcut.Create(Paths.Application, "", DesktopShortcut);
+            Shortcut.Create(Paths.Application, "", StartMenuShortcut);
 
-            if (CreateDesktopShortcuts)
-                Shortcut.Create(Paths.Application, "", DesktopShortcut);
-
-            if (CreateStartMenuShortcuts)
-                Shortcut.Create(Paths.Application, "", StartMenuShortcut);
-
-            if (ImportSettings)
+            if (!IsImplicitInstall && !File.Exists(App.Settings.FileLocation))
             {
-                // we dont have to worry about directories messing up
-                // if something doenst exist fishstrap will recreate the file/directory
                 try
                 {
                     ImportSettingsFromBloxstrap();
-                } catch (Exception ex)
+                }
+                catch (Exception ex)
                 {
-                    Frontend.ShowMessageBox(
-                        String.Format(Strings.Installer_FailedToImportSettings, Frontend.DescribeError(ex)),
-                        MessageBoxImage.Error,
-                        MessageBoxButton.OK
-                    );
+                    App.Logger.WriteException(LOG_IDENT, ex);
                 }
             }
 
-            // existing configuration persisting from an earlier install
-            // or from importing settings
-            App.Settings.Load(false);
-            App.State.Load(false);
-            App.FastFlags.Load(false);
-
-            if (App.IsStudioVisible)
-                WindowsRegistry.RegisterStudio();
-
-            App.Settings.Save();
-
             App.Logger.WriteLine(LOG_IDENT, "Installation finished");
-
         }
 
         private bool ValidateLocation()
@@ -176,56 +105,26 @@ namespace Bloxstrap
 
         public bool CheckInstallLocation()
         {
-            if (string.IsNullOrEmpty(InstallLocation))
+            const string LOG_IDENT = "Installer::CheckInstallLocation";
+
+            if (!ValidateLocation())
             {
-                InstallLocationError = Strings.Menu_InstallLocation_NotSet;
-            }
-            else if (!ValidateLocation())
-            {
-                InstallLocationError = Strings.Menu_InstallLocation_CantInstall;
-            }
-            else
-            {
-                if (!IsImplicitInstall 
-                    && !InstallLocation.EndsWith(App.ProjectName, StringComparison.InvariantCultureIgnoreCase)
-                    && Directory.Exists(InstallLocation)
-                    && Directory.EnumerateFileSystemEntries(InstallLocation).Any())
-                {
-                    string suggestedChange = Path.Combine(InstallLocation, App.ProjectName);
-
-                    MessageBoxResult result = Frontend.ShowMessageBox(
-                        String.Format(Strings.Menu_InstallLocation_NotEmpty, suggestedChange),
-                        MessageBoxImage.Warning,
-                        MessageBoxButton.YesNoCancel,
-                        MessageBoxResult.Yes
-                    );
-
-                    if (result == MessageBoxResult.Yes)
-                        InstallLocation = suggestedChange;
-                    else if (result == MessageBoxResult.Cancel || result == MessageBoxResult.None)
-                        return false;
-                }
-
-                try
-                {
-                    // check if we can write to the directory (a bit hacky but eh)
-                    string testFile = Path.Combine(InstallLocation, $"{App.ProjectName}WriteTest.txt");
-
-                    Directory.CreateDirectory(InstallLocation);
-                    File.WriteAllText(testFile, "");
-                    File.Delete(testFile);
-                }
-                catch (UnauthorizedAccessException)
-                {
-                    InstallLocationError = Strings.Menu_InstallLocation_NoWritePerms;
-                }
-                catch (Exception ex)
-                {
-                    InstallLocationError = Frontend.DescribeError(ex);
-                }
+                App.Logger.WriteLine(LOG_IDENT, $"Invalid installation directory: {InstallLocation}");
+                return false;
             }
 
-            return String.IsNullOrEmpty(InstallLocationError);
+            try
+            {
+                Directory.CreateDirectory(InstallLocation);
+                string testFile = Path.Combine(InstallLocation, Path.GetRandomFileName());
+                using var file = new FileStream(testFile, FileMode.CreateNew, FileAccess.Write, FileShare.None, 1, FileOptions.DeleteOnClose);
+                return true;
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteException(LOG_IDENT, ex);
+                return false;
+            }
         }
 
         public static void DoUninstall(bool keepData)
@@ -270,7 +169,6 @@ namespace Bloxstrap
                 }
             }
 
-            string robloxFolder = Path.Combine(Paths.LocalAppData, "Roblox");
             bool playerStillInstalled = true;
             bool studioStillInstalled = true;
 
@@ -336,17 +234,8 @@ namespace Bloxstrap
 
                 () => Directory.Delete(Paths.Downloads, true),
 
-                () => File.Delete(App.State.FileLocation),
-
-                () =>
-                {
-                string rbxPath = Paths.Roblox;
-
-                if (rbxPath == Path.Combine(Paths.Base, "Roblox")) // checking if roblox is installed in base directory
-                    Directory.Delete(rbxPath, true);               // made that to prevent accidental removals of different builds
-                }
+                () => File.Delete(App.State.FileLocation)
             };
-
 
             if (!keepData)
             {
@@ -364,8 +253,8 @@ namespace Bloxstrap
             if (deleteFolder)
                 cleanupSequence.Add(() => Directory.Delete(Paths.Base, true));
 
-            if (!playerStillInstalled && !studioStillInstalled && Directory.Exists(robloxFolder))
-                cleanupSequence.Add(() => Directory.Delete(robloxFolder, true));
+            if (!playerStillInstalled && !studioStillInstalled && Directory.Exists(Paths.Roblox))
+                cleanupSequence.Add(() => Directory.Delete(Paths.Roblox, true));
 
             cleanupSequence.Add(() => Registry.CurrentUser.DeleteSubKey(App.UninstallKey));
 
@@ -424,27 +313,8 @@ namespace Bloxstrap
 
             if (currentVer is not null && existingVer is not null && Utilities.CompareVersions(currentVer, existingVer) == VersionComparison.LessThan)
             {
-                var result = Frontend.ShowMessageBox(
-                    Strings.InstallChecker_VersionLessThanInstalled,
-                    MessageBoxImage.Question,
-                    MessageBoxButton.YesNo
-                );
-
-                if (result != MessageBoxResult.Yes)
-                    return;
-            }
-
-            // silently upgrade version if the command line flag is set or if we're launching from an auto update
-            if (!isAutoUpgrade)
-            {
-                var result = Frontend.ShowMessageBox(
-                    Strings.InstallChecker_VersionDifferentThanInstalled,
-                    MessageBoxImage.Question,
-                    MessageBoxButton.YesNo
-                );
-
-                if (result != MessageBoxResult.Yes)
-                    return;
+                App.Logger.WriteLine(LOG_IDENT, $"Skipping downgrade from {existingVer} to {currentVer}");
+                return;
             }
 
             App.Logger.WriteLine(LOG_IDENT, "Doing upgrade");
@@ -652,92 +522,32 @@ namespace Bloxstrap
                 App.State.Save();
                 App.RobloxState.Save();
             }
-
-            if (currentVer is null)
-                return;
-
-            if (isAutoUpgrade)
-            {
-#pragma warning disable CS0162 // Unreachable code detected
-                if (OpenReleaseNotes)
-                    Utilities.ShellExecute($"https://wiki.fishstrap.app/patch-notes/v{currentVer.Replace(".", "-")}");
-#pragma warning restore CS0162 // Unreachable code detected
-            }
-            else
-            {
-                Frontend.ShowMessageBox(
-                    string.Format(Strings.InstallChecker_Updated, currentVer),
-                    MessageBoxImage.Information,
-                    MessageBoxButton.OK
-                );
-            }
         }
 
-        public void ImportSettingsFromBloxstrap()
+        private void ImportSettingsFromBloxstrap()
         {
-            const string LOG_IDENT = "Installer::ImportSettings";
-
-            if (!Directory.Exists(BloxstrapInstallDirectory))
+            string bloxstrap = Path.Combine(Paths.LocalAppData, "Bloxstrap");
+            foreach (string name in new[] { "Settings.json", "CustomThemes", "Modifications" })
             {
-                Frontend.ShowMessageBox(Strings.Installer_InstallationNotFound, MessageBoxImage.Exclamation);
-                return;
-            } // bloxstrap default directory is not present
+                string source = Path.Combine(bloxstrap, name);
+                string destination = Path.Combine(InstallLocation, name);
+                if (Directory.Exists(destination) || File.Exists(destination))
+                    continue;
 
-            foreach (string FileName in FilesForImporting)
-            {
-                string Source = Path.Combine(BloxstrapInstallDirectory, FileName);
-                if (!Directory.Exists(Source) && !File.Exists(Source))
-                    continue; // customthemes
-
-                FileAttributes Attributes = File.GetAttributes(Source);
-                bool IsDirectory = Attributes.HasFlag(FileAttributes.Directory);
-
-                App.Logger.WriteLine(LOG_IDENT, $"Found file {Source}, IsDirectory: {IsDirectory}");
-
-                if (IsDirectory)
+                if (File.Exists(source))
                 {
-                    // delete existing file from fishstrap folder
-                    string ExistingFile = Path.Combine(InstallLocation, FileName);
-                    if (Directory.Exists(ExistingFile))
-                    {
-                        App.Logger.WriteLine(LOG_IDENT, $"Deleting existing {FileName}...");
-                        Directory.Delete(ExistingFile, true);
-                    }
-
-                    // https://stackoverflow.com/questions/58744/copy-the-entire-contents-of-a-directory-in-c-sharp
-                    // we could use Directory.Move but that deletes the directory from bloxstrap folder
-                    // instead we will use this
-
-                    // create the directory
-                    Directory.CreateDirectory(ExistingFile);
-
-                    // Now Create all of the directories
-                    foreach (string dirPath in Directory.GetDirectories(Source, "*", SearchOption.AllDirectories))
-                    {
-                        Directory.CreateDirectory(dirPath.Replace(Source, ExistingFile));
-                    }
-
-                    // Copy all the files & Replaces any files with the same name
-                    foreach (string newPath in Directory.GetFiles(Source, "*.*", SearchOption.AllDirectories))
-                    {
-                        File.Copy(newPath, newPath.Replace(Source, ExistingFile), true);
-                    }
-                } else
+                    File.Copy(source, destination);
+                }
+                else if (Directory.Exists(source))
                 {
-                    string FileLocation = Path.Combine(InstallLocation, FileName);
-                    // we dont have to delete the file here
-                    // we can simply override it
-                    File.Copy(Source, FileLocation, true);
-                    App.Logger.WriteLine(LOG_IDENT, $"Overridding {FileName} in InstallLocation");
+                    foreach (string file in Directory.EnumerateFiles(source, "*", SearchOption.AllDirectories))
+                    {
+                        string target = Path.Combine(destination, Path.GetRelativePath(source, file));
+                        Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                        File.Copy(file, target);
+                    }
                 }
             }
-
-            App.Logger.WriteLine(LOG_IDENT, $"Importing succeded");
-
-            // these happen later on in installation process
-            // App.Settings.Load(false);
-            // App.State.Load(false);
-            // App.FastFlags.Load(false);
         }
     }
 }

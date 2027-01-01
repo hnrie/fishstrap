@@ -177,9 +177,6 @@
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
     <value>Roblox is currently running, but must be closed before uninstalling Fishstrap. Would you like to close Roblox now?</value>
   </data>
-  <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
-    <value>Roblox requires the use of Windows Media Foundation components. You appear to be missing them, likely because you are using an N edition of Windows. Please install them first, and then launch Roblox.</value>
-  </data>
   <data name="Common.AddSingle" xml:space="preserve">
     <value>Add single</value>
   </data>
@@ -396,13 +393,6 @@ If not, then please report this exception through a [GitHub issue]({1}) along wi
   </data>
   <data name="Enums.Theme.Light" xml:space="preserve">
     <value>Light</value>
-  </data>
-  <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Fishstrap has been upgraded to v{0}</value>
-  </data>
-  <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>The version of Fishstrap you've launched is different to the version you currently have installed.
-Would you like to upgrade your currently installed version?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>Contributors</value>
@@ -639,25 +629,6 @@ Do NOT use this to import large "flag lists" made by other people that promise t
   <data name="Menu.IconFiles" xml:space="preserve">
     <value>Icon files</value>
   </data>
-  <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Fishstrap cannot be installed here. Please choose a different location, or resort to using the default location by clicking the reset button.</value>
-  </data>
-  <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>The folder you've chosen to install Fishstrap to already exists and is NOT empty. It is strongly recommended for Fishstrap to be installed to its own independent folder.
-
-Changing to the following location is suggested:
-{0}
-
-Would you like to change to the suggested location?
-Selecting 'No' will ignore this warning and continue installation.</value>
-    <comment>{0} is a file path</comment>
-  </data>
-  <data name="Menu.InstallLocation.NotSet" xml:space="preserve">
-    <value>You must set an install location</value>
-  </data>
-  <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Fishstrap does not have write access to the install location you've selected. Please choose another location.</value>
-  </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Activity tracking</value>
   </data>
@@ -885,48 +856,6 @@ Some text might not be translated to preferred language.</value>
   <data name="Menu.FastFlagEditor.InvalidPlaceFilter" xml:space="preserve">
     <value>The entry for '{0}' is not valid as the place filter is not formatted correctly.</value>
   </data>
-  <data name="Installer.Title" xml:space="preserve">
-    <value>Fishstrap Installer</value>
-  </data>
-  <data name="Installer.Welcome.Title" xml:space="preserve">
-    <value>Welcome</value>
-  </data>
-  <data name="Installer.Install.Title" xml:space="preserve">
-    <value>Install</value>
-    <comment>Refers to "Install" as a verb</comment>
-  </data>
-  <data name="Installer.Completion.Title" xml:space="preserve">
-    <value>Completion</value>
-  </data>
-  <data name="Common.Navigation.Back" xml:space="preserve">
-    <value>Back</value>
-  </data>
-  <data name="Common.Navigation.Next" xml:space="preserve">
-    <value>Next</value>
-  </data>
-	<data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Thank you for downloading Fishstrap. 
-
-The only official websites to download Fishstrap from are {0} and {1}, so please verify that you got it from an official source.
-
-This installation process will be quick and simple, and you will be able to configure any of Fishstrap's settings after installation.</value>
-    <comment>{0} and {1} are URLs</comment>
-  </data>
-  <data name="Installer.Welcome.NextToContinue" xml:space="preserve">
-    <value>Please click 'Next' to continue.</value>
-  </data>
-  <data name="Installer.Welcome.UpdateNotice" xml:space="preserve">
-    <value>You are trying to install version {0} of Fishstrap, but the latest version available is {1}. Would you like to download it?</value>
-  </data>
-  <data name="Installer.Install.Location.Title" xml:space="preserve">
-    <value>Choose where to install to</value>
-  </data>
-  <data name="Installer.Install.Location.Text" xml:space="preserve">
-    <value>Roblox will also be installed to this path. Change this if you prefer to install all your games to a separate drive. Otherwise, it's recommended that you keep this as it is.</value>
-  </data>
-  <data name="Installer.Install.Location.DataFound" xml:space="preserve">
-    <value>Existing data found. Your mods and settings will be restored.</value>
-  </data>
   <data name="Common.Shortcuts" xml:space="preserve">
     <value>Shortcuts</value>
   </data>
@@ -935,27 +864,6 @@ This installation process will be quick and simple, and you will be able to conf
   </data>
   <data name="Common.Shortcuts.StartMenu" xml:space="preserve">
     <value>Start Menu icon</value>
-  </data>
-  <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Fishstrap has successfully been installed.
-
-Roblox has not yet been installed, that will happen when you launch it with Fishstrap for the first time. However, before you do that, you may want to configure Fishstrap's settings first.
-
-Also, avoid using the "Roblox Player" shortcut to launch Roblox, as Fishstrap won't launch with Roblox. If you don't see Fishstrap show when launching from the website, simply launch Roblox with Fishstrap once from the desktop to fix it.
-
-What would you like to do?</value>
-  </data>
-  <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Configure Fishstrap's settings</value>
-  </data>
-  <data name="Installer.Completion.Settings.Description" xml:space="preserve">
-    <value>Tweak with all the features it has to offer</value>
-  </data>
-  <data name="Installer.Completion.Launch.Title" xml:space="preserve">
-    <value>Install and launch Roblox</value>
-  </data>
-  <data name="Installer.Completion.Launch.Description" xml:space="preserve">
-    <value>Will drop you into the desktop app once everything's done</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
     <value>Uninstall Fishstrap</value>
@@ -1002,9 +910,6 @@ Fishstrap was installed at "{1}".</value>
 If not, then please report this exception to the maintainers of this fork. Do NOT report this to Bloxstrap's GitHub issues, as this is an unoffical build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
-  <data name="Installer.Install.Shortcuts.Description" xml:space="preserve">
-    <value>These are general shortcuts that bring up a multi-choice launch menu. Shortcuts for specific functions can be created later in the settings.</value>
-  </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
     <value>Configure how Fishstrap can be readily launched.</value>
   </data>
@@ -1044,11 +949,6 @@ If not, then please report this exception to the maintainers of this fork. Do NO
   </data>
   <data name="Menu.UnsavedChanges" xml:space="preserve">
     <value>You have unsaved changes. Are you sure you want to close without saving?</value>
-  </data>
-  <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>The version of Fishstrap you've launched is older than the version you currently have installed.
-Issues may occur and your settings may be altered. A reinstall is recommended.
-Are you sure you want to continue?</value>
   </data>
   <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
     <value>Roblox failed to launch.</value>
@@ -1104,11 +1004,6 @@ Every person here is ranked by their overall pledge.</value>
   <data name="Dialog.Connectivity.RobloxUpgradeNeeded" xml:space="preserve">
     <value>Because Roblox needs to be installed or upgraded, Fishstrap cannot continue.</value>
   </data>
-  <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Fishstrap has been installed to this location before and is still present, however the installer cannot overwrite the old executable. 
-
-Please manually delete Fishstrap.exe from the install location or try restarting your system, and then retry installation afterwards.</value>
-  </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Not available</value>
   </data>
@@ -1120,9 +1015,6 @@ Please manually delete Fishstrap.exe from the install location or try restarting
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
     <value>Roblox has not yet been installed. Please launch Roblox using Fishstrap at least once before trying to use this option.</value>
-  </data>
-  <data name="Installer.ShouldCancel" xml:space="preserve">
-    <value>Are you sure you want to cancel the installation?</value>
   </data>
   <data name="Bootstrapper.JsonManagerSaveFailed" xml:space="preserve">
     <value>Failed to save {0}: {1}</value>
@@ -1170,10 +1062,6 @@ Would you like to enable test mode?</value>
   </data>
   <data name="About.Translators.Description" xml:space="preserve">
     <value>All of Fishstrap's translations are crowdsourced through [Crowdin]({0}). Everyone listed here are people who generously volunteered their time and effort to help localise Fishstrap. A massive thank you to everyone here!</value>
-  </data>
-  <data name="Common.Navigation.Install" xml:space="preserve">
-    <value>Install</value>
-    <comment>The word "Install" is being used as a verb in this instance, like the other navigation button texts of "Next" and "Back"</comment>
   </data>
   <data name="LaunchMenu.Discord" xml:space="preserve">
     <value>Join our Discord server</value>
@@ -1358,17 +1246,6 @@ Would you like to switch your preferred channel to {0}?</value>
   </data>
   <data name="Menu.Channel.Switcher.Unauthorized" xml:space="preserve">
     <value>The specified channel either doesn't exist or is private</value>
-  </data>
-  <data name="Installer.FailedToImportSettings" xml:space="preserve">
-    <value>Failed to import Bloxstrap settings.
-
-{0}</value>
-  </data>
-  <data name="Installer.ImportSettings" xml:space="preserve">
-    <value>Import settings from Bloxstrap</value>
-  </data>
-  <data name="Installer.InstallationNotFound" xml:space="preserve">
-    <value>Bloxstrap installation was not found.</value>
   </data>
   <data name="Bootstrapper.Status.UpgradingBloxstrap" xml:space="preserve">
     <value>Getting the latest Fishstrap...</value>
@@ -1781,12 +1658,6 @@ Defaulting to {1}.</value>
   <data name="Common.Timestamp" xml:space="preserve">
     <value>Timestamp</value>
   </data>
-  <data name="Menu.Channel.RobloxDomain.Title" xml:space="preserve">
-    <value>Roblox domain</value>
-  </data>
-  <data name="Menu.Channel.RobloxDomain.Description" xml:space="preserve">
-    <value>Set what domain Roblox and Fishstrap will use. Enter only trusted domains.</value>
-  </data>
   <data name="Enums.BootstrapperStyle.TwentyFiveDialog" xml:space="preserve">
     <value>Roblox (~2025)</value>
   </data>
@@ -1844,10 +1715,6 @@ Defaulting to {1}.</value>
   <data name="Menu.Integrations.StatusDisplay.Description" xml:space="preserve">
     <value>Select the type of status display you want.</value>
   </data>
-  <data name="Menu.Channel.RobloxDomain.InvalidDomain" xml:space="preserve">
-    <value>The domain you've enter appears to be invalid.
-Please don't change this setting unless you know what you're doing.</value>
-  </data>
   <data name="Menu.Integrations.EnableWindowManipulation.Title" xml:space="preserve">
     <value>Enable window manipulation</value>
   </data>
@@ -1889,24 +1756,6 @@ Please don't change this setting unless you know what you're doing.</value>
   </data>
   <data name="Menu.Integrations.RobloxTheme.Description" xml:space="preserve">
     <value>The theme used by the Roblox app.</value>
-  </data>
-  <data name="Dialog.DistributorSelector.Header" xml:space="preserve">
-    <value>Choose Roblox version</value>
-  </data>
-  <data name="Dialog.DistributorSelector.Subtext" xml:space="preserve">
-    <value>Choose which client distribution Fishstrap should use.</value>
-  </data>
-  <data name="Menu.Channel.ClientDistribution.Title" xml:space="preserve">
-    <value>Roblox version</value>
-  </data>
-	<data name="Menu.Channel.ClientDistribution.Description" xml:space="preserve">
-    <value>Choose the client deployment Fishstrap should use. Please note, you may not be able to revert your account status after agreeing to the terms shown by Roblox.</value>
-  </data>
-  <data name="Dialog.DistributorSelector.VNGWarning" xml:space="preserve">
-    <value>Using VNG distribution outside Vietnam is not recommended.
-Agreeing VNGGames terms could cause irreversible changes to your Roblox account.
-
-Press cancel to go back.</value>
   </data>
   <data name="Menu.Shortcuts.Game.Title" xml:space="preserve">
     <value>Game shortcuts</value>

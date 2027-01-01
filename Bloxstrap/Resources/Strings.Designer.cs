@@ -501,15 +501,6 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox requires the use of Windows Media Foundation components. You appear to be missing them, likely because you are using an N edition of Windows. Please install them first, and then launch Roblox..
-        /// </summary>
-        public static string Bootstrapper_WMFNotFound {
-            get {
-                return ResourceManager.GetString("Bootstrapper.WMFNotFound", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Acrylic backdrop.
         /// </summary>
         public static string Common_Acrylic {
@@ -776,33 +767,6 @@ namespace Bloxstrap.Resources {
         public static string Common_Name {
             get {
                 return ResourceManager.GetString("Common.Name", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Back.
-        /// </summary>
-        public static string Common_Navigation_Back {
-            get {
-                return ResourceManager.GetString("Common.Navigation.Back", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Install.
-        /// </summary>
-        public static string Common_Navigation_Install {
-            get {
-                return ResourceManager.GetString("Common.Navigation.Install", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Next.
-        /// </summary>
-        public static string Common_Navigation_Next {
-            get {
-                return ResourceManager.GetString("Common.Navigation.Next", resourceCulture);
             }
         }
         
@@ -1837,36 +1801,6 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Choose Roblox version.
-        /// </summary>
-        public static string Dialog_DistributorSelector_Header {
-            get {
-                return ResourceManager.GetString("Dialog.DistributorSelector.Header", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose which client distribution Fishstrap should use..
-        /// </summary>
-        public static string Dialog_DistributorSelector_Subtext {
-            get {
-                return ResourceManager.GetString("Dialog.DistributorSelector.Subtext", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Using VNG distribution outside Vietnam is not recommended.
-        ///Agreeing VNGGames terms could cause irreversible changes to your Roblox account.
-        ///
-        ///Press cancel to go back..
-        /// </summary>
-        public static string Dialog_DistributorSelector_VNGWarning {
-            get {
-                return ResourceManager.GetString("Dialog.DistributorSelector.VNGWarning", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Copy log contents.
         /// </summary>
         public static string Dialog_Exception_CopyLogContents {
@@ -2448,239 +2382,6 @@ namespace Bloxstrap.Resources {
         public static string FileTypes_ZipArchive {
             get {
                 return ResourceManager.GetString("FileTypes.ZipArchive", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap has been upgraded to v{0}.
-        /// </summary>
-        public static string InstallChecker_Updated {
-            get {
-                return ResourceManager.GetString("InstallChecker.Updated", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The version of Fishstrap you&apos;ve launched is different to the version you currently have installed.
-        ///Would you like to upgrade your currently installed version?.
-        /// </summary>
-        public static string InstallChecker_VersionDifferentThanInstalled {
-            get {
-                return ResourceManager.GetString("InstallChecker.VersionDifferentThanInstalled", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The version of Fishstrap you&apos;ve launched is older than the version you currently have installed.
-        ///Issues may occur and your settings may be altered. A reinstall is recommended.
-        ///Are you sure you want to continue?.
-        /// </summary>
-        public static string InstallChecker_VersionLessThanInstalled {
-            get {
-                return ResourceManager.GetString("InstallChecker.VersionLessThanInstalled", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Will drop you into the desktop app once everything&apos;s done.
-        /// </summary>
-        public static string Installer_Completion_Launch_Description {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Launch.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Install and launch Roblox.
-        /// </summary>
-        public static string Installer_Completion_Launch_Title {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Launch.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tweak with all the features it has to offer.
-        /// </summary>
-        public static string Installer_Completion_Settings_Description {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Settings.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Configure Fishstrap&apos;s settings.
-        /// </summary>
-        public static string Installer_Completion_Settings_Title {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Settings.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap has successfully been installed.
-        ///
-        ///Roblox has not yet been installed, that will happen when you launch it with Fishstrap for the first time. However, before you do that, you may want to configure Fishstrap&apos;s settings first.
-        ///
-        ///Also, avoid using the &quot;Roblox Player&quot; shortcut to launch Roblox, as Fishstrap won&apos;t launch with Roblox. If you don&apos;t see Fishstrap show when launching from the website, simply launch Roblox with Fishstrap once from the desktop to fix it.
-        ///
-        ///What would you like to do?.
-        /// </summary>
-        public static string Installer_Completion_Text {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Text", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Completion.
-        /// </summary>
-        public static string Installer_Completion_Title {
-            get {
-                return ResourceManager.GetString("Installer.Completion.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Failed to import Bloxstrap settings.
-        ///
-        ///{0}.
-        /// </summary>
-        public static string Installer_FailedToImportSettings {
-            get {
-                return ResourceManager.GetString("Installer.FailedToImportSettings", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Import settings from Bloxstrap.
-        /// </summary>
-        public static string Installer_ImportSettings {
-            get {
-                return ResourceManager.GetString("Installer.ImportSettings", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap has been installed to this location before and is still present, however the installer cannot overwrite the old executable. 
-        ///
-        ///Please manually delete Fishstrap.exe from the install location or try restarting your system, and then retry installation afterwards..
-        /// </summary>
-        public static string Installer_Install_CannotOverwrite {
-            get {
-                return ResourceManager.GetString("Installer.Install.CannotOverwrite", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Existing data found. Your mods and settings will be restored..
-        /// </summary>
-        public static string Installer_Install_Location_DataFound {
-            get {
-                return ResourceManager.GetString("Installer.Install.Location.DataFound", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Roblox will also be installed to this path. Change this if you prefer to install all your games to a separate drive. Otherwise, it&apos;s recommended that you keep this as it is..
-        /// </summary>
-        public static string Installer_Install_Location_Text {
-            get {
-                return ResourceManager.GetString("Installer.Install.Location.Text", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Choose where to install to.
-        /// </summary>
-        public static string Installer_Install_Location_Title {
-            get {
-                return ResourceManager.GetString("Installer.Install.Location.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to These are general shortcuts that bring up a multi-choice launch menu. Shortcuts for specific functions can be created later in the settings..
-        /// </summary>
-        public static string Installer_Install_Shortcuts_Description {
-            get {
-                return ResourceManager.GetString("Installer.Install.Shortcuts.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Install.
-        /// </summary>
-        public static string Installer_Install_Title {
-            get {
-                return ResourceManager.GetString("Installer.Install.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Bloxstrap installation was not found..
-        /// </summary>
-        public static string Installer_InstallationNotFound {
-            get {
-                return ResourceManager.GetString("Installer.InstallationNotFound", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Are you sure you want to cancel the installation?.
-        /// </summary>
-        public static string Installer_ShouldCancel {
-            get {
-                return ResourceManager.GetString("Installer.ShouldCancel", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap Installer.
-        /// </summary>
-        public static string Installer_Title {
-            get {
-                return ResourceManager.GetString("Installer.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Thank you for downloading Fishstrap. 
-        ///
-        ///The only official websites to download Fishstrap from are {0} and {1}, so please verify that you got it from an official source.
-        ///
-        ///This installation process will be quick and simple, and you will be able to configure any of Fishstrap&apos;s settings after installation..
-        /// </summary>
-        public static string Installer_Welcome_MainText {
-            get {
-                return ResourceManager.GetString("Installer.Welcome.MainText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Please click &apos;Next&apos; to continue..
-        /// </summary>
-        public static string Installer_Welcome_NextToContinue {
-            get {
-                return ResourceManager.GetString("Installer.Welcome.NextToContinue", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Welcome.
-        /// </summary>
-        public static string Installer_Welcome_Title {
-            get {
-                return ResourceManager.GetString("Installer.Welcome.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You are trying to install version {0} of Fishstrap, but the latest version available is {1}. Would you like to download it?.
-        /// </summary>
-        public static string Installer_Welcome_UpdateNotice {
-            get {
-                return ResourceManager.GetString("Installer.Welcome.UpdateNotice", resourceCulture);
             }
         }
         
@@ -3504,57 +3205,11 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Choose the client deployment Fishstrap should use. Please note, you may not be able to revert your account status after agreeing to the terms shown by Roblox..
-        /// </summary>
-        public static string Menu_Channel_ClientDistribution_Description {
-            get {
-                return ResourceManager.GetString("Menu.Channel.ClientDistribution.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Roblox version.
-        /// </summary>
-        public static string Menu_Channel_ClientDistribution_Title {
-            get {
-                return ResourceManager.GetString("Menu.Channel.ClientDistribution.Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Change deployment and installation settings for Roblox &amp; Fishstrap..
         /// </summary>
         public static string Menu_Channel_Description {
             get {
                 return ResourceManager.GetString("Menu.Channel.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Set what domain Roblox and Fishstrap will use. Enter only trusted domains..
-        /// </summary>
-        public static string Menu_Channel_RobloxDomain_Description {
-            get {
-                return ResourceManager.GetString("Menu.Channel.RobloxDomain.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The domain you&apos;ve enter appears to be invalid.
-        ///Please don&apos;t change this setting unless you know what you&apos;re doing..
-        /// </summary>
-        public static string Menu_Channel_RobloxDomain_InvalidDomain {
-            get {
-                return ResourceManager.GetString("Menu.Channel.RobloxDomain.InvalidDomain", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Roblox domain.
-        /// </summary>
-        public static string Menu_Channel_RobloxDomain_Title {
-            get {
-                return ResourceManager.GetString("Menu.Channel.RobloxDomain.Title", resourceCulture);
             }
         }
         
@@ -4339,48 +3994,6 @@ namespace Bloxstrap.Resources {
         public static string Menu_IconFiles {
             get {
                 return ResourceManager.GetString("Menu.IconFiles", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap cannot be installed here. Please choose a different location, or resort to using the default location by clicking the reset button..
-        /// </summary>
-        public static string Menu_InstallLocation_CantInstall {
-            get {
-                return ResourceManager.GetString("Menu.InstallLocation.CantInstall", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to The folder you&apos;ve chosen to install Fishstrap to already exists and is NOT empty. It is strongly recommended for Fishstrap to be installed to its own independent folder.
-        ///
-        ///Changing to the following location is suggested:
-        ///{0}
-        ///
-        ///Would you like to change to the suggested location?
-        ///Selecting &apos;No&apos; will ignore this warning and continue installation..
-        /// </summary>
-        public static string Menu_InstallLocation_NotEmpty {
-            get {
-                return ResourceManager.GetString("Menu.InstallLocation.NotEmpty", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You must set an install location.
-        /// </summary>
-        public static string Menu_InstallLocation_NotSet {
-            get {
-                return ResourceManager.GetString("Menu.InstallLocation.NotSet", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Fishstrap does not have write access to the install location you&apos;ve selected. Please choose another location..
-        /// </summary>
-        public static string Menu_InstallLocation_NoWritePerms {
-            get {
-                return ResourceManager.GetString("Menu.InstallLocation.NoWritePerms", resourceCulture);
             }
         }
         

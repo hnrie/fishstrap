@@ -154,6 +154,13 @@ namespace Bloxstrap
                 ParsePlayer(PlayerFlag.Data);
             else if (StudioFlag.Active)
                 ParseStudio(StudioFlag.Data);
+
+            if (NoLaunchFlag.Active && !UninstallFlag.Active)
+            {
+                QuietFlag.Active = true;
+                if (RobloxLaunchMode == LaunchMode.None)
+                    RobloxLaunchMode = LaunchMode.Player;
+            }
         }
 
         private void ParsePlayer(string? data)

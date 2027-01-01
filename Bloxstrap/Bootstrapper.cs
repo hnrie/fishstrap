@@ -1,7 +1,7 @@
 ﻿// To debug the automatic updater:
 // - Uncomment the definition below
 // - Publish the executable
-// - Launch the executable (click no when it asks you to upgrade)
+// - Launch the executable
 // - Launch Roblox (for testing web launches, run it from the command prompt)
 // - To re-test the same executable, delete it from the installation folder
 
@@ -12,7 +12,6 @@
 #endif
 
 using Bloxstrap.AppData;
-using Bloxstrap.Distribution;
 using Bloxstrap.Models.APIs;
 using Bloxstrap.Models.APIs.RoValra;
 using Bloxstrap.RobloxInterfaces;
@@ -50,7 +49,6 @@ namespace Bloxstrap
         private readonly FastZipEvents _fastZipEvents = new();
         private readonly CancellationTokenSource _cancelTokenSource = new();
 
-        private IDistribution Distribution = default!;
         private IAppData AppData = default!;
         private Dictionary<string, string> PackageDirectoryMap = null!;
         private LaunchMode _launchMode;
@@ -111,9 +109,7 @@ namespace Bloxstrap
 
         private void SetupData()
         {
-            Distribution = App.Distribution;
-
-            AppData = IsStudioLaunch ? Distribution.RobloxStudioData : Distribution.RobloxPlayerData;
+            AppData = IsStudioLaunch ? new RobloxStudioData() : new RobloxPlayerData();
             Deployment.BinaryType = AppData.BinaryType;
         }
 
@@ -220,7 +216,7 @@ namespace Bloxstrap
                 HandleConnectionError(connectionResult);
 
 #if (!DEBUG || DEBUG_UPDATER) && !QA_BUILD
-            if (App.Settings.Prop.CheckForUpdates && !App.LaunchSettings.UpgradeFlag.Active)
+            if (App.Settings.Prop.CheckForUpdates && !App.LaunchSettings.UpgradeFlag.Active && !App.LaunchSettings.QuietFlag.Active)
             {
                 bool updatePresent = await CheckForUpdates();
 
@@ -334,6 +330,9 @@ namespace Bloxstrap
 
             if (_launchMode != LaunchMode.Player)
                 await mutex.ReleaseAsync();
+
+            if (App.LaunchSettings.QuietFlag.Active && !IsStudioLaunch && Utilities.IsRobloxRunning())
+                App.LaunchSettings.NoLaunchFlag.Active = true;
 
             if (!App.LaunchSettings.NoLaunchFlag.Active && !_cancelTokenSource.IsCancellationRequested)
             {
@@ -464,10 +463,7 @@ namespace Bloxstrap
 
                 try
                 {
-                    clientVersion = await Deployment.GetInfo(
-                        AppData.SupportsCustomDeployments ? Deployment.Channel : Deployment.DefaultChannel,
-                        behindProductionCheck
-                        );
+                    clientVersion = await Deployment.GetInfo(Deployment.Channel, behindProductionCheck);
                 }
                 catch (InvalidChannelException ex)
                 {
@@ -540,7 +536,7 @@ namespace Bloxstrap
             else
                 _latestVersionDirectory = Path.Combine(Paths.Versions, _latestVersionGuid);
 
-            string pkgManifestUrl = Deployment.GetLocation($"{AppData.CdnExtension}/{_latestVersionGuid}-rbxPkgManifest.txt");
+            string pkgManifestUrl = Deployment.GetLocation($"/{_latestVersionGuid}-rbxPkgManifest.txt");
             var pkgManifestData = await App.HttpClient.GetStringAsync(pkgManifestUrl);
 
             _versionPackageManifest = new(pkgManifestData);
@@ -784,9 +780,6 @@ namespace Bloxstrap
                             $"robloxLocale:{match.Groups[1].Value}",
                             StringComparison.OrdinalIgnoreCase);
                 }
-
-                if (!Deployment.IsDefaultRobloxDomain && string.IsNullOrEmpty(_launchCommandLine))
-                    _launchCommandLine = "roblox://navigation/home"; // fixes a bug on rblx.org where its stuck on the login screen, doesnt affect anything else
             }
 
             var startInfo = new ProcessStartInfo()
@@ -809,12 +802,11 @@ namespace Bloxstrap
 
             string? logFileName = null;
 
-            string rbxLogDir = Path.Combine(AppData.AppDataDirectory, "logs");
-            Directory.CreateDirectory(rbxLogDir);
+            Directory.CreateDirectory(Paths.RobloxLogs);
 
             var logWatcher = new FileSystemWatcher()
             {
-                Path = rbxLogDir,
+                Path = Paths.RobloxLogs,
                 Filter = "*.log",
                 EnableRaisingEvents = true
             };
@@ -1358,7 +1350,7 @@ namespace Bloxstrap
             _isInstalling = true;
 
             // make sure nothing is running before continuing upgrade
-            if (!App.LaunchSettings.BackgroundUpdaterFlag.Active && !IsStudioLaunch) // TODO: wait for studio processes to close before updating to prevent data loss
+            if (!App.LaunchSettings.QuietFlag.Active && !IsStudioLaunch)
                 KillRobloxPlayers();
 
             // get a fully clean install
@@ -1541,6 +1533,7 @@ namespace Bloxstrap
 
             List<string> modFolderFiles = new();
 
+            Directory.CreateDirectory(_latestVersionDirectory);
             Directory.CreateDirectory(Paths.Modifications);
 
             // check custom font mod
@@ -1602,18 +1595,6 @@ namespace Bloxstrap
                 Directory.Delete(modFontFamiliesFolder, true);
             }
 
-            // we apply it here since RobloxDomain could be changed by the user
-            App.Logger.WriteLine(LOG_IDENT, "Writing AppSettings.xml...");
-            if (!File.Exists(Paths.Modifications + "\\AppSettings.xml"))
-            {
-                Directory.CreateDirectory(_latestVersionDirectory);
-
-                await File.WriteAllTextAsync(
-                    Path.Combine(_latestVersionDirectory, "AppSettings.xml"),
-                    AppSettings.Replace("roblox.com", Deployment.RobloxDomain)
-                );
-            }
-
             foreach (string file in Directory.GetFiles(Paths.Modifications, "*.*", SearchOption.AllDirectories))
             {
                 if (_cancelTokenSource.IsCancellationRequested)
@@ -1632,7 +1613,7 @@ namespace Bloxstrap
                 if (!App.Settings.Prop.UseFastFlagManager && String.Equals(relativeFile, "ClientSettings\\ClientAppSettings.json", StringComparison.OrdinalIgnoreCase))
                     continue;
 
-                if (relativeFile.EndsWith(".lock"))
+                if (relativeFile.EndsWith(".lock") || relativeFile.Equals("AppSettings.xml", StringComparison.OrdinalIgnoreCase))
                     continue;
 
                 bool isBlacklisted = relativeFile.Contains("content\\avatar\\heads") || relativeFile.Contains("content\\avatar\\compositing") || relativeFile.Contains("content\\avatar\\meshes");
@@ -1722,6 +1703,9 @@ namespace Bloxstrap
                 }
             }
 
+            // Write this after removing old mods so they can't override the Global base URL.
+            await File.WriteAllTextAsync(Path.Combine(_latestVersionDirectory, "AppSettings.xml"), AppSettings);
+
             // make sure we're not overwriting a new update
             // if we're the background update process, always overwrite
             if (App.LaunchSettings.BackgroundUpdaterFlag.Active || !App.RobloxState.HasFileOnDiskChanged())
@@ -1751,8 +1735,8 @@ namespace Bloxstrap
 
             Directory.CreateDirectory(Paths.Downloads);
 
-            string packageUrl = Deployment.GetLocation($"{AppData.CdnExtension}/{_latestVersionGuid}-{package.Name}");
-            string robloxPackageLocation = Path.Combine(AppData.AppDataDirectory, "Downloads", package.Signature);
+            string packageUrl = Deployment.GetLocation($"/{_latestVersionGuid}-{package.Name}");
+            string robloxPackageLocation = Path.Combine(Paths.Roblox, "Downloads", package.Signature);
 
             if (File.Exists(package.DownloadPath))
             {

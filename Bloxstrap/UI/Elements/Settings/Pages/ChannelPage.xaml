@@ -47,18 +47,6 @@
             <ui:ToggleSwitch IsChecked="{Binding StaticDirectory, Mode=TwoWay}" />
         </controls:OptionControl>
 
-        <controls:OptionControl
-            Header="{x:Static resources:Strings.Menu_Channel_ClientDistribution_Title}"
-            Description="{x:Static resources:Strings.Menu_Channel_ClientDistribution_Description}">
-            <ComboBox Width="200" Padding="10,5,10,5" ItemsSource="{Binding ClientDistributions, Mode=OneTime}" Text="{Binding SelectedDistribution, Mode=TwoWay}" />
-        </controls:OptionControl>
-
-        <controls:OptionControl 
-            Header="{x:Static resources:Strings.Menu_Channel_RobloxDomain_Title}"
-            Description="{x:Static resources:Strings.Menu_Channel_RobloxDomain_Description}">
-            <ui:TextBox Grid.Column="1" Margin="8,0,8,0" Padding="10,5,10,5" Width="200" PlaceholderText="roblox.com" Text="{Binding RobloxDomain}" />
-        </controls:OptionControl>
-
         <ui:CardExpander Margin="0,8,0,0" IsExpanded="True">
             <ui:CardExpander.Header>
                 <Grid>

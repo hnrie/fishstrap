@@ -2,7 +2,7 @@
 {
     public static class Deployment
     {
-        public const string DefaultRobloxDomain = "roblox.com";
+        public const string RobloxDomain = "roblox.com";
 
         public const string DefaultChannel = "production";
         
@@ -27,12 +27,17 @@
 
         public static string BinaryType = "WindowsPlayer";
 
-        public static string RobloxDomain => App.Settings.Prop.RobloxDomain;
-
         public static bool IsDefaultChannel => Channel.Equals(DefaultChannel, StringComparison.OrdinalIgnoreCase) || Channel.Equals("live", StringComparison.OrdinalIgnoreCase);
-        public static bool IsDefaultRobloxDomain => RobloxDomain.Equals(DefaultRobloxDomain, StringComparison.OrdinalIgnoreCase);
 
         public static string CdnUrl { get; private set; } = null!;
+
+        private static readonly Dictionary<string, int> CdnUrls = new()
+        {
+            { "https://setup.rbxcdn.com", 0 },
+            { "https://setup-aws.rbxcdn.com", 2 },
+            { "https://setup-ak.rbxcdn.com", 2 },
+            { "https://s3.amazonaws.com/setup.roblox.com", 4 }
+        };
 
         public static readonly List<HttpStatusCode?> BadChannelCodes = new()
         {
@@ -90,7 +95,7 @@
             var tokenSource = new CancellationTokenSource();
 
             var exceptions = new List<Exception>();
-            var tasks = (from entry in App.Distribution.CdnUrls select TestConnection(entry.Key, entry.Value, tokenSource.Token)).ToList();
+            var tasks = (from entry in CdnUrls select TestConnection(entry.Key, entry.Value, tokenSource.Token)).ToList();
 
             App.Logger.WriteLine(LOG_IDENT, "Testing connectivity...");
 
@@ -127,8 +132,6 @@
         {
             string location = CdnUrl;
             
-            // VNG distribution doesn't support custom deployments
-            // so we still need this check since /vng/channek/common will fail
             if (!IsDefaultChannel)
                 location += "/channel/common";
 

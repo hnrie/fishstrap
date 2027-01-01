@@ -125,6 +125,7 @@ namespace Bloxstrap
 
             try
             {
+                Directory.CreateDirectory(Paths.Roblox);
                 var uri = new Uri("pack://application:,,,/Resources/GlobalBasicSettings_Template.xml");
                 var resourceInfo = Application.GetResourceStream(uri);
 
