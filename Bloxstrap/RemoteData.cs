@@ -19,6 +19,8 @@ namespace Bloxstrap
 
         public bool Changed => !OriginalProp.Equals(Prop);
 
+        private readonly TaskCompletionSource _dataReady = new(TaskCreationOptions.RunContinuationsAsynchronously);
+
         public GenericTriState LoadedState = GenericTriState.Unknown;
 
         public event EventHandler DataLoaded = null!;
@@ -39,20 +41,9 @@ namespace Bloxstrap
             }
         }
 
-        public async Task WaitUntilDataFetched()
+        public Task WaitUntilDataFetched()
         {
-            const int delay = 100;
-            const int maxTries = 30; // 3 seconds
-            int tries = 0;
-
-            while (LoadedState == GenericTriState.Unknown)
-            {
-                await Task.Delay(delay);
-                tries++;
-
-                if (tries >= maxTries)
-                    break;
-            }
+            return _dataReady.Task.IsCompleted ? Task.CompletedTask : Task.WhenAny(_dataReady.Task, Task.Delay(3000));
         }
 
         // remember that our data isnt necessary, we can fetch it in the background 
@@ -85,6 +76,7 @@ namespace Bloxstrap
                     LoadedState = GenericTriState.Failed;
                 }
 
+            _dataReady.SetResult();
             DataLoaded?.Invoke(this, EventArgs.Empty);
 
             if (LoadedState == GenericTriState.Successful)

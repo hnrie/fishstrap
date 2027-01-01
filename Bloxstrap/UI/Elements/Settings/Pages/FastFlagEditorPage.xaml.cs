@@ -35,16 +35,15 @@ namespace Bloxstrap.UI.Elements.Settings.Pages
 
             _fastFlagList.Clear();
 
-            var presetFlags = FastFlagManager.PresetFlags.Values;
+            var presetFlags = _showPresets ? null : new HashSet<string>(FastFlagManager.PresetFlags.Values);
+            string searchFilter = _searchFilter.ToLower();
 
-            foreach (var pair in App.FastFlags.Prop.OrderBy(x => x.Key))
+            var flags = App.FastFlags.Prop.Where(pair =>
+                (presetFlags is null || !presetFlags.Contains(pair.Key)) &&
+                (searchFilter.Length == 0 || pair.Key.ToLower().Contains(searchFilter)));
+
+            foreach (var pair in flags.OrderBy(x => x.Key))
             {
-                if (!_showPresets && presetFlags.Contains(pair.Key))
-                    continue;
-
-                if (!pair.Key.ToLower().Contains(_searchFilter.ToLower()))
-                    continue;
-
                 var entry = new FastFlag
                 {
                     // Enabled = true,
@@ -205,12 +204,12 @@ namespace Bloxstrap.UI.Elements.Settings.Pages
                     return;
             }
 
-            var conflictingFlags = App.FastFlags.Prop.Where(x => list.ContainsKey(x.Key)).Select(x => x.Key);
+            var conflictingFlags = App.FastFlags.Prop.Where(x => list.ContainsKey(x.Key)).Select(x => x.Key).ToList();
             bool overwriteConflicting = false;
 
-            if (conflictingFlags.Any())
+            if (conflictingFlags.Count > 0)
             {
-                int count = conflictingFlags.Count();
+                int count = conflictingFlags.Count;
 
                 string message = String.Format(
                     Strings.Menu_FastFlagEditor_ConflictingImport,
@@ -334,9 +333,13 @@ namespace Bloxstrap.UI.Elements.Settings.Pages
                 MessageBoxButton.YesNo
                 );
 
+            var presetFlags = IncludePresetsDialog == MessageBoxResult.Yes
+                ? null
+                : new HashSet<string>(FastFlagManager.PresetFlags.Values.Select(x => x.ToLower()));
+
             foreach (var Flag in App.FastFlags.Prop)
             {
-                if (App.FastFlags.IsPreset(Flag.Key) && IncludePresetsDialog != MessageBoxResult.Yes) 
+                if (presetFlags is not null && presetFlags.Contains(Flag.Key.ToLower()))
                     continue;
 
                 FFlagsForExporting.Add(Flag.Key, Flag.Value);

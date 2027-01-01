@@ -1,5 +1,6 @@
 ﻿using Bloxstrap.AppData;
 using Bloxstrap.Integrations;
+using System.ComponentModel;
 
 namespace Bloxstrap
 {
@@ -49,7 +50,7 @@ namespace Bloxstrap
             }
             else
             {
-                _watcherData = JsonSerializer.Deserialize<WatcherData>(Encoding.UTF8.GetString(Convert.FromBase64String(watcherDataArg)));
+                _watcherData = JsonSerializer.Deserialize<WatcherData>(Convert.FromBase64String(watcherDataArg));
             }
 
             if (_watcherData is null)
@@ -120,8 +121,17 @@ namespace Bloxstrap
             ActivityWatcher?.Start();
             WindowManipulation?.Start();
 
-            while (Utilities.GetProcessesSafe().Any(x => x.Id == _watcherData.ProcessId))
-                await Task.Delay(1000);
+            try
+            {
+                using var process = Process.GetProcessById(_watcherData.ProcessId);
+                await process.WaitForExitAsync();
+            }
+            catch (Exception ex) when (ex is ArgumentException or InvalidOperationException or Win32Exception)
+            {
+                // The client may have already exited, or Windows may deny access to its handle.
+                while (Utilities.GetProcessesSafe().Any(x => x.Id == _watcherData.ProcessId))
+                    await Task.Delay(1000);
+            }
 
             AppStorageManager.Apply();
 

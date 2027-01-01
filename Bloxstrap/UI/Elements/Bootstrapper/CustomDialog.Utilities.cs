@@ -202,6 +202,8 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             if (sourcePath == null)
                 return null;
 
+            // Existing themes can reference the bundled fonts by their original pack URI.
+            sourcePath = sourcePath.Replace("pack://application:,,,/Resources/Fonts/", "pack://application:,,,/Sillystrap.Assets;component/Resources/Fonts/", StringComparison.OrdinalIgnoreCase);
             return sourcePath.Replace("theme://", $"{dialog.ThemeDir}\\");
         }
 

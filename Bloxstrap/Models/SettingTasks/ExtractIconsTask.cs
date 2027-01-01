@@ -1,6 +1,4 @@
-﻿using System.Reflection;
-
-namespace Bloxstrap.Models.SettingTasks
+﻿namespace Bloxstrap.Models.SettingTasks
 {
     public class ExtractIconsTask : BoolBaseTask
     {
@@ -17,19 +15,16 @@ namespace Bloxstrap.Models.SettingTasks
             {
                 Directory.CreateDirectory(_path);
 
-                var assembly = Assembly.GetExecutingAssembly();
-                var resourceNames = assembly.GetManifestResourceNames().Where(x => x.EndsWith(".ico"));
-
-                foreach (string name in resourceNames)
+                foreach (var icon in BootstrapperIconEx.Selections)
                 {
-                    string path = Path.Combine(_path, name.Replace("Bloxstrap.Resources.", ""));
-                    var stream = assembly.GetManifestResourceStream(name)!;
+                    if (icon is BootstrapperIcon.IconCustom or BootstrapperIcon.IconBloxstrapClassic)
+                        continue;
 
-                    using var memoryStream = new MemoryStream();
-                    stream.CopyTo(memoryStream);
-
+                    string path = Path.Combine(_path, $"{icon}.ico");
                     Filesystem.AssertReadOnly(path);
-                    File.WriteAllBytes(path, memoryStream.ToArray());
+                    using var image = icon.GetIcon();
+                    using var stream = File.Create(path);
+                    image.Save(stream);
                 }
             }
             else if (Directory.Exists(_path))

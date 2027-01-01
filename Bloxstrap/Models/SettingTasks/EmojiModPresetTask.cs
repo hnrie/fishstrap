@@ -13,8 +13,7 @@ namespace Bloxstrap.Models.SettingTasks
             if (!File.Exists(_filePath))
                 return null;
 
-            using var fileStream = File.OpenRead(_filePath);
-            string hash = MD5Hash.Stringify(App.MD5Provider.ComputeHash(fileStream));
+            string hash = MD5Hash.FromFile(_filePath);
 
             return EmojiTypeEx.Hashes.Where(x => x.Value == hash);
         }

@@ -21,6 +21,7 @@ using Microsoft.Win32;
 using System.Collections.Immutable;
 using System.ComponentModel;
 using System.Data;
+using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 using System.Web;
 using System.Windows;
@@ -115,7 +116,7 @@ namespace Bloxstrap
         // we will use this later on since we have to wait for remote data
         private async Task SetupPackageDictionaries()
         {
-            await App.RemoteData.WaitUntilDataFetched(); // does this even work?
+            await App.RemoteData.WaitUntilDataFetched();
 
             var localData = App.RemoteData.Prop.PackageMaps[IsStudioLaunch ? "studio" : "player"];
             var commonData = App.RemoteData.Prop.PackageMaps.CommonPackageMap;
@@ -939,7 +940,7 @@ namespace Bloxstrap
                     PrivateServer = _joinData?.PrivateServer
                 };
 
-                string watcherDataArg = Convert.ToBase64String(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(watcherData)));
+                string watcherDataArg = Convert.ToBase64String(JsonSerializer.SerializeToUtf8Bytes(watcherData));
 
                 string args = $"-watcher \"{watcherDataArg}\"";
 
@@ -1360,14 +1361,10 @@ namespace Bloxstrap
 
             Directory.CreateDirectory(_latestVersionDirectory);
 
-            var cachedPackageHashes = Directory.GetFiles(Paths.Downloads).Select(x => Path.GetFileName(x));
+            var cachedPackageHashes = Directory.EnumerateFiles(Paths.Downloads).Select(x => Path.GetFileName(x)).ToHashSet();
 
             // package manifest states packed size and uncompressed size in exact bytes
-            int totalSizeRequired = 0;
-
-            // packed size only matters if we don't already have the package cached on disk
-            totalSizeRequired += _versionPackageManifest.Where(x => !cachedPackageHashes.Contains(x.Signature)).Sum(x => x.PackedSize);
-            totalSizeRequired += _versionPackageManifest.Sum(x => x.Size);
+            long totalSizeRequired = _versionPackageManifest.Sum(x => (long)x.Size + (cachedPackageHashes.Contains(x.Signature) ? 0 : x.PackedSize));
 
             if (Filesystem.GetFreeDiskSpace(Paths.Base) < totalSizeRequired)
             {
@@ -1376,7 +1373,7 @@ namespace Bloxstrap
                 return;
             }
 
-            var ignoredPackages = App.RemoteData.Prop.IgnoredPackages.ToArray();
+            var ignoredPackages = App.RemoteData.Prop.IgnoredPackages;
 
             // from largest to smallest, this is so larger packages (which need more time) get queued first
             var packages = _versionPackageManifest.Where(p => !ignoredPackages.Contains(p.Name)).OrderByDescending(p => p.PackedSize).ToArray();
@@ -1391,23 +1388,17 @@ namespace Bloxstrap
                 UpdateProgressBar(0);
             }
 
-            var packageTasks = new List<Task>();
-            SemaphoreSlim downloadSemaphore = new(THREAD_LIMIT);
-            foreach (var package in packages)
+            var options = new ParallelOptions
             {
-                await downloadSemaphore.WaitAsync(_cancelTokenSource.Token);
-
-
-                var task = Task.Run(async () => {
-                    await DownloadPackage(package);
+                MaxDegreeOfParallelism = THREAD_LIMIT,
+                CancellationToken = _cancelTokenSource.Token
+            };
+            await Parallel.ForEachAsync(packages, options, async (package, token) =>
+            {
+                await DownloadPackage(package);
+                if (!token.IsCancellationRequested)
                     ExtractPackage(package);
-
-                    downloadSemaphore.Release();
-                }, _cancelTokenSource.Token);
-
-                packageTasks.Add(task);
-            }
-            await Task.WhenAll(packageTasks);
+            });
 
             if (_cancelTokenSource.IsCancellationRequested)
                 return;
@@ -1432,35 +1423,30 @@ namespace Bloxstrap
 
             CleanupVersionsFolder();
 
-            var allPackageHashes = new List<string>();
-
-            allPackageHashes.AddRange(App.RobloxState.Prop.Player.PackageHashes.Values);
-            allPackageHashes.AddRange(App.RobloxState.Prop.Studio.PackageHashes.Values);
-
             if (!App.Settings.Prop.DebugDisableVersionPackageCleanup)
             {
+                cachedPackageHashes.ExceptWith(App.RobloxState.Prop.Player.PackageHashes.Values);
+                cachedPackageHashes.ExceptWith(App.RobloxState.Prop.Studio.PackageHashes.Values);
+
                 foreach (string hash in cachedPackageHashes)
                 {
-                    if (!allPackageHashes.Contains(hash))
-                    {
-                        App.Logger.WriteLine(LOG_IDENT, $"Deleting unused package {hash}");
+                    App.Logger.WriteLine(LOG_IDENT, $"Deleting unused package {hash}");
 
-                        try
-                        {
-                            File.Delete(Path.Combine(Paths.Downloads, hash));
-                        }
-                        catch (Exception ex)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, $"Failed to delete {hash}!");
-                            App.Logger.WriteException(LOG_IDENT, ex);
-                        }
+                    try
+                    {
+                        File.Delete(Path.Combine(Paths.Downloads, hash));
+                    }
+                    catch (Exception ex)
+                    {
+                        App.Logger.WriteLine(LOG_IDENT, $"Failed to delete {hash}!");
+                        App.Logger.WriteException(LOG_IDENT, ex);
                     }
                 }
             }
 
             App.Logger.WriteLine(LOG_IDENT, "Registering approximate program size...");
 
-            int distributionSize = _versionPackageManifest.Sum(x => x.Size + x.PackedSize) / 1024;
+            int distributionSize = (int)(_versionPackageManifest.Sum(x => (long)x.Size + x.PackedSize) / 1024);
 
             AppData.State.Size = distributionSize;
 
@@ -1531,16 +1517,11 @@ namespace Bloxstrap
                 const string path = "rbxasset://fonts/CustomFont.ttf";
 
                 // lets make sure the content/fonts/families path exists in the version directory
-                string contentFolder = Path.Combine(_latestVersionDirectory, "content");
-                Directory.CreateDirectory(contentFolder);
-
-                string fontsFolder = Path.Combine(contentFolder, "fonts");
-                Directory.CreateDirectory(fontsFolder);
-
-                string familiesFolder = Path.Combine(fontsFolder, "families");
+                string familiesFolder = Path.Combine(_latestVersionDirectory, "content", "fonts", "families");
                 Directory.CreateDirectory(familiesFolder);
 
-                foreach (string jsonFilePath in Directory.GetFiles(familiesFolder))
+                var options = new JsonSerializerOptions { WriteIndented = true };
+                foreach (string jsonFilePath in Directory.EnumerateFiles(familiesFolder))
                 {
                     string jsonFilename = Path.GetFileName(jsonFilePath);
                     string modFilepath = Path.Combine(modFontFamiliesFolder, jsonFilename);
@@ -1567,7 +1548,7 @@ namespace Bloxstrap
                     }
 
                     if (shouldWrite)
-                        File.WriteAllText(modFilepath, JsonSerializer.Serialize(fontFamilyData, new JsonSerializerOptions { WriteIndented = true }));
+                        File.WriteAllBytes(modFilepath, JsonSerializer.SerializeToUtf8Bytes(fontFamilyData, options));
                 }
 
                 App.Logger.WriteLine(LOG_IDENT, "End font check");
@@ -1576,7 +1557,7 @@ namespace Bloxstrap
                 Directory.Delete(modFontFamiliesFolder, true);
             }
 
-            foreach (string file in Directory.GetFiles(Paths.Modifications, "*.*", SearchOption.AllDirectories))
+            foreach (string file in Directory.EnumerateFiles(Paths.Modifications, "*.*", SearchOption.AllDirectories))
             {
                 if (_cancelTokenSource.IsCancellationRequested)
                     return true;
@@ -1607,10 +1588,9 @@ namespace Bloxstrap
 
                 modFolderFiles.Add(relativeFile);
 
-                string fileModFolder = Path.Combine(Paths.Modifications, relativeFile);
                 string fileVersionFolder = Path.Combine(_latestVersionDirectory, relativeFile);
 
-                if (File.Exists(fileVersionFolder) && MD5Hash.FromFile(fileModFolder) == MD5Hash.FromFile(fileVersionFolder))
+                if (File.Exists(fileVersionFolder) && Filesystem.FilesEqual(file, fileVersionFolder))
                 {
                     App.Logger.WriteLine(LOG_IDENT, $"{relativeFile} already exists in the version folder, and is a match");
                     continue;
@@ -1621,7 +1601,7 @@ namespace Bloxstrap
                 Filesystem.AssertReadOnly(fileVersionFolder);
                 try
                 {
-                    File.Copy(fileModFolder, fileVersionFolder, true);
+                    File.Copy(file, fileVersionFolder, true);
                     Filesystem.AssertReadOnly(fileVersionFolder);
                     App.Logger.WriteLine(LOG_IDENT, $"{relativeFile} has been copied to the version folder");
                 }
@@ -1639,11 +1619,8 @@ namespace Bloxstrap
 
             var fileRestoreMap = new Dictionary<string, List<string>>();
 
-            foreach (string fileLocation in App.RobloxState.Prop.ModManifest)
+            foreach (string fileLocation in App.RobloxState.Prop.ModManifest.Except(modFolderFiles))
             {
-                if (modFolderFiles.Contains(fileLocation))
-                    continue;
-
                 var packageMapEntry = PackageDirectoryMap.SingleOrDefault(x => !String.IsNullOrEmpty(x.Value) && fileLocation.StartsWith(x.Value));
                 string packageName = packageMapEntry.Key;
 
@@ -1759,7 +1736,7 @@ namespace Bloxstrap
 
             App.Logger.WriteLine(LOG_IDENT, "Downloading...");
 
-            var buffer = new byte[4096];
+            var buffer = new byte[64 * 1024];
 
             for (int i = 1; i <= maxTries; i++)
             {
@@ -1770,18 +1747,15 @@ namespace Bloxstrap
 
                 try
                 {
-                    var response = await App.HttpClient.GetAsync(packageUrl, HttpCompletionOption.ResponseHeadersRead, _cancelTokenSource.Token);
+                    using var response = await App.HttpClient.GetAsync(packageUrl, HttpCompletionOption.ResponseHeadersRead, _cancelTokenSource.Token);
                     await using var stream = await response.Content.ReadAsStreamAsync(_cancelTokenSource.Token);
-                    await using var fileStream = new FileStream(package.DownloadPath, FileMode.CreateNew, FileAccess.ReadWrite, FileShare.Delete);
+                    await using var fileStream = new FileStream(package.DownloadPath, FileMode.CreateNew, FileAccess.Write, FileShare.Delete, buffer.Length, FileOptions.Asynchronous);
+                    using var checksum = IncrementalHash.CreateHash(HashAlgorithmName.MD5);
 
                     while (true)
                     {
                         if (_cancelTokenSource.IsCancellationRequested)
-                        {
-                            stream.Close();
-                            fileStream.Close();
                             return;
-                        }
 
                         int bytesRead = await stream.ReadAsync(buffer, _cancelTokenSource.Token);
 
@@ -1789,12 +1763,13 @@ namespace Bloxstrap
                             break;
 
                         await fileStream.WriteAsync(buffer.AsMemory(0, bytesRead), _cancelTokenSource.Token);
+                        checksum.AppendData(buffer, 0, bytesRead);
 
                         totalBytesRead += bytesRead;
                         UpdateProgressBar(bytesRead);
                     }
 
-                    string hash = MD5Hash.FromStream(fileStream);
+                    string hash = MD5Hash.Stringify(checksum.GetHashAndReset());
 
                     if (hash != package.Signature)
                         throw new ChecksumFailedException($"Không thể xác minh tệp tải xuống từ {packageUrl}\n\nMã băm dự kiến: {package.Signature}\nMã băm thực tế: {hash}");

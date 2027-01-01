@@ -97,7 +97,7 @@
                 while (true)
                 {
                     logFileInfo = new DirectoryInfo(logDirectory)
-                        .GetFiles()
+                        .EnumerateFiles()
                         .Where(x => x.Name.Contains("Player", StringComparison.OrdinalIgnoreCase) && !x.Name.Contains("CrashHandler", StringComparison.OrdinalIgnoreCase) && x.CreationTime <= DateTime.Now)
                         .OrderByDescending(x => x.CreationTime)
                         .First();
@@ -158,9 +158,9 @@
                 return;
             }
 
-            string logMessage = entry[(logMessageIdx + 1)..];
+            ReadOnlySpan<char> logMessageSpan = entry.AsSpan(logMessageIdx + 1);
 
-            if (logMessage.StartsWith(GameLeavingEntry))
+            if (logMessageSpan.StartsWith(GameLeavingEntry, StringComparison.CurrentCulture))
             {
                 App.Logger.WriteLine(LOG_IDENT, "User is back into the desktop app");
                 
@@ -178,8 +178,9 @@
             if (!InGame && Data.PlaceId == 0)
             {
                 // We are not in a game, nor are in the process of joining one
-                if (logMessage.StartsWith(GameJoiningEntry))
+                if (logMessageSpan.StartsWith(GameJoiningEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     Match match = Regex.Match(logMessage, GameJoiningEntryPattern);
 
                     if (match.Groups.Count != 4)
@@ -213,8 +214,9 @@
             {
                 // We are not confirmed to be in a game, but we are in the process of joining one
 
-                if (logMessage.StartsWith(GameJoiningUniverseEntry))
+                if (logMessageSpan.StartsWith(GameJoiningUniverseEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     var match = Regex.Match(logMessage, GameJoiningUniversePattern);
 
                     if (match.Groups.Count != 3)
@@ -254,8 +256,9 @@
                             Data.RootActivity = lastActivity.RootActivity ?? lastActivity;
                     }
                 }
-                else if (logMessage.StartsWith(GameJoiningUDMUXEntry))
+                else if (logMessageSpan.StartsWith(GameJoiningUDMUXEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     var match = Regex.Match(logMessage, GameJoiningUDMUXPattern);
 
                     if (match.Groups.Count != 3 || match.Groups[2].Value != Data.MachineAddress)
@@ -269,8 +272,9 @@
 
                     App.Logger.WriteLine(LOG_IDENT, $"Server is UDMUX protected ({Data})");
                 }
-                else if (logMessage.StartsWith(GameJoinedEntry))
+                else if (logMessageSpan.StartsWith(GameJoinedEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     Match match = Regex.Match(logMessage, GameJoinedEntryPattern);
 
                     if (match.Groups.Count != 2 || match.Groups[1].Value != Data.MachineAddress)
@@ -292,7 +296,7 @@
             {
                 // We are confirmed to be in a game
 
-                if (logMessage.StartsWith(GameDisconnectedEntry))
+                if (logMessageSpan.StartsWith(GameDisconnectedEntry, StringComparison.CurrentCulture))
                 {
                     App.Logger.WriteLine(LOG_IDENT, $"Disconnected from Game ({Data})");
 
@@ -304,8 +308,9 @@
 
                     OnGameLeave?.Invoke(this, EventArgs.Empty);
                 }
-                else if (logMessage.StartsWith(GameTeleportingEntry))
+                else if (logMessageSpan.StartsWith(GameTeleportingEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     App.Logger.WriteLine(LOG_IDENT, $"Initiating teleport to server ({Data})");
                     _teleportMarker = true;
                     var joinTypeMatch = Regex.Match(logMessage, GameTeleportJoinTypePattern);
@@ -323,8 +328,9 @@
                     else
                         App.Logger.WriteLine(LOG_IDENT, "Failed to detect teleport type");
                 }
-                else if (logMessage.StartsWith(GameMessageEntry))
+                else if (logMessageSpan.StartsWith(GameMessageEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     var match = Regex.Match(logMessage, GameMessageEntryPattern);
 
                     if (match.Groups.Count != 2)
@@ -400,8 +406,9 @@
 
                     LastRPCRequest = DateTime.Now;
                 }
-                else if (logMessage.StartsWith(GameServerUptimeEntry))
+                else if (logMessageSpan.StartsWith(GameServerUptimeEntry, StringComparison.CurrentCulture))
                 {
+                    string logMessage = logMessageSpan.ToString();
                     Match match = Regex.Match(logMessage, GameServerUptimePattern);
 
                     if (!match.Success && match.Groups.Count == 2)

@@ -7,8 +7,8 @@
     <UseWPF>true</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <ApplicationIcon>Resources\IconSillystrap.ico</ApplicationIcon>
-    <Version>3.3.4</Version>
-    <FileVersion>3.3.4</FileVersion>
+    <Version>3.3.5</Version>
+    <FileVersion>3.3.5</FileVersion>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
@@ -24,11 +24,8 @@
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Roblox.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Studio.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\StudioLogo.png" />
-    <Resource Include="Resources\Fonts\CascadiaCode.ttf" />
     <Resource Include="Resources\GlobalBasicSettings_Template.xml" />
     <Resource Include="Resources\LightEditor.xshd" />
-    <Resource Include="Resources\Fonts\NotoSansThai-VariableFont_wdth,wght.ttf" />
-    <Resource Include="Resources\Fonts\Rubik-VariableFont_wght.ttf" />
     <Resource Include="Resources\BootstrapperStyles\ByfronDialog\ByfronLogoDark.jpg" />
     <Resource Include="Resources\BootstrapperStyles\ByfronDialog\ByfronLogoLight.jpg" />
     <Resource Include="Resources\BootstrapperStyles\ByfronDialog\Matt.png" />
@@ -45,14 +42,6 @@
     <EmbeddedResource Include="Resources\CustomBootstrapperTemplate.xml" />
     <EmbeddedResource Include="Resources\CustomBootstrapperTemplate_Blank.xml" />
     <EmbeddedResource Include="Resources\CustomBootstrapperTemplate_Simple.xml" />
-    <EmbeddedResource Include="Resources\Icon2008.ico" />
-    <EmbeddedResource Include="Resources\Icon2011.ico" />
-    <EmbeddedResource Include="Resources\Icon2017.ico" />
-    <EmbeddedResource Include="Resources\Icon2019.ico" />
-    <EmbeddedResource Include="Resources\Icon2022.ico" />
-    <EmbeddedResource Include="$(ApplicationIcon)" />
-    <EmbeddedResource Include="Resources\IconEarly2015.ico" />
-    <EmbeddedResource Include="Resources\IconLate2015.ico" />
     <EmbeddedResource Include="Resources\Mods\Cursor\From2006\ArrowCursor.png" />
     <EmbeddedResource Include="Resources\Mods\Cursor\From2006\ArrowFarCursor.png" />
     <EmbeddedResource Include="Resources\Mods\Cursor\From2013\ArrowCursor.png" />
@@ -80,7 +69,21 @@
     <PackageReference Include="XamlAnimatedGif" Version="2.3.0" />
   </ItemGroup>
 
+  <!-- .NET 6 only supports built-in bundle compression for self-contained apps. -->
+  <ItemGroup Condition="'$(Configuration)' == 'Release' and '$(RuntimeIdentifier)' == 'win-x64' and '$(PublishSingleFile)' == 'true' and '$(SelfContained)' == 'false'">
+    <PackageReference Include="Fody" Version="6.9.3" PrivateAssets="all" />
+    <PackageReference Include="Costura.Fody" Version="6.2.0" PrivateAssets="all" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <FodyGenerateXsd>false</FodyGenerateXsd>
+  </PropertyGroup>
+
   <ItemGroup>
+    <!-- Package the icons and fonts in a dependency so Costura can compress them. -->
+    <Compile Remove="Properties\Resources.Designer.cs" />
+    <EmbeddedResource Remove="Properties\Resources.resx" />
+    <ProjectReference Include="..\Assets\Sillystrap.Assets.csproj" />
     <ProjectReference Include="..\wpfui\src\Wpf.Ui\Wpf.Ui.csproj" />
   </ItemGroup>
 

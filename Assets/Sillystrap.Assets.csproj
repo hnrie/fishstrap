@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <RootNamespace>Bloxstrap</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Sillystrap" />
+    <Compile Include="..\Bloxstrap\Properties\Resources.Designer.cs" Link="Properties\Resources.Designer.cs" />
+    <EmbeddedResource Include="..\Bloxstrap\Properties\Resources.resx" Link="Properties\Resources.resx" />
+    <Resource Include="..\Bloxstrap\Resources\Fonts\*.ttf" Link="Resources\Fonts\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

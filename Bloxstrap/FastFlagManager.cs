@@ -35,14 +35,14 @@ namespace Bloxstrap
             { "Geometry.MeshLOD.L34", "DFIntCSGLevelOfDetailSwitchingDistanceL34" },
         };
 
-        public static IReadOnlyDictionary<RenderingMode, string> RenderingModes => new Dictionary<RenderingMode, string>
+        public static IReadOnlyDictionary<RenderingMode, string> RenderingModes { get; } = new Dictionary<RenderingMode, string>
         {
             { RenderingMode.Default, "None" },
             { RenderingMode.Vulkan, "Vulkan" },
             { RenderingMode.D3D11, "D3D11" },
         };
 
-        public static IReadOnlyDictionary<MSAAMode, string?> MSAAModes => new Dictionary<MSAAMode, string?>
+        public static IReadOnlyDictionary<MSAAMode, string?> MSAAModes { get; } = new Dictionary<MSAAMode, string?>
         {
             { MSAAMode.Default, null },
             { MSAAMode.x1, "1" },
@@ -133,8 +133,6 @@ namespace Bloxstrap
 
             return mapping.First().Key;
         }
-
-        public bool IsPreset(string Flag) => PresetFlags.Values.Any(v => v.ToLower() == Flag.ToLower());
 
         public override void Save()
         {

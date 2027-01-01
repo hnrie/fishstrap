@@ -6,6 +6,8 @@ namespace Bloxstrap
 {
     public class JsonManager<T> where T : class, new()
     {
+        private static readonly JsonSerializerOptions SerializerOptions = new() { WriteIndented = true };
+
         public T OriginalProp { get; set; } = new();
 
         public T Prop { get; set; } = new();
@@ -90,11 +92,11 @@ namespace Bloxstrap
 
             try
             {
-                string contents = JsonSerializer.Serialize(Prop, new JsonSerializerOptions { WriteIndented = true });
+                byte[] contents = JsonSerializer.SerializeToUtf8Bytes(Prop, SerializerOptions);
 
-                File.WriteAllText(FileLocation, contents);
+                File.WriteAllBytes(FileLocation, contents);
 
-                LastFileHash = MD5Hash.FromString(contents);
+                LastFileHash = MD5Hash.FromBytes(contents);
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
             {

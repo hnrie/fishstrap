@@ -9,8 +9,7 @@ namespace Bloxstrap.Models.SettingTasks
             if (!File.Exists(Paths.CustomFont))
                 return null;
 
-            using var fileStream = File.OpenRead(Paths.CustomFont);
-            return MD5Hash.Stringify(App.MD5Provider.ComputeHash(fileStream));
+            return MD5Hash.FromFile(Paths.CustomFont);
         }
 
         public FontModPresetTask() : base("ModPreset", "TextFont")

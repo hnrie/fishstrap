@@ -18,7 +18,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
     {
         private void OpenModsFolder() => Process.Start("explorer.exe", Paths.Modifications);
 
-        private readonly Dictionary<string, byte[]> FontHeaders = new()
+        private static readonly Dictionary<string, byte[]> FontHeaders = new()
         {
             { "ttf", new byte[4] { 0x00, 0x01, 0x00, 0x00 } },
             { "otf", new byte[4] { 0x4F, 0x54, 0x54, 0x4F } },
@@ -43,9 +43,15 @@ namespace Bloxstrap.UI.ViewModels.Settings
                     return;
 
                 string type = dialog.FileName.Substring(dialog.FileName.Length-3, 3).ToLowerInvariant();
+                bool valid = false;
+                if (FontHeaders.ContainsKey(type))
+                {
+                    using var reader = new BinaryReader(File.OpenRead(dialog.FileName));
+                    byte[] header = reader.ReadBytes(4);
+                    valid = FontHeaders.Values.Any(x => header.SequenceEqual(x));
+                }
 
-                if (!FontHeaders.ContainsKey(type) 
-                    || !FontHeaders.Any(x => File.ReadAllBytes(dialog.FileName).Take(4).SequenceEqual(x.Value)))
+                if (!valid)
                 {
                     Frontend.ShowMessageBox(Strings.Menu_Mods_Misc_CustomFont_Invalid, MessageBoxImage.Error);
                     return;

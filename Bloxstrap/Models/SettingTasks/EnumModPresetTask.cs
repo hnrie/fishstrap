@@ -5,29 +5,25 @@ namespace Bloxstrap.Models.SettingTasks
 {
     public class EnumModPresetTask<T> : EnumBaseTask<T> where T : struct, Enum
     {
-        private readonly Dictionary<T, Dictionary<string, ModPresetFileData>> _fileDataMap = new();
-
-        private readonly Dictionary<T, Dictionary<string, string>> _map;
+        private readonly Dictionary<T, List<ModPresetFileData>> _fileDataMap = new();
 
         public EnumModPresetTask(string name, Dictionary<T, Dictionary<string, string>> map) : base("ModPreset", name)
         {
-            _map = map;
-
-            foreach (var enumPair in _map)
+            foreach (var enumPair in map)
             {
-                var dataMap = new Dictionary<string, ModPresetFileData>();
+                var files = new List<ModPresetFileData>();
 
                 foreach (var resourcePair in enumPair.Value)
                 {
                     var data = new ModPresetFileData(resourcePair.Key, resourcePair.Value);
 
-                    if (data.HashMatches() && OriginalState.Equals(default(T)))
+                    if (OriginalState.Equals(default(T)) && data.Matches())
                         OriginalState = enumPair.Key;
 
-                    dataMap[resourcePair.Key] = data;
+                    files.Add(data);
                 }
 
-                _fileDataMap[enumPair.Key] = dataMap;
+                _fileDataMap[enumPair.Key] = files;
             }
         }
 
@@ -35,31 +31,18 @@ namespace Bloxstrap.Models.SettingTasks
         {
             if (!NewState.Equals(default(T)))
             {
-                var resourceMap = _fileDataMap[NewState];
-
-                foreach (var resourcePair in resourceMap)
+                foreach (var data in _fileDataMap[NewState])
                 {
-                    var data = resourcePair.Value;
-
-                    if (!data.HashMatches())
-                    {
-                        Directory.CreateDirectory(Path.GetDirectoryName(data.FullFilePath)!);
-
-                        using var resourceStream = data.ResourceStream;
-                        using var memoryStream = new MemoryStream();
-                        data.ResourceStream.CopyTo(memoryStream);
-
-                        Filesystem.AssertReadOnly(data.FullFilePath);
-                        File.WriteAllBytes(data.FullFilePath, memoryStream.ToArray());
-                    }
+                    if (!data.Matches())
+                        data.Install();
                 }
             }
             else
             {
-                foreach (var dataPair in _fileDataMap.First().Value)
+                foreach (var data in _fileDataMap.First().Value)
                 {
-                    Filesystem.AssertReadOnly(dataPair.Value.FullFilePath);
-                    File.Delete(dataPair.Value.FullFilePath);
+                    Filesystem.AssertReadOnly(data.FullFilePath);
+                    File.Delete(data.FullFilePath);
                 }
             }
 

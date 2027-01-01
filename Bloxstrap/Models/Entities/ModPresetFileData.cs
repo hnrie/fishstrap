@@ -1,40 +1,37 @@
-﻿using System.Security.Cryptography;
-using System.Windows.Markup;
-
-namespace Bloxstrap.Models.Entities
+﻿namespace Bloxstrap.Models.Entities
 {
     public class ModPresetFileData
     {
-        public string FilePath { get; private set; }
+        private readonly string _filePath;
+        private readonly string _resource;
 
-        public string FullFilePath => Path.Combine(Paths.Modifications, FilePath);
-
-        public FileStream FileStream => File.OpenRead(FullFilePath);
-
-        public string ResourceIdentifier { get; private set; }
-
-        public Stream ResourceStream => Resource.GetStream(ResourceIdentifier);
-
-        public byte[] ResourceHash { get; private set; }
+        public string FullFilePath => Path.Combine(Paths.Modifications, _filePath);
 
         public ModPresetFileData(string contentPath, string resource)
         {
-            FilePath = contentPath;
-            ResourceIdentifier = resource;
-
-            using var stream = ResourceStream;
-            ResourceHash = App.MD5Provider.ComputeHash(stream);
+            _filePath = contentPath;
+            _resource = resource;
         }
 
-        public bool HashMatches()
+        public bool Matches()
         {
-            if (!File.Exists(FullFilePath))
+            string path = FullFilePath;
+            if (!File.Exists(path))
                 return false;
 
-            using var fileStream = FileStream;
-            var fileHash = App.MD5Provider.ComputeHash(fileStream);
+            using var stream = Resource.GetStream(_resource);
+            return Filesystem.FilesEqual(stream, path);
+        }
 
-            return fileHash.SequenceEqual(ResourceHash);
+        public void Install()
+        {
+            string path = FullFilePath;
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+            Filesystem.AssertReadOnly(path);
+
+            using var resource = Resource.GetStream(_resource);
+            using var file = File.Create(path);
+            resource.CopyTo(file);
         }
     }
 }

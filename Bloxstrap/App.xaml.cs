@@ -2,7 +2,6 @@ using Bloxstrap.AppData;
 using Bloxstrap.UI.Elements.Bootstrapper;
 using Microsoft.Win32;
 using System.Reflection;
-using System.Security.Cryptography;
 using System.Windows;
 using System.Windows.Shell;
 using System.Windows.Threading;
@@ -48,8 +47,6 @@ namespace Bloxstrap
         public static bool IsProductionBuild => IsActionBuild && BuildMetadata.CommitRef.StartsWith("tag", StringComparison.Ordinal);
 
         public static bool IsStudioVisible => !String.IsNullOrEmpty(App.RobloxState.Prop.Studio.VersionGuid);
-
-        public static readonly MD5 MD5Provider = MD5.Create();
 
         public static readonly Logger Logger = new();
 
@@ -261,7 +258,7 @@ namespace Bloxstrap
             // silently change install location if we detect a portable run
             if (installLocation is null && Directory.GetParent(Paths.Process)?.FullName is string processDir)
             {
-                var files = Directory.GetFiles(processDir).Select(x => Path.GetFileName(x)).ToArray();
+                var files = Directory.EnumerateFiles(processDir).Take(4).Select(x => Path.GetFileName(x)).ToArray();
 
                 // check if settings.json and state.json are the only files in the folder
                 if (files.Length <= 3 && files.Contains("Settings.json") && files.Contains("State.json"))

@@ -21,6 +21,37 @@ namespace Bloxstrap.Utility
             return -1;
         }
 
+        internal static bool FilesEqual(string firstPath, string secondPath)
+        {
+            using var first = File.OpenRead(firstPath);
+            return FilesEqual(first, secondPath);
+        }
+
+        internal static bool FilesEqual(Stream first, string secondPath)
+        {
+            using var second = File.OpenRead(secondPath);
+            if (first.Length != second.Length)
+                return false;
+
+            Span<byte> left = stackalloc byte[4096];
+            Span<byte> right = stackalloc byte[4096];
+            int count;
+            while ((count = first.Read(left)) > 0)
+            {
+                int offset = 0;
+                while (offset < count)
+                {
+                    int read = second.Read(right[..(count - offset)]);
+                    if (read == 0 || !left.Slice(offset, read).SequenceEqual(right[..read]))
+                        return false;
+
+                    offset += read;
+                }
+            }
+
+            return second.Position == second.Length;
+        }
+
         internal static void AssertReadOnly(string filePath)
         {
             var fileInfo = new FileInfo(filePath);
