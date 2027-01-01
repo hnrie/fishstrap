@@ -21,7 +21,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
         public ExceptionDialog(Exception exception)
         {
             InitializeComponent();
-            AddException(exception);
+            ErrorRichTextBox.Selection.Text = Frontend.DescribeError(exception);
 
             if (!App.Logger.Initialized)
                 LocateLogFileButton.Content = Strings.Dialog_Exception_CopyLogContents;
@@ -29,7 +29,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
             string repoUrl = $"https://github.com/{App.ProjectRepository}";
             string wikiUrl = $"{repoUrl}/wiki";
 
-            string title = HttpUtility.UrlEncode($"[BUG] {exception.GetType()}: {exception.Message}");
+            string title = HttpUtility.UrlEncode($"[Lỗi] {Frontend.DescribeError(exception)}");
             string log = HttpUtility.UrlEncode(App.Logger.AsDocument);
 
             string issueUrl = $"{repoUrl}/issues/new?template=bug_report.yaml&title={title}&log={log}";
@@ -75,17 +75,5 @@ namespace Bloxstrap.UI.Elements.Dialogs
             };
         }
 
-        private void AddException(Exception exception, bool inner = false)
-        {
-            if (!inner)
-                ErrorRichTextBox.Selection.Text = $"{exception.GetType()}: {exception.Message}";
-
-            if (exception.InnerException is null)
-                return;
-
-            ErrorRichTextBox.Selection.Text += $"\n\n[Inner Exception]\n{exception.InnerException.GetType()}: {exception.InnerException.Message}";
-
-            AddException(exception.InnerException, true);
-        }
     }
 }

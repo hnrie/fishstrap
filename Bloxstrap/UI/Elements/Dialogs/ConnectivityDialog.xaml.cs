@@ -54,7 +54,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
             TitleTextBlock.Text = title;
             DescriptionTextBlock.MarkdownText = description;
 
-            AddException(exception);
+            ErrorRichTextBox.Selection.Text = Frontend.DescribeError(exception);
 
             CloseButton.Click += delegate
             {
@@ -70,17 +70,5 @@ namespace Bloxstrap.UI.Elements.Dialogs
             };
         }
 
-        private void AddException(Exception exception, bool inner = false)
-        {
-            if (!inner)
-                ErrorRichTextBox.Selection.Text = $"{exception.GetType()}: {exception.Message}";
-            
-            if (exception.InnerException is null)
-                return;
-
-            ErrorRichTextBox.Selection.Text += $"\n\n[Inner Exception]\n{exception.InnerException.GetType()}: {exception.InnerException.Message}";
-
-            AddException(exception.InnerException, true);
-        }
     }
 }

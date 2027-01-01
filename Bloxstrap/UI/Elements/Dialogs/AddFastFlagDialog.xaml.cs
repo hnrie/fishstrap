@@ -20,6 +20,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
         {
             var dialog = new OpenFileDialog
             {
+                Title = "Chọn tệp JSON chứa tùy chọn nâng cao",
                 Filter = $"{Strings.FileTypes_JSONFiles}|*.json"
             };
 

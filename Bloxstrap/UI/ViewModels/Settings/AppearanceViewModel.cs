@@ -50,6 +50,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
         {
             var dialog = new OpenFileDialog
             {
+                Title = "Chọn tệp biểu tượng",
                 Filter = $"{Strings.Menu_IconFiles}|*.ico"
             };
 
@@ -64,6 +65,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
         {
             var dialog = new OpenFileDialog
             {
+                Title = "Chọn tệp biểu tượng",
                 Filter = $"{Strings.Menu_IconFiles}|*.ico"
             };
 
@@ -250,7 +252,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
             catch (Exception ex)
             {
                 App.Logger.WriteException("AppearanceViewModel::DeleteCustomTheme", ex);
-                Frontend.ShowMessageBox(string.Format(Strings.Menu_Appearance_CustomThemes_DeleteFailed, SelectedCustomTheme, ex.Message), MessageBoxImage.Error);
+                Frontend.ShowMessageBox(string.Format(Strings.Menu_Appearance_CustomThemes_DeleteFailed, SelectedCustomTheme, Frontend.DescribeError(ex)), MessageBoxImage.Error);
                 return;
             }
 
@@ -316,7 +318,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
             catch (Exception ex)
             {
                 App.Logger.WriteException(LOG_IDENT, ex);
-                Frontend.ShowMessageBox(string.Format(Strings.Menu_Appearance_CustomThemes_RenameFailed, SelectedCustomTheme, ex.Message), MessageBoxImage.Error);
+                Frontend.ShowMessageBox(string.Format(Strings.Menu_Appearance_CustomThemes_RenameFailed, SelectedCustomTheme, Frontend.DescribeError(ex)), MessageBoxImage.Error);
                 return;
             }
 
@@ -342,6 +344,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
 
             var dialog = new SaveFileDialog
             {
+                Title = "Lưu giao diện dưới dạng tệp ZIP",
                 FileName = $"{SelectedCustomTheme}.zip",
                 Filter = $"{Strings.FileTypes_ZipArchive}|*.zip"
             };

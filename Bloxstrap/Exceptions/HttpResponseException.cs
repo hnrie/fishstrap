@@ -11,7 +11,7 @@ namespace Bloxstrap.Exceptions
         public HttpResponseMessage ResponseMessage { get; }
 
         public HttpResponseException(HttpResponseMessage responseMessage)
-            : base($"Could not connect to {responseMessage.RequestMessage!.RequestUri} because it returned HTTP {(int)responseMessage.StatusCode} ({responseMessage.ReasonPhrase})")
+            : base($"Không thể kết nối với {responseMessage.RequestMessage!.RequestUri} (mã HTTP {(int)responseMessage.StatusCode})")
         {
             ResponseMessage = responseMessage;
         }

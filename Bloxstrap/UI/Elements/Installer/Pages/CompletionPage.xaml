@@ -8,7 +8,7 @@
       xmlns:local="clr-namespace:Bloxstrap.UI.Elements.Installer.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="CompletionPage"
+      Title="{x:Static resources:Strings.Installer_Completion_Title}"
       Scrollable="True"
       Loaded="UiPage_Loaded">
 

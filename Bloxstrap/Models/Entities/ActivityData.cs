@@ -73,9 +73,9 @@ namespace Bloxstrap.Models.Entities
                 string desc = string.Format(
                     "{0} • {1} {2} {3}", 
                     UniverseDetails?.Data.Creator.Name,
-                    TimeJoined.ToString("t"), 
+                    TimeJoined.ToString("HH:mm", Locale.CurrentCulture),
                     '-',
-                    TimeLeft?.ToString("t")
+                    TimeLeft?.ToString("HH:mm", Locale.CurrentCulture)
                 );
 
                 if (ServerType != ServerType.Public)
@@ -113,7 +113,7 @@ namespace Bloxstrap.Models.Entities
             const string LOG_IDENT = "ActivityData::QueryServerLocation";
 
             if (!MachineAddressValid)
-                throw new InvalidOperationException($"Machine address is invalid ({MachineAddress})");
+                throw new InvalidOperationException($"Địa chỉ máy không hợp lệ ({MachineAddress})");
 
             await serverQuerySemaphore.WaitAsync();
 

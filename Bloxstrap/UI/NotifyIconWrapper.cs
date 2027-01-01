@@ -68,20 +68,9 @@ namespace Bloxstrap.UI
             };
 
             string? serverLocation = await _activityWatcher.Data.QueryServerLocation();
-            string? serverUptime;
-
-            DateTime? serverTime = _activityWatcher.Data.StartTime;
-            if (serverTime is not null)
-            {
-                TimeSpan _serverUptime = DateTime.UtcNow - serverTime.Value;
-
-                if (_serverUptime.TotalMinutes == 0)
-                    serverUptime = "0 minutes"; // :sob:
-                else
-                    serverUptime = Time.FormatTimeSpan(_serverUptime);
-            }
-            else
-                serverUptime = Strings.Common_Unknown; // this should never happen
+            string serverUptime = _activityWatcher.Data.StartTime is DateTime start
+                ? Time.FormatTimeSpan(DateTime.UtcNow - start)
+                : Strings.Common_Unknown;
 
             ShowAlert(
                 title,

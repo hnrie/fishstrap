@@ -35,7 +35,7 @@ namespace Bloxstrap.Utility
                 Uri apiUrl = UrlBuilder.BuildApiUrl("thumbnails", "v1/batch");
                 var json = await App.HttpClient.PostFromJsonWithRetriesAsync<ThumbnailBatchResponse>(apiUrl, payload, 3, token);
                 if (json == null)
-                    throw new InvalidHTTPResponseException("Deserialised ThumbnailBatchResponse is null");
+                    throw new InvalidHTTPResponseException("Không đọc được phản hồi chứa ảnh thu nhỏ");
 
                 response = json.Data;
 
@@ -81,7 +81,7 @@ namespace Bloxstrap.Utility
                 Uri apiUrl = UrlBuilder.BuildApiUrl("thumbnails", "v1/batch");
                 var json = await App.HttpClient.PostFromJsonWithRetriesAsync<ThumbnailBatchResponse>(apiUrl, payload, 3, token);
                 if (json == null)
-                    throw new InvalidHTTPResponseException("Deserialised ThumbnailBatchResponse is null");
+                    throw new InvalidHTTPResponseException("Không đọc được phản hồi chứa ảnh thu nhỏ");
 
                 response = json.Data[0];
 

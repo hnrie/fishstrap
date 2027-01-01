@@ -29,16 +29,16 @@ namespace Bloxstrap
 
             // basic host validation in case we accidentally send authenticated request somewhere unwanted
             if (host is null)
-                throw new ArgumentNullException("Host cannot be null");
+                throw new ArgumentNullException("Tên máy chủ không được để trống");
 
             if (
                 !host.Equals(Deployment.RobloxDomain, StringComparison.OrdinalIgnoreCase) &&
                 !host.EndsWith("." + Deployment.RobloxDomain, StringComparison.OrdinalIgnoreCase)
                 )
-                throw new HttpRequestException($"Host must end with Roblox domain ({Deployment.RobloxDomain})");
+                throw new HttpRequestException($"Tên máy chủ phải kết thúc bằng tên miền Roblox ({Deployment.RobloxDomain})");
 
             if (!Enabled)
-                throw new NullReferenceException("Cookie access is not enabled");
+                throw new NullReferenceException("Chưa bật quyền truy cập cookie");
 
             request.Headers.Add("Cookie", $".ROBLOSECURITY={AuthCookie}");
             var response = await App.HttpClient.SendAsync(request);

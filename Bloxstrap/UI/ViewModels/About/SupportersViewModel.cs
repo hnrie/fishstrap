@@ -51,7 +51,7 @@ namespace Bloxstrap.UI.ViewModels.About
                 App.Logger.WriteException(LOG_IDENT, ex);
 
                 LoadedState = GenericTriState.Failed;
-                LoadError = ex.Message;
+                LoadError = Frontend.DescribeError(ex);
 
                 OnPropertyChanged(nameof(LoadError));
             }

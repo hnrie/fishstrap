@@ -65,7 +65,7 @@ namespace Bloxstrap.UI.Elements.Editor
 
                 _schema = JsonSerializer.Deserialize<Schema>(Resource.GetString("CustomBootstrapperSchema.json").Result);
                 if (_schema == null)
-                    throw new Exception("Deserialised CustomBootstrapperSchema is null");
+                    throw new Exception("Không đọc được CustomBootstrapperSchema");
 
                 foreach (var type in _schema.Types)
                     Types.Add(type.Key, type.Value);
@@ -86,7 +86,7 @@ namespace Bloxstrap.UI.Elements.Editor
                     attributes.Add(attribute.Key, attribute.Value);
 
                     if (!Types.ContainsKey(attribute.Value))
-                        throw new Exception($"Schema for type {attribute.Value} is missing. Blame Matt!");
+                        throw new Exception($"Thiếu lược đồ cho kiểu {attribute.Value}.");
 
                     Type type = Types[attribute.Value];
                     if (type.CanHaveElement)

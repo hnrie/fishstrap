@@ -69,11 +69,11 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
         private static T HandleXml<T>(CustomDialog dialog, XElement xmlElement) where T : class
         {
             if (!_elementHandlerMap.ContainsKey(xmlElement.Name.ToString()))
-                throw new Exception($"Unknown element {xmlElement.Name}");
+                throw new CustomThemeException($"Phần tử không xác định: {xmlElement.Name}");
 
             var element = _elementHandlerMap[xmlElement.Name.ToString()](dialog, xmlElement);
             if (element is not T)
-                throw new Exception($"{xmlElement.Parent!.Name} cannot have a child of {xmlElement.Name}");
+                throw new CustomThemeException($"{xmlElement.Parent!.Name} không thể chứa {xmlElement.Name}");
 
             return (T)element;
         }
@@ -91,16 +91,16 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
         private void HandleXmlBase(XElement xml)
         {
             if (_initialised)
-                throw new Exception("Custom dialog has already been initialised");
+                throw new CustomThemeException("Hộp thoại tùy chỉnh đã được khởi tạo");
 
             if (xml.Name != "BloxstrapCustomBootstrapper")
-                throw new Exception("XML root is not a BloxstrapCustomBootstrapper");
+                throw new CustomThemeException("Phần tử gốc XML không phải là BloxstrapCustomBootstrapper");
 
             if (xml.Attribute("Version")?.Value != Version.ToString())
-                throw new Exception("Unknown BloxstrapCustomBootstrapper version");
+                throw new CustomThemeException("Phiên bản BloxstrapCustomBootstrapper không xác định");
 
             if (xml.Descendants().Count() > MaxElements)
-                throw new Exception($"Custom bootstrappers can have a maximum of {MaxElements} elements");
+                throw new CustomThemeException($"Trình khởi chạy tùy chỉnh có tối đa {MaxElements} phần tử");
 
             _initialised = true;
 
@@ -126,7 +126,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             }
             catch (Exception ex)
             {
-                throw new Exception($"XML parse failed: {ex.Message}", ex);
+                throw new CustomThemeException($"Không thể phân tích XML: {Frontend.DescribeError(ex)}", ex);
             }
 
             HandleXmlBase(xml);

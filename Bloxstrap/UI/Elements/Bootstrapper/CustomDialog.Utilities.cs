@@ -27,7 +27,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 if (defaultValue != null)
                     return defaultValue;
 
-                throw new Exception($"Element {element.Name} is missing the {attributeName} attribute");
+                throw new CustomThemeException($"Phần tử {element.Name} thiếu thuộc tính {attributeName}");
             }
 
             return attribute.Value.ToString();
@@ -42,12 +42,12 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 if (defaultValue != null)
                     return (T)defaultValue;
 
-                throw new Exception($"Element {element.Name} is missing the {attributeName} attribute");
+                throw new CustomThemeException($"Phần tử {element.Name} thiếu thuộc tính {attributeName}");
             }
 
             T? parsed = ConvertValue<T>(attribute.Value);
             if (parsed == null)
-                throw new Exception($"{element.Name} {attributeName} is not a valid {typeof(T).Name}");
+                throw new CustomThemeException($"{element.Name} {attributeName} không phải là giá trị {typeof(T).Name} hợp lệ");
 
             return (T)parsed;
         }
@@ -64,7 +64,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
 
             T? parsed = ConvertValue<T>(attribute.Value);
             if (parsed == null)
-                throw new Exception($"{element.Name} {attributeName} is not a valid {typeof(T).Name}");
+                throw new CustomThemeException($"{element.Name} {attributeName} không phải là giá trị {typeof(T).Name} hợp lệ");
 
             return (T)parsed;
         }
@@ -72,17 +72,17 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
         private static void ValidateXmlElement(string elementName, string attributeName, int value, int? min = null, int? max = null)
         {
             if (min != null && value < min)
-                throw new Exception($"{elementName} {attributeName} must be larger than {min}");
+                throw new CustomThemeException($"{elementName} {attributeName} phải lớn hơn {min}");
             if (max != null && value > max)
-                throw new Exception($"{elementName} {attributeName} must be smaller than {max}");
+                throw new CustomThemeException($"{elementName} {attributeName} phải nhỏ hơn {max}");
         }
 
         private static void ValidateXmlElement(string elementName, string attributeName, double value, double? min = null, double? max = null)
         {
             if (min != null && value < min)
-                throw new Exception($"{elementName} {attributeName} must be larger than {min}");
+                throw new CustomThemeException($"{elementName} {attributeName} phải lớn hơn {min}");
             if (max != null && value > max)
-                throw new Exception($"{elementName} {attributeName} must be smaller than {max}");
+                throw new CustomThemeException($"{elementName} {attributeName} phải nhỏ hơn {max}");
         }
 
         // You can't do numeric only generics in .NET 6. The feature is exclusive to .NET 7+.
@@ -137,7 +137,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                     return FontWeights.UltraBlack;
 
                 default:
-                    throw new Exception($"{element.Name} Unknown FontWeight {value}");
+                    throw new CustomThemeException($"{element.Name} không nhận diện được FontWeight: {value}");
             }
         }
 
@@ -159,7 +159,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                     return FontStyles.Oblique;
 
                 default:
-                    throw new Exception($"{element.Name} Unknown FontStyle {value}");
+                    throw new CustomThemeException($"{element.Name} không nhận diện được FontStyle: {value}");
             }
         }
 
@@ -184,7 +184,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                     return TextDecorations.Underline;
 
                 default:
-                    throw new Exception($"{element.Name} Unknown TextDecorations {value}");
+                    throw new CustomThemeException($"{element.Name} không nhận diện được TextDecorations: {value}");
             }
         }
 
@@ -215,13 +215,13 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             path = GetFullPath(dialog, path)!;
 
             if (!Uri.TryCreate(path, UriKind.RelativeOrAbsolute, out Uri? result))
-                throw new Exception($"{xmlElement.Name} failed to parse {name} as Uri");
+                throw new CustomThemeException($"{xmlElement.Name} không thể phân tích {name} dưới dạng URI");
 
             if (result == null)
-                throw new Exception($"{xmlElement.Name} {name} Uri is null");
+                throw new CustomThemeException($"{xmlElement.Name} {name} có URI trống");
 
             if (result.Scheme != "file")
-                throw new Exception($"{xmlElement.Name} most be linked to a file");
+                throw new CustomThemeException($"{xmlElement.Name} phải liên kết đến một tệp");
 
             return new GetImageSourceDataResult { Uri = result };
         }
@@ -233,10 +233,10 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             path = GetFullPath(dialog, path)!;
 
             if (!Uri.TryCreate(path, UriKind.RelativeOrAbsolute, out Uri? result))
-                throw new Exception($"{xmlElement.Name} failed to parse Source as Uri");
+                throw new CustomThemeException($"{xmlElement.Name} không thể phân tích Source dưới dạng URI");
 
             if (result == null)
-                throw new Exception($"{xmlElement.Name} Source Uri is null");
+                throw new CustomThemeException($"{xmlElement.Name} Source có URI trống");
 
             return result;
         }
@@ -280,7 +280,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             var contentAttr = xmlElement.Attribute("Content");
             var contentElement = xmlElement.Element($"{xmlElement.Name}.Content");
             if (contentAttr != null && contentElement != null)
-                throw new Exception($"{xmlElement.Name} can only have one Content defined");
+                throw new CustomThemeException($"{xmlElement.Name} chỉ được khai báo một Content");
 
             if (contentAttr != null)
                 return GetTranslatedText(contentAttr.Value);
@@ -290,11 +290,11 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
 
             var children = contentElement.Elements();
             if (children.Count() > 1)
-                throw new Exception($"{xmlElement.Name}.Content can only have one child");
+                throw new CustomThemeException($"{xmlElement.Name}.Content chỉ được chứa một phần tử con");
 
             var first = contentElement.FirstNode as XElement;
             if (first == null)
-                throw new Exception($"{xmlElement.Name} Content is missing the content");
+                throw new CustomThemeException($"{xmlElement.Name}.Content thiếu nội dung");
 
             var uiElement = HandleXml<UIElement>(dialog, first);
             return uiElement;
@@ -308,7 +308,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
 
             var children = effectElement.Elements();
             if (children.Count() > 1)
-                throw new Exception($"{xmlElement.Name}.Effect can only have one child");
+                throw new CustomThemeException($"{xmlElement.Name}.Effect chỉ được chứa một phần tử con");
 
             var child = children.FirstOrDefault();
             if (child == null)

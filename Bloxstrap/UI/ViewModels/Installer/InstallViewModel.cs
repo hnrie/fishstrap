@@ -90,7 +90,11 @@ namespace Bloxstrap.UI.ViewModels.Installer
 
         private void BrowseInstallLocation()
         {
-            using var dialog = new System.Windows.Forms.FolderBrowserDialog();
+            using var dialog = new System.Windows.Forms.FolderBrowserDialog
+            {
+                Description = Strings.Installer_Install_Location_Title,
+                UseDescriptionForTitle = true
+            };
 
             if (dialog.ShowDialog() != System.Windows.Forms.DialogResult.OK)
                 return;

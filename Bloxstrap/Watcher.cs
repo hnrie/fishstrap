@@ -35,7 +35,7 @@ namespace Bloxstrap
 #if DEBUG
                 string path = new RobloxPlayerData().ExecutablePath;
                 if (!File.Exists(path))
-                    throw new ApplicationException("Roblox player is not been installed");
+                    throw new ApplicationException("Chưa cài đặt Roblox Player");
 
                 using var gameClientProcess = Process.Start(path);
 
@@ -44,7 +44,7 @@ namespace Bloxstrap
 
                 _watcherData = new() { ProcessId = gameClientProcess.Id, Handle = gameClientProcess.MainWindowHandle.ToInt64() };
 #else
-                throw new Exception("Watcher data not specified");
+                throw new Exception("Chưa cung cấp dữ liệu theo dõi");
 #endif
             }
             else
@@ -53,7 +53,7 @@ namespace Bloxstrap
             }
 
             if (_watcherData is null)
-                throw new Exception("Watcher data is invalid");
+                throw new Exception("Dữ liệu theo dõi không hợp lệ");
 
             if (App.Settings.Prop.EnableWindowManipulation && _watcherData.Handle != 0)
                 WindowManipulation = new(_watcherData.Handle, _watcherData.ProcessId);

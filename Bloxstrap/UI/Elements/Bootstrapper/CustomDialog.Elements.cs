@@ -178,7 +178,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 }
                 catch (Exception ex)
                 {
-                    throw new Exception($"ImageBrush Failed to create BitmapImage: {ex.Message}", ex);
+                    throw new CustomThemeException($"Không thể mở ảnh nền: {Frontend.DescribeError(ex)}", ex);
                 }
 
                 imageBrush.ImageSource = bitmapImage;
@@ -245,7 +245,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
 
             var first = brushElement.FirstNode as XElement;
             if (first == null)
-                throw new Exception($"{xmlElement.Name} {name} is missing the brush");
+                throw new CustomThemeException($"{xmlElement.Name} {name} thiếu cọ vẽ");
 
             var brush = HandleXml<Brush>(dialog, first);
             uiElement.SetValue(dependencyProperty, brush);
@@ -386,7 +386,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             if (name != null)
             {
                 if (dialog.UsedNames.Contains(name))
-                    throw new Exception($"{xmlElement.Name} has duplicate name {name}");
+                    throw new CustomThemeException($"{xmlElement.Name} có tên trùng lặp: {name}");
 
                 dialog.UsedNames.Add(name);
             }
@@ -539,7 +539,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
         private static UIElement HandleXmlElement_BloxstrapCustomBootstrapper_Fake(CustomDialog dialog, XElement xmlElement)
         {
             // this only exists to error out the theme if someone tries to use two BloxstrapCustomBootstrappers
-            throw new Exception($"{xmlElement.Parent!.Name} cannot have a child of {xmlElement.Name}");
+            throw new CustomThemeException($"{xmlElement.Parent!.Name} không thể chứa {xmlElement.Name}");
         }
 
         private static DummyFrameworkElement HandleXmlElement_TitleBar(CustomDialog dialog, XElement xmlElement)
@@ -742,7 +742,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                         bitmapImage = new BitmapImage(sourceData.Uri!);
                     } catch (Exception ex)
                     {
-                        throw new CustomThemeException(ex, "CustomTheme.Errors.ElementTypeCreationFailed", "Image", "BitmapImage", ex.Message);
+                        throw new CustomThemeException($"Không thể mở ảnh: {Frontend.DescribeError(ex)}", ex);
                     }
 
                     image.Source = bitmapImage;
@@ -846,7 +846,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 if (element.Name == "Grid.RowDefinitions")
                 {
                     if (rowsSet)
-                        throw new Exception("Grid can only have one RowDefinitions defined");
+                        throw new CustomThemeException("Grid chỉ được khai báo một RowDefinitions");
                     rowsSet = true;
 
                     HandleXmlElement_Grid_RowDefinitions(grid, dialog, element);
@@ -854,7 +854,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 else if (element.Name == "Grid.ColumnDefinitions")
                 {
                     if (columnsSet)
-                        throw new Exception("Grid can only have one ColumnDefinitions defined");
+                        throw new CustomThemeException("Grid chỉ được khai báo một ColumnDefinitions");
                     columnsSet = true;
 
                     HandleXmlElement_Grid_ColumnDefinitions(grid, dialog, element);
@@ -913,7 +913,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             if (children.Any())
             {
                 if (children.Count() > 1)
-                    throw new Exception("Border can only have one child");
+                    throw new CustomThemeException("Border chỉ được chứa một phần tử con");
 
                 border.Child = HandleXml<UIElement>(dialog, children.First());
             }

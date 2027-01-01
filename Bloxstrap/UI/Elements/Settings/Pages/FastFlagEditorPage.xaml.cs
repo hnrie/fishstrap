@@ -179,12 +179,12 @@ namespace Bloxstrap.UI.Elements.Settings.Pages
                 list = JsonSerializer.Deserialize<Dictionary<string, object>>(json, options);
 
                 if (list is null)
-                    throw new Exception("JSON deserialization returned null");
+                    throw new JsonException();
             }
             catch (Exception ex)
             {
                 Frontend.ShowMessageBox(                    
-                    String.Format(Strings.Menu_FastFlagEditor_InvalidJSON, ex.Message),
+                    String.Format(Strings.Menu_FastFlagEditor_InvalidJSON, Frontend.DescribeError(ex)),
                     MessageBoxImage.Error
                 );
 

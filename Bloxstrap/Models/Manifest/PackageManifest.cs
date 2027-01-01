@@ -14,7 +14,7 @@ namespace Bloxstrap.Models.Manifest
             string? version = reader.ReadLine();
 
             if (version != "v0")
-                throw new NotSupportedException($"Unexpected package manifest version: {version} (expected v0!)");
+                throw new NotSupportedException($"Phiên bản danh sách gói không hợp lệ: {version} (yêu cầu v0)");
 
             while (true)
             {

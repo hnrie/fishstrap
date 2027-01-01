@@ -42,12 +42,12 @@ namespace Bloxstrap.Models.Entities
                 gameDetailResponse = await Http.GetJson<ApiArrayResponse<GameDetailResponse>>(gameDetailsUrl);
 
             if (!gameDetailResponse.Data.Any())
-                throw new InvalidHTTPResponseException("Roblox API for Game Details returned invalid data");
+                throw new InvalidHTTPResponseException("API Roblox trả về thông tin trò chơi không hợp lệ");
 
             var universeThumbnailResponse = await Http.GetJson<ApiArrayResponse<ThumbnailResponse>>(thumbnailsUrl);
 
             if (!universeThumbnailResponse.Data.Any())
-                throw new InvalidHTTPResponseException("Roblox API for Game Thumbnails returned invalid data");
+                throw new InvalidHTTPResponseException("API Roblox trả về ảnh thu nhỏ trò chơi không hợp lệ");
 
             foreach (string strId in ids.Split(','))
             {

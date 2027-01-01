@@ -8,7 +8,7 @@
       xmlns:resources="clr-namespace:Bloxstrap.Resources"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="FastFlagEditorPage"
+      Title="{x:Static resources:Strings.Menu_FastFlagEditor_Title}"
       Loaded="Page_Loaded">
     <Grid Margin="0,0,14,14">
         <Grid.RowDefinitions>

@@ -658,12 +658,12 @@ namespace Bloxstrap
             var ipinfo = await Http.GetJson<IPInfoResponse>(ipinfoUrl);
 
             if (string.IsNullOrEmpty(ipinfo.Country))
-                throw new HttpRequestException("Country is blank.");
+                throw new HttpRequestException("Thiếu thông tin quốc gia.");
 
             var datacenters = await Http.GetJson<List<RoValraDatacenter>>(roValraDatacentersUrl);
 
             if (datacenters == null || !datacenters.Any())
-                throw new HttpRequestException("No datacenters in response.");
+                throw new HttpRequestException("Phản hồi không chứa trung tâm dữ liệu nào.");
 
             string[] location = ipinfo.Loc.Split(",");
             double lat1 = double.Parse(location[0], CultureInfo.InvariantCulture);
@@ -841,7 +841,7 @@ namespace Bloxstrap
                     catch (Exception ex)
                     {
                         App.Logger.WriteLine(LOG_IDENT, $"Failed to pre-launch integration '{integration.Name}'!");
-                        App.Logger.WriteLine(LOG_IDENT, ex.Message);
+                        App.Logger.WriteLine(LOG_IDENT, Frontend.DescribeError(ex));
                     }
 
                     if (integration?.AutoClose == true && pid != 0)
@@ -924,7 +924,7 @@ namespace Bloxstrap
                 catch (Exception ex)
                 {
                     App.Logger.WriteLine(LOG_IDENT, $"Failed to launch integration '{integration.Name}'!");
-                    App.Logger.WriteLine(LOG_IDENT, ex.Message);
+                    App.Logger.WriteLine(LOG_IDENT, Frontend.DescribeError(ex));
                 }
 
                 if (integration.AutoClose && pid != 0)
@@ -1799,7 +1799,7 @@ namespace Bloxstrap
                     string hash = MD5Hash.FromStream(fileStream);
 
                     if (hash != package.Signature)
-                        throw new ChecksumFailedException($"Failed to verify download of {packageUrl}\n\nExpected hash: {package.Signature}\nGot hash: {hash}");
+                        throw new ChecksumFailedException($"Không thể xác minh tệp tải xuống từ {packageUrl}\n\nMã băm dự kiến: {package.Signature}\nMã băm thực tế: {hash}");
 
                     App.Logger.WriteLine(LOG_IDENT, $"Finished downloading! ({totalBytesRead} bytes total)");
                     break;

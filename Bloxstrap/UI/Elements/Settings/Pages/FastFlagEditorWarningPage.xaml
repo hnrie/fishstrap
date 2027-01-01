@@ -11,7 +11,7 @@
       Scrollable="True"
       Loaded="Page_Loaded"
       Unloaded="Page_Unloaded"
-      Title="FastFlagEditorWarningPage">
+      Title="{x:Static resources:Strings.Menu_FastFlagEditor_Warning_Header}">
 
     <StackPanel VerticalAlignment="Center">
         <Image HorizontalAlignment="Center" Source="pack://application:,,,/Resources/MessageBox/Warning.png" RenderOptions.BitmapScalingMode="HighQuality" Width="96" />

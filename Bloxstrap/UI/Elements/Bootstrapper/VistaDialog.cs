@@ -76,7 +76,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                 Icon = new TaskDialogIcon(App.Settings.Prop.BootstrapperIcon.GetIcon()),
                 Caption = App.Settings.Prop.BootstrapperTitle,
 
-                Buttons = { TaskDialogButton.Cancel },
+                Buttons = { new TaskDialogButton(Strings.Common_Cancel) },
                 ProgressBar = new TaskDialogProgressBar()
                 {
                     State = TaskDialogProgressBarState.Marquee
@@ -104,7 +104,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
                     Icon = TaskDialogIcon.ShieldSuccessGreenBar,
                     Caption = App.Settings.Prop.BootstrapperTitle,
                     Heading = message,
-                    Buttons = { TaskDialogButton.OK }
+                    Buttons = { new TaskDialogButton(Strings.Common_OK) }
                 };
 
                 successDialog.Buttons[0].Click += (_, _) =>

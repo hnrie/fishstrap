@@ -13,7 +13,7 @@
       mc:Ignorable="d" 
       d:DataContext="{d:DesignInstance dmodels:WelcomeViewModel, IsDesignTimeCreatable=True}"
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="WelcomePage"
+      Title="{x:Static resources:Strings.Installer_Welcome_Title}"
       Scrollable="True"
       Loaded="UiPage_Loaded">
 

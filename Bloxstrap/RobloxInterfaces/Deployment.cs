@@ -62,7 +62,7 @@
                 string content = await response.Content.ReadAsStringAsync(token);
 
                 if (content != VersionStudioHash)
-                    throw new InvalidHTTPResponseException($"versionStudio response does not match (expected \"{VersionStudioHash}\", got \"{content}\")");
+                    throw new InvalidHTTPResponseException($"Phản hồi versionStudio không khớp (dự kiến \"{VersionStudioHash}\", nhận được \"{content}\")");
             }
             catch (TaskCanceledException)
             {
@@ -115,7 +115,7 @@
                     return exceptions[0];
 
                 // task cancellation exceptions don't get added to the list
-                return new TaskCanceledException("All connection attempts timed out.");
+                return new TaskCanceledException("Đã hết thời gian chờ kết nối.");
             }
 
             App.Logger.WriteLine(LOG_IDENT, $"Got {CdnUrl} as the optimal base URL");

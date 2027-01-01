@@ -9,7 +9,7 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Scrollable="True"
-      Title="FastFlagsDisabled">
+      Title="{x:Static resources:Strings.Menu_FastFlagsDisabled_Header}">
 
     <StackPanel VerticalAlignment="Center">
         <Image HorizontalAlignment="Center" Source="pack://application:,,,/Resources/MessageBox/Warning.png" RenderOptions.BitmapScalingMode="HighQuality" Width="96" />

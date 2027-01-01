@@ -58,7 +58,7 @@ namespace Bloxstrap.Utility
             Shortcut.Create(Paths.Application, $"roblox://experiences/start?placeId={placeId}", lnkPath, lnkIcon);
 
             if (!File.Exists(lnkPath))
-                throw new IOException("The shortcut was not created");
+                throw new IOException("Không tạo được lối tắt");
 
             App.Logger.WriteLine(LOG_IDENT, $"Created a desktop shortcut for place {placeId}");
 

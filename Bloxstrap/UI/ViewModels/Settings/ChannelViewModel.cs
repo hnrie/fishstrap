@@ -49,8 +49,8 @@ namespace Bloxstrap.UI.ViewModels.Settings
                 ChannelDeployInfo = new DeployInfo
                 {
                     Version = info.Version,
-                    VersionGuid = isPrivate ? "version-private" : info.VersionGuid, // we dont want to return the hash of private channels for obvious reason
-                    Timestamp = info.Timestamp?.ToLocalTime().ToString() ?? "?"
+                    VersionGuid = isPrivate ? "Bản riêng tư" : info.VersionGuid, // we dont want to return the hash of private channels for obvious reason
+                    Timestamp = info.Timestamp?.ToLocalTime().ToString("HH:mm dd/MM/yyyy", Locale.CurrentCulture) ?? "Chưa rõ"
                 };
 
                 App.State.Prop.IgnoreOutdatedChannel = true;
@@ -66,7 +66,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
                 if (ex.StatusCode == HttpStatusCode.Unauthorized)
                     ChannelInfoLoadingText = Strings.Menu_Channel_Switcher_Unauthorized;
                 else
-                    ChannelInfoLoadingText = string.Format(Strings.Channel_HttpError, ex.StatusCode); // i dont think we need strings for errors
+                    ChannelInfoLoadingText = Frontend.DescribeError(ex);
 
                 OnPropertyChanged(nameof(ChannelInfoLoadingText));
             }
@@ -128,7 +128,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
             set
             {
                 if (value.Equals("libstanpreg.so", StringComparison.OrdinalIgnoreCase))
-                    Frontend.ShowMessageBox("libstanpreg.so is real.", MessageBoxImage.Hand);
+                    Frontend.ShowMessageBox("libstanpreg.so có thật.", MessageBoxImage.Hand);
 
                 if (ValidateDomain(value))
                     App.Settings.Prop.RobloxDomain = value;

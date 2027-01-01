@@ -39,7 +39,7 @@ namespace Bloxstrap
                 T? settings = JsonSerializer.Deserialize<T>(contents);
 
                 if (settings is null)
-                    throw new ArgumentNullException("Deserialization returned null");
+                    throw new JsonException("Tệp cài đặt không có dữ liệu.");
 
                 Prop = settings;
                 Loaded = true;
@@ -62,7 +62,7 @@ namespace Bloxstrap
                         message = Strings.JsonManager_FastFlagsLoadFailed;
 
                     if (!String.IsNullOrEmpty(message))
-                        Frontend.ShowMessageBox($"{message}\n\n{ex.Message}", System.Windows.MessageBoxImage.Warning);
+                        Frontend.ShowMessageBox($"{message}\n\n{Frontend.DescribeError(ex)}", System.Windows.MessageBoxImage.Warning);
 
                     try
                     {
@@ -101,7 +101,7 @@ namespace Bloxstrap
                 App.Logger.WriteLine(LOG_IDENT, "Failed to save");
                 App.Logger.WriteException(LOG_IDENT, ex);
 
-                string errorMessage = string.Format(Resources.Strings.Bootstrapper_JsonManagerSaveFailed, ClassName, ex.Message);
+                string errorMessage = string.Format(Resources.Strings.Bootstrapper_JsonManagerSaveFailed, Path.GetFileName(FileLocation), Frontend.DescribeError(ex));
                 Frontend.ShowMessageBox(errorMessage, System.Windows.MessageBoxImage.Warning);
 
                 return;

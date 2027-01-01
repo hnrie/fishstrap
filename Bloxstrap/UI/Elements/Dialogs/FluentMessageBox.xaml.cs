@@ -134,7 +134,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
                     return Strings.Common_No;
                 default:
                     Debug.Assert(false);
-                    return result.ToString();
+                    return Strings.Common_Close;
             }
         }
 

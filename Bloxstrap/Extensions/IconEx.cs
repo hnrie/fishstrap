@@ -24,7 +24,7 @@ namespace Bloxstrap.Extensions
                 catch (Exception ex)
                 {
                     App.Logger.WriteException("IconEx::GetImageSource", ex);
-                    Frontend.ShowMessageBox(string.Format(Strings.Dialog_IconLoadFailed, ex.Message));
+                    Frontend.ShowMessageBox(string.Format(Strings.Dialog_IconLoadFailed, Frontend.DescribeError(ex)));
                     return BootstrapperIcon.IconBloxstrap.GetIcon().GetImageSource(false);
                 }
             }

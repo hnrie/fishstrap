@@ -4,7 +4,7 @@
     {
         public static string ToFriendlyString(this DateTime dateTime)
         {
-            return dateTime.ToString("dddd, d MMMM yyyy 'at' h:mm:ss tt", CultureInfo.InvariantCulture);
+            return dateTime.ToString("HH:mm:ss dd/MM/yyyy", Locale.CurrentCulture);
         }
     }
 }

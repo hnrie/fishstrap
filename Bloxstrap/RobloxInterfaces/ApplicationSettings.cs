@@ -60,10 +60,10 @@ namespace Bloxstrap.RobloxInterfaces
                 var clientSettings = JsonSerializer.Deserialize<ClientFlagSettings>(rawResponse);
 
                 if (clientSettings == null)
-                    throw new Exception("Deserialised client settings is null!");
+                    throw new Exception("Không đọc được cài đặt máy khách!");
 
                 if (clientSettings.ApplicationSettings == null)
-                    throw new Exception("Deserialised application settings is null!");
+                    throw new Exception("Không đọc được cài đặt ứng dụng!");
 
                 _flags = clientSettings.ApplicationSettings;
                 _initialised = true;

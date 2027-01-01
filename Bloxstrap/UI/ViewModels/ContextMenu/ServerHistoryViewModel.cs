@@ -46,7 +46,7 @@ namespace Bloxstrap.UI.ViewModels.ContextMenu
                 {
                     App.Logger.WriteException("ServerHistoryViewModel::LoadData", ex);
                     
-                    Error = ex.Message;
+                    Error = Frontend.DescribeError(ex);
                     OnPropertyChanged(nameof(Error));
 
                     LoadState = GenericTriState.Failed;

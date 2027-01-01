@@ -116,7 +116,7 @@ namespace Bloxstrap
                 } catch (Exception ex)
                 {
                     Frontend.ShowMessageBox(
-                        String.Format(Strings.Installer_FailedToImportSettings, ex.Message),
+                        String.Format(Strings.Installer_FailedToImportSettings, Frontend.DescribeError(ex)),
                         MessageBoxImage.Error,
                         MessageBoxButton.OK
                     );
@@ -221,7 +221,7 @@ namespace Bloxstrap
                 }
                 catch (Exception ex)
                 {
-                    InstallLocationError = ex.Message;
+                    InstallLocationError = Frontend.DescribeError(ex);
                 }
             }
 

@@ -102,10 +102,10 @@
 
             // TODO add more safety checks?
             if (!file.Contains("Roblox") && !file.Contains(App.ProjectName) && !file.Contains(Paths.Base))
-                throw new Exception($"{file} was in disallowed directory");
+                throw new Exception($"{file} nằm trong thư mục không được phép truy cập");
 
             if (file.Contains("Windows"))
-                throw new Exception($"{file} was in Windows directory"); // we dont want any contact with windows directory
+                throw new Exception($"{file} nằm trong thư mục Windows"); // we dont want any contact with windows directory
                                                                          // this will cancel the cleaner process
             return true;
         }
@@ -115,7 +115,7 @@
             List<string> filesList = new List<string>();
 
             if (String.IsNullOrEmpty(Folder) || !Directory.Exists(Folder))
-                throw new Exception("Folder was not found");
+                throw new Exception("Không tìm thấy thư mục");
 
             foreach (string File in Directory.EnumerateFiles(Folder, "*.*", SearchOption.AllDirectories))
             {

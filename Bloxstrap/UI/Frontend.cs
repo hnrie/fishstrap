@@ -7,6 +7,31 @@ namespace Bloxstrap.UI
 {
     static class Frontend
     {
+        // System and server error messages can be in any language. Keep them in the log.
+        public static string DescribeError(Exception error)
+        {
+            return error switch
+            {
+                CustomThemeException => error.Message,
+                ChecksumFailedException => "Tệp tải về không khớp với bản gốc. Hãy tải lại.",
+                UnauthorizedAccessException => "Fishstrap không có quyền truy cập. Hãy kiểm tra quyền của bạn đối với tệp hoặc thư mục này.",
+                FileNotFoundException or DirectoryNotFoundException => "Không tìm thấy tệp hoặc thư mục. Hãy kiểm tra lại đường dẫn.",
+                PathTooLongException => "Đường dẫn quá dài. Hãy chọn thư mục có đường dẫn ngắn hơn.",
+                IOException => "Không thể đọc hoặc ghi tệp. Hãy đóng ứng dụng đang dùng tệp và kiểm tra dung lượng trống trên ổ đĩa.",
+                JsonException json when json.LineNumber is long line => $"Hãy kiểm tra lại cách viết JSON ở dòng {line + 1}.",
+                System.Xml.XmlException xml => $"Hãy kiểm tra tệp XML ở dòng {xml.LineNumber}, cột {xml.LinePosition}.",
+                JsonException or InvalidDataException or FormatException => "Dữ liệu không đúng định dạng. Hãy kiểm tra lại nội dung.",
+                TimeoutException or TaskCanceledException => Strings.Dialog_Connectivity_TimedOut,
+                InvalidChannelException { StatusCode: { } status } => string.Format(Strings.Channel_HttpError, (int)status),
+                HttpResponseException response => string.Format(Strings.Channel_HttpError, (int)response.ResponseMessage.StatusCode),
+                HttpRequestException { StatusCode: { } code } => string.Format(Strings.Channel_HttpError, (int)code),
+                HttpRequestException or System.Net.Sockets.SocketException => "Hãy kiểm tra kết nối mạng rồi thử lại.",
+                InvalidHTTPResponseException => "Máy chủ gửi về dữ liệu không hợp lệ. Hãy thử lại sau.",
+                { InnerException: { } inner } => DescribeError(inner),
+                _ => "Hãy thử lại. Nếu lỗi vẫn xảy ra, hãy gửi nhật ký Fishstrap cho người hỗ trợ."
+            };
+        }
+
         public static MessageBoxResult ShowMessageBox(string message, MessageBoxImage icon = MessageBoxImage.None, MessageBoxButton buttons = MessageBoxButton.OK, MessageBoxResult defaultResult = MessageBoxResult.None)
         {
             App.Logger.WriteLine("Frontend::ShowMessageBox", message);
@@ -67,7 +92,7 @@ namespace Bloxstrap.UI
             try
             {
                 if (App.Settings.Prop.SelectedCustomTheme == null)
-                    throw new Exception("No custom theme selected");
+                    throw new CustomThemeException(Strings.CustomTheme_Errors_NoThemeSelected);
 
                 CustomDialog dialog = new CustomDialog();
                 dialog.ApplyCustomTheme(App.Settings.Prop.SelectedCustomTheme);
@@ -78,7 +103,7 @@ namespace Bloxstrap.UI
                 App.Logger.WriteException(LOG_IDENT, ex);
 
                 if (!App.LaunchSettings.QuietFlag.Active)
-                    Frontend.ShowMessageBox(string.Format(Strings.CustomTheme_SetupFailed, ex.Message), MessageBoxImage.Error);
+                    Frontend.ShowMessageBox(string.Format(Strings.CustomTheme_SetupFailed, DescribeError(ex)), MessageBoxImage.Error);
 
                 return GetBootstrapperDialog(BootstrapperStyle.FluentDialog);
             }

@@ -37,7 +37,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             }
             catch (Exception ex)
             {
-                throw new Exception($"{xmlElement.Name} has invalid {attributeName}: {ex.Message}", ex);
+                throw new CustomThemeException($"{xmlElement.Name}: giá trị của {attributeName} không hợp lệ. {Frontend.DescribeError(ex)}", ex);
             }
         }
 
@@ -88,7 +88,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             }
             catch (Exception ex)
             {
-                throw new Exception($"{element.Name} has invalid {attributeName}: {ex.Message}", ex);
+                throw new CustomThemeException($"{element.Name}: giá trị của {attributeName} không hợp lệ. {Frontend.DescribeError(ex)}", ex);
             }
         }
     }

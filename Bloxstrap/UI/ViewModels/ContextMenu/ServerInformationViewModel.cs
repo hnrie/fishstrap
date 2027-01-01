@@ -47,12 +47,9 @@ namespace Bloxstrap.UI.ViewModels.ContextMenu
 
         public void QueryServerUptime()
         {
-            DateTime? serverTime = _activityWatcher.Data.StartTime;
-            TimeSpan _serverUptime = TimeSpan.Zero; // uhh okay??
-            if (serverTime is not null)
-                _serverUptime = DateTime.UtcNow - serverTime.Value;
-
-            ServerUptime = Time.FormatTimeSpan(_serverUptime);
+            ServerUptime = _activityWatcher.Data.StartTime is DateTime start
+                ? Time.FormatTimeSpan(DateTime.UtcNow - start)
+                : Strings.Common_Unknown;
 
             OnPropertyChanged(nameof(ServerUptime));
         }

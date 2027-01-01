@@ -214,7 +214,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
             string full = Path.TrimEndingDirectorySeparator(Path.GetFullPath(finalDir));
 
             if (string.IsNullOrWhiteSpace(name) || !full.StartsWith(root, StringComparison.OrdinalIgnoreCase))
-                throw new UnauthorizedAccessException("Theme must be within Paths.CustomThemes");
+                throw new UnauthorizedAccessException("Chủ đề phải nằm trong thư mục chủ đề tùy chỉnh");
 
             finalDir = full;
 
@@ -274,6 +274,7 @@ namespace Bloxstrap.UI.Elements.Dialogs
         {
             var dialog = new OpenFileDialog
             {
+                Title = "Chọn tệp ZIP chứa giao diện",
                 Filter = $"{Strings.FileTypes_ZipArchive}|*.zip"
             };
 

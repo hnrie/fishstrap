@@ -56,7 +56,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             labelMessage.Name = "labelMessage";
             labelMessage.Size = new System.Drawing.Size(460, 18);
             labelMessage.TabIndex = 1;
-            labelMessage.Text = "Please wait...";
+            labelMessage.Text = "Vui lòng đợi...";
             labelMessage.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             labelMessage.UseMnemonic = false;
             // 
@@ -91,7 +91,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new System.Drawing.Size(130, 44);
             buttonCancel.TabIndex = 4;
-            buttonCancel.Text = "Cancel";
+            buttonCancel.Text = "Hủy";
             buttonCancel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             buttonCancel.UseMnemonic = false;
             buttonCancel.Click += ButtonCancel_Click;

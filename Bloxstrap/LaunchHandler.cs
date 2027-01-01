@@ -125,7 +125,7 @@ namespace Bloxstrap
             else
             {
 #if QA_BUILD
-                Frontend.ShowMessageBox("You are about to install a QA build of Bloxstrap. The red window border indicates that this is a QA build.\n\nQA builds are handled completely separately of your standard installation, like a virtual environment.", MessageBoxImage.Information);
+                Frontend.ShowMessageBox("Bạn sắp cài bản thử nghiệm của Fishstrap. Các cửa sổ của bản này có viền đỏ.\n\nBản thử nghiệm được cài riêng và không dùng chung cài đặt với bản chính thức.", MessageBoxImage.Information);
 #endif
 
                 new RegionalSettingsDialog().ShowDialog();
@@ -221,7 +221,7 @@ namespace Bloxstrap
             const string LOG_IDENT = "LaunchHandler::LaunchRoblox";
 
             if (launchMode == LaunchMode.None)
-                throw new InvalidOperationException("No Roblox launch mode set");
+                throw new InvalidOperationException("Chưa đặt chế độ khởi chạy Roblox");
 
             if (!File.Exists(Path.Combine(Paths.System, "mfplat.dll")))
             {

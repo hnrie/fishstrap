@@ -42,7 +42,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             labelMessage.Name = "labelMessage";
             labelMessage.Size = new System.Drawing.Size(287, 17);
             labelMessage.TabIndex = 0;
-            labelMessage.Text = "Please wait...";
+            labelMessage.Text = "Vui lòng đợi...";
             // 
             // ProgressBar
             // 
@@ -61,7 +61,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new System.Drawing.Size(75, 23);
             buttonCancel.TabIndex = 3;
-            buttonCancel.Text = "Cancel";
+            buttonCancel.Text = "Hủy";
             buttonCancel.UseVisualStyleBackColor = true;
             buttonCancel.Click += ButtonCancel_Click;
             // 

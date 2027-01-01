@@ -68,7 +68,7 @@ namespace Bloxstrap.UI.Utility
                 TaskbarItemProgressState.Normal => TaskbarStates.Normal,
                 TaskbarItemProgressState.Error => TaskbarStates.Error,
                 TaskbarItemProgressState.Paused => TaskbarStates.Paused,
-                _ => throw new Exception($"Unrecognised TaskbarItemProgressState: {state}")
+                _ => throw new Exception($"Trạng thái tiến trình không xác định: {state}")
             };
         }
 

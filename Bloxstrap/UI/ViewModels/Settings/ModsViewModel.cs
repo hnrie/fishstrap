@@ -35,6 +35,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
             {
                 var dialog = new OpenFileDialog
                 {
+                    Title = "Chọn tệp phông chữ",
                     Filter = $"{Strings.Menu_FontFiles}|*.ttf;*.otf;*.ttc"
                 };
 

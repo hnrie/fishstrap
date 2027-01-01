@@ -76,6 +76,7 @@ namespace Bloxstrap.UI.ViewModels.Settings
 
             var dialog = new OpenFileDialog
             {
+                Title = "Chọn ứng dụng mở cùng Roblox",
                 Filter = $"{Strings.Menu_AllFiles}|*.*"
             };
 

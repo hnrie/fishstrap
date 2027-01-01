@@ -19,7 +19,7 @@ namespace Bloxstrap.Utility
 
             if (uriKey.GetValue("") is null)
             {
-                uriKey.SetValueSafe("", $"URL: {name} Protocol");
+                uriKey.SetValueSafe("", $"URL: Giao thức {name}");
                 uriKey.SetValueSafe("URL Protocol", "");
             }
 
@@ -78,7 +78,7 @@ namespace Bloxstrap.Utility
         /// <param name="handlerParam"></param>
         public static void RegisterStudioFileClass(string handler, string handlerParam)
         {
-            const string keyValue = "Roblox Place";
+            const string keyValue = "Bản đồ Roblox";
             string handlerArgs = $"\"{handler}\" {handlerParam}";
             string iconValue = $"{handler},0";
 
@@ -93,8 +93,8 @@ namespace Bloxstrap.Utility
             if (uriCommandKey.GetValue("") as string != handlerArgs)
                 uriCommandKey.SetValueSafe("", handlerArgs);
 
-            if (uriOpenKey.GetValue("") as string != "Open")
-                uriOpenKey.SetValueSafe("", "Open");
+            if (uriOpenKey.GetValue("") as string != "Mở")
+                uriOpenKey.SetValueSafe("", "Mở");
 
             if (uriIconKey.GetValue("") as string != iconValue)
                 uriIconKey.SetValueSafe("", iconValue);

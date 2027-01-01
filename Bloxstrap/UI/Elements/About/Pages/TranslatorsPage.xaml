@@ -9,7 +9,7 @@
       xmlns:resources="clr-namespace:Bloxstrap.Resources"
       mc:Ignorable="d"
       d:DesignHeight="2500" d:DesignWidth="800"
-      Title="AboutPage"
+      Title="{x:Static resources:Strings.About_Translators_Title}"
       Scrollable="True">
     <StackPanel Margin="0,0,14,14">
         <TextBlock Text="{x:Static resources:Strings.About_Translators_Title}" FontWeight="Medium" FontSize="24" />
@@ -33,7 +33,7 @@
                 <TextBlock Text="endsouls" />
                 <TextBlock Text="letoek" />-->
 
-                <TextBlock Text="Čeština" FontSize="16" FontWeight="Medium">
+                <TextBlock Text="Tiếng Séc" TextWrapping="Wrap" FontSize="16" FontWeight="Medium">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -57,7 +57,7 @@
                 <TextBlock Text="offxev" />
                 <TextBlock Text="zyquinx" />
 
-                <TextBlock Text="Dansk" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Đan Mạch" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -72,7 +72,7 @@
                 <TextBlock Text="systime" />
                 <TextBlock Text="chachilling" />
 
-                <TextBlock Text="Deutsch" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Đức" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -93,7 +93,7 @@
                 <TextBlock Text="vawmpira" />
                 <TextBlock Text="ydbossz" />
 
-                <TextBlock Text="Español" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Tây Ban Nha" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -137,7 +137,7 @@
                 <TextBlock Text="alexisrnld23" />
                 <TextBlock Text="jayces." />
 
-                <TextBlock Text="Français" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Pháp" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -194,7 +194,7 @@
                 <TextBlock Text="Tezos" />
                 <TextBlock Text="TheTakuo" />-->
 
-                <TextBlock Text="Bahasa Indonesia" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Indonesia" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -219,7 +219,7 @@
             </StackPanel>
 
             <StackPanel Grid.Column="1">
-                <TextBlock Text="Hrvatski" FontSize="16" FontWeight="Medium">
+                <TextBlock Text="Tiếng Croatia" TextWrapping="Wrap" FontSize="16" FontWeight="Medium">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -231,7 +231,7 @@
                 <TextBlock Text="ElekCro" />
                 <TextBlock Text="Nemznja" />
 
-                <TextBlock Text="Italiano" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Ý" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -253,7 +253,7 @@
                 <TextBlock Text="hulabulaseop" />
                 <TextBlock Text="devyyxn" />
 
-                <TextBlock Text="Lietuvių" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Litva" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -265,7 +265,7 @@
                 <TextBlock Text="invenot" />
                 <TextBlock Text="CrynTox" />
 
-                <TextBlock Text="Magyar" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Hungary" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -275,7 +275,7 @@
                 <TextBlock Text="Elotomka" />
                 <TextBlock Text="DynoPlays" />
 
-                <TextBlock Text="Polski" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Ba Lan" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -292,7 +292,7 @@
                 <TextBlock Text="Kanibal02" />
                 <TextBlock Text="Maks7594" />
 
-                <TextBlock Text="Português (Brasil)" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Bồ Đào Nha (Brasil)" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -323,7 +323,7 @@
                 <TextBlock Text="SnoowAce" />
                 <TextBlock Text="RayKKitsune" />
 
-                <TextBlock Text="Română" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Romania" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -343,7 +343,7 @@
                 <TextBlock Text="Smuki" />
                 <TextBlock Text="Tzipirigu" />
 
-                <TextBlock Text="Suomi" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Phần Lan" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -355,7 +355,7 @@
                 <TextBlock Text="retromaxwell" />
                 <TextBlock Text="xxsheepx" />
 
-                <TextBlock Text="Filipino" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Philippines" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -376,7 +376,7 @@
                 <TextBlock Text="hankskyjames777" />
                 <TextBlock Text="ElectricPH" />
 
-                <TextBlock Text="Latviešu" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Latvia" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -385,7 +385,7 @@
             </StackPanel>
 
             <StackPanel Grid.Column="2">
-                <TextBlock Text="Svenska" FontSize="16" FontWeight="Medium">
+                <TextBlock Text="Tiếng Thụy Điển" TextWrapping="Wrap" FontSize="16" FontWeight="Medium">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -402,7 +402,7 @@
                 <TextBlock Text="IJustBiel" />
                 <TextBlock Text="Krinkov" />
 
-                <TextBlock Text="Tiếng Việt" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Việt" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -447,7 +447,7 @@
                 <TextBlock Text="thanhphomgdep" />
                 <TextBlock Text="Veiiorra" />
 
-                <TextBlock Text="Türkçe" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Thổ Nhĩ Kỳ" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -474,7 +474,7 @@
                 <TextBlock Text="kerimkerimmech" />
                 <TextBlock Text="josephisticated" />
 
-                <TextBlock Text="Українська" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Ukraina" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -490,7 +490,7 @@
                 <TextBlock Text="andrey3569s" />
                 <TextBlock Text="mongoose_0" />
 
-                <TextBlock Text="Bosanski" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Bosnia" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -503,7 +503,7 @@
                 <TextBlock Text="toaste3d" />
                 <TextBlock Text="CrimsonWasntHere" />
 
-                <TextBlock Text="Български" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Bulgaria" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -517,7 +517,7 @@
                 <TextBlock Text="boza.kosmata" />
                 <TextBlock Text="silly_cat" />
 
-                <TextBlock Text="Русский" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Nga" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -587,7 +587,7 @@
                 <TextBlock Text="koerga" />
                 <TextBlock Text="Sezei" />-->
 
-                <TextBlock Text="العربية" FontSize="16" FontWeight="Medium">
+                <TextBlock Text="Tiếng Ả Rập" TextWrapping="Wrap" FontSize="16" FontWeight="Medium">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -622,7 +622,7 @@
                 <TextBlock Text="marathedonroblox" />
                 <TextBlock Text="red_hi" />-->
 
-                <TextBlock Text="ภาษาไทย" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Thái" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -638,7 +638,7 @@
                 <TextBlock Text="jarmonxd" />
                 <TextBlock Text="frailfraill" />
 
-                <TextBlock Text="한국어" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Hàn" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -659,7 +659,7 @@
                 <TextBlock Text="Lish_RBLX" />
                 <TextBlock Text="sk92376053" />
 
-                <TextBlock Text="中文 (简体)" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Trung giản thể" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -678,7 +678,7 @@
                 <TextBlock Text="Mishen" />
                 <TextBlock Text="crimarz" />
 
-                <TextBlock Text="中文 (香港)" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Trung (Hồng Kông)" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -692,7 +692,7 @@
                 <TextBlock Text="Shhh_op" />
                 <TextBlock Text="Kimina898" />
 
-                <TextBlock Text="中文 (繁體)" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Trung phồn thể" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -710,7 +710,7 @@
                 <TextBlock Text="14TQD" />
                 <TextBlock Text="nathanielrosemain" />
 
-                <TextBlock Text="日本語" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Nhật" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -722,7 +722,7 @@
                 <TextBlock Text="mtmtyu" />
                 <TextBlock Text="yixhuaa" />
 
-                <TextBlock Text="فارسی" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Ba Tư" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -733,7 +733,7 @@
                 <TextBlock Text="VioletBrains" /> <!-- Listed as REMOVED_USER in Crowdin -->
                 <TextBlock Text="ahmadahmadi3312300" />
 
-                <TextBlock Text="Nederlands" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Hà Lan" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
@@ -752,7 +752,7 @@
                 <TextBlock Text="Ardaninho" />
                 <TextBlock Text="LeventGameing" />
 
-                <TextBlock Text="Malay" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
+                <TextBlock Text="Tiếng Mã Lai" TextWrapping="Wrap" FontSize="16" FontWeight="Medium" Margin="0,16,0,0">
                     <TextBlock.Foreground>
                         <SolidColorBrush Color="{DynamicResource SystemAccentColorSecondary}" />
                     </TextBlock.Foreground>
