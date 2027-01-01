@@ -478,9 +478,6 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
 
         private static UIElement HandleXmlElement_BloxstrapCustomBootstrapper(CustomDialog dialog, XElement xmlElement)
         {
-            // dont let acrylic affect existing themes
-            dialog.ApplyTheme(false);
-
             xmlElement.SetAttributeValue("Visibility", "Collapsed"); // don't show the bootstrapper yet!!!
             xmlElement.SetAttributeValue("IsEnabled", "True");
             HandleXmlElement_Control(dialog, dialog, xmlElement);
@@ -489,7 +486,6 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             dialog.WindowCornerPreference = ParseXmlAttribute<WindowCornerPreference>(xmlElement, "WindowCornerPreference", WindowCornerPreference.Default);
 
             dialog.WindowBackdropType = ParseXmlAttribute<BackgroundType>(xmlElement, "WindowBackdropType", BackgroundType.Disable);
-            dialog.ApplyTheme(dialog.WindowBackdropType == BackgroundType.Acrylic);
 
             dialog.Opacity = 1;
 
@@ -523,8 +519,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             dialog.Margin = new Thickness(0, 0, 0, 0);
             dialog.Padding = new Thickness(0, 0, 0, 0);
 
-            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Bloxstrap";
-            dialog.Title = title;
+            dialog.Title = xmlElement.Attribute("Title")?.Value ?? App.Settings.Prop.BootstrapperTitle;
 
             bool ignoreTitleBarInset = ParseXmlAttribute<bool>(xmlElement, "IgnoreTitleBarInset", false);
             if (ignoreTitleBarInset)
@@ -565,8 +560,7 @@ namespace Bloxstrap.UI.Elements.Bootstrapper
             dialog.RootTitleBar.ShowMinimize = ParseXmlAttribute<bool>(xmlElement, "ShowMinimize", true);
             dialog.RootTitleBar.ShowClose = ParseXmlAttribute<bool>(xmlElement, "ShowClose", true);
 
-            string? title = xmlElement.Attribute("Title")?.Value?.ToString() ?? "Bloxstrap";
-            dialog.RootTitleBar.Title = title;
+            dialog.RootTitleBar.Title = xmlElement.Attribute("Title")?.Value ?? App.Settings.Prop.BootstrapperTitle;
 
             return new DummyFrameworkElement(); // dont add anything
         }

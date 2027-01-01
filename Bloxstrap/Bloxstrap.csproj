@@ -6,19 +6,19 @@
     <Nullable>enable</Nullable>
     <UseWPF>true</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
-    <ApplicationIcon>Bloxstrap.ico</ApplicationIcon>
+    <ApplicationIcon>Resources\IconSilistrap.ico</ApplicationIcon>
     <Version>3.3.1</Version>
     <FileVersion>3.3.1</FileVersion>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-	<AssemblyName>Fishstrap</AssemblyName>
+    <AssemblyName>Silistrap</AssemblyName>
     <Product>$(AssemblyName)</Product>
     <RootNamespace>Bloxstrap</RootNamespace>
   </PropertyGroup>
     
   <ItemGroup>
-    <Resource Include="Bloxstrap.ico" />
+    <Resource Include="$(ApplicationIcon)" />
     <Resource Include="Resources\BootstrapperStyles\TerminalDialog\Powershell.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\PlayerLogo.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Roblox.png" />
@@ -50,7 +50,7 @@
     <EmbeddedResource Include="Resources\Icon2017.ico" />
     <EmbeddedResource Include="Resources\Icon2019.ico" />
     <EmbeddedResource Include="Resources\Icon2022.ico" />
-	<EmbeddedResource Include="Resources\IconFishstrap.ico" />
+    <EmbeddedResource Include="$(ApplicationIcon)" />
     <EmbeddedResource Include="Resources\IconEarly2015.ico" />
     <EmbeddedResource Include="Resources\IconLate2015.ico" />
     <EmbeddedResource Include="Resources\Mods\Cursor\From2006\ArrowCursor.png" />
@@ -157,11 +157,14 @@
           Command="&quot;$(MSBuildProgramFiles32)\Microsoft Visual Studio\Installer\vswhere.exe&quot; -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -find VC\Auxiliary\Build\vcvars64.bat">
       <Output TaskParameter="ConsoleOutput" PropertyName="VcVars64" />
     </Exec>
-    <Error Condition="'$(OS)' == 'Windows_NT' and '$(VcVars64)' == ''" Text="Publishing Fishstrap requires the Visual C++ x64 build tools." />
+    <Error Condition="'$(OS)' == 'Windows_NT' and '$(VcVars64)' == ''" Text="Publishing $(AssemblyName) requires the Visual C++ x64 build tools." />
     <Exec Condition="'$(OS)' == 'Windows_NT'"
           Command="call &quot;$(VcVars64)&quot; &amp;&amp; cl /nologo /std:c++17 /utf-8 /MT /O1 /EHsc /I&quot;$(HostInclude)&quot; RuntimeHost.cpp /Fo&quot;$(RuntimeHost).obj&quot; /Fe&quot;$(RuntimeHost).exe&quot; /link /MANIFEST:NO user32.lib shell32.lib advapi32.lib crypt32.lib urlmon.lib ole32.lib uuid.lib" />
+    <!-- CreateAppHost only copies the icon, version and manifest on Windows. -->
     <Exec Condition="'$(OS)' != 'Windows_NT'"
-          Command="x86_64-w64-mingw32-g++ -std=c++17 -Os -s -static -municode -mwindows -I&quot;$(HostInclude)&quot; RuntimeHost.cpp -o &quot;$(RuntimeHost).exe&quot; -lcrypt32 -lurlmon -lole32 -luuid" />
+          Command="x86_64-w64-mingw32-windres -J coff -O coff &quot;@(IntermediateAssembly)&quot; &quot;$(RuntimeHost).res.o&quot;" />
+    <Exec Condition="'$(OS)' != 'Windows_NT'"
+          Command="x86_64-w64-mingw32-g++ -std=c++17 -Os -s -static -municode -mwindows -I&quot;$(HostInclude)&quot; RuntimeHost.cpp &quot;$(RuntimeHost).res.o&quot; -o &quot;$(RuntimeHost).exe&quot; -lcrypt32 -lurlmon -lole32 -luuid" />
     <CreateAppHost AppHostSourcePath="$(RuntimeHost).exe" AppHostDestinationPath="$(RuntimeHost).apphost.exe"
                    AppBinaryName="$(AssemblyName)$(TargetExt)" IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
                    WindowsGraphicalUserInterface="true" />

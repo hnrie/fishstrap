@@ -26,27 +26,24 @@ namespace Bloxstrap.UI.Elements.Dialogs
             if (!App.Logger.Initialized)
                 LocateLogFileButton.Content = Strings.Dialog_Exception_CopyLogContents;
 
-            string repoUrl = $"https://github.com/{App.ProjectRepository}";
-            string wikiUrl = $"{repoUrl}/wiki";
-
             string title = HttpUtility.UrlEncode($"[Lỗi] {Frontend.DescribeError(exception)}");
             string log = HttpUtility.UrlEncode(App.Logger.AsDocument);
 
-            string issueUrl = $"{repoUrl}/issues/new?template=bug_report.yaml&title={title}&log={log}";
+            string issueUrl = $"{App.ProjectSupportLink}?template=bug_report.yaml&title={title}&log={log}";
 
             if (issueUrl.Length > MAX_GITHUB_URL_LENGTH)
             {
                 // url is way too long for github. remove the log parameter.
-                issueUrl = $"{repoUrl}/issues/new?template=bug_report.yaml&title={title}";
+                issueUrl = $"{App.ProjectSupportLink}?template=bug_report.yaml&title={title}";
 
                 if (issueUrl.Length > MAX_GITHUB_URL_LENGTH)
-                    issueUrl = $"{repoUrl}/issues/new?template=bug_report.yaml"; // bruh
+                    issueUrl = $"{App.ProjectSupportLink}?template=bug_report.yaml"; // bruh
             }
 
-            string helpMessage = String.Format(Strings.Dialog_Exception_Info_2, wikiUrl, issueUrl);
+            string helpMessage = String.Format(Strings.Dialog_Exception_Info_2, App.ProjectHelpLink, issueUrl);
 
             if (!App.IsActionBuild && !App.BuildMetadata.Machine.Contains("pizzaboxer", StringComparison.Ordinal))
-                helpMessage = String.Format(Strings.Dialog_Exception_Info_2_Alt, wikiUrl);
+                helpMessage = String.Format(Strings.Dialog_Exception_Info_2_Alt, App.ProjectHelpLink);
 
             HelpMessageMDTextBlock.MarkdownText = helpMessage;
             VersionText.Text = String.Format(Strings.Dialog_Exception_Version, App.Version);

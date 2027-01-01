@@ -8,8 +8,6 @@ using Windows.Win32;
 
 using Wpf.Ui.Appearance;
 using Wpf.Ui.Controls;
-using Wpf.Ui.Mvvm.Contracts;
-using Wpf.Ui.Mvvm.Services;
 
 namespace Bloxstrap.UI.Elements.Base
 {
@@ -23,51 +21,23 @@ namespace Bloxstrap.UI.Elements.Base
         private readonly int _dragDelay = 10;
         #endregion
 
-        private readonly IThemeService _themeService = new ThemeService();
-
         public WpfUiWindow()
         {
             ApplyTheme();
         }
 
-        public void ApplyTheme(bool useAcrylic = true)
+        public void ApplyTheme()
         {
             const int customThemeIndex = 2; // index for CustomTheme merged dictionary
 
-            _themeService.SetTheme(App.Settings.Prop.Theme.GetFinal() == Enums.Theme.Dark ? ThemeType.Dark : ThemeType.Light);
-            _themeService.SetSystemAccent();
+            var theme = App.Settings.Prop.Theme.GetFinal();
+            Wpf.Ui.Appearance.Theme.Apply(theme == Enums.Theme.Dark ? ThemeType.Dark : ThemeType.Light, updateAccent: false);
 
-            // there doesn't seem to be a way to query the name for merged dictionaries
-            var dict = new ResourceDictionary { Source = new Uri($"pack://application:,,,/UI/Style/{Enum.GetName(App.Settings.Prop.Theme.GetFinal())}.xaml") };
-
-            this.Resources["MainWindowBackgroundBrush"] = new SolidColorBrush(Color.FromArgb(1, 0, 0, 0));
-
-            //if (App.Settings.Prop.UseAcrylicBackground && useAcrylic)
-            //{
-            //    this.WindowStyle = WindowStyle.None;
-
-            //    if (!AllowsTransparency)
-            //        this.AllowsTransparency = true;
-
-            //    this.ExtendsContentIntoTitleBar = true;
-            //    this.WindowBackdropType = BackgroundType.Acrylic;
-
-            //    byte opacity = App.Settings.Prop.AcrylicBackgroundOpacity;
-
-            //    if (App.Settings.Prop.Theme.GetFinal() == Enums.Theme.Light)
-            //        this.Resources["MainWindowBackgroundBrush"] = new SolidColorBrush(Color.FromArgb(opacity, 250, 250, 250));
-            //    else
-            //        this.Resources["MainWindowBackgroundBrush"] = new SolidColorBrush(Color.FromArgb(opacity, 32, 32, 32));
-            //}
-            //else
-            //{
-            //    this.ExtendsContentIntoTitleBar = true;
-            //    this.WindowBackdropType = BackgroundType.Mica;
-
-            //    this.Resources["MainWindowBackgroundBrush"] = new SolidColorBrush(Color.FromArgb(1, 0, 0, 0));
-            //}
-
+            var dict = new ResourceDictionary { Source = new Uri($"pack://application:,,,/UI/Style/{theme}.xaml") };
             Application.Current.Resources.MergedDictionaries[customThemeIndex] = dict;
+
+            var accent = (Color)dict["SilistrapAccent"];
+            Accent.Apply(accent, (Color)dict["SilistrapAccentPrimary"], accent, (Color)dict["SilistrapAccentHover"]);
 
 #if QA_BUILD
             this.BorderBrush = System.Windows.Media.Brushes.Red;

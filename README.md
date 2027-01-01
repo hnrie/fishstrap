@@ -1,50 +1,46 @@
-> [!CAUTION]
-> The only official places to download Fishstrap are this GitHub repository and
-> our website <https://www.fishstrap.app>. Any other websites offering downloads
-> or claiming to be us are not controlled by us, do not download from them.
-
 <div align="center">
 
-![][banner-light]
-![][banner-dark]
+<img src="Images/Silistrap.png" width="128" alt="Silistrap crescent and stars" />
+
+# Silistrap
 
 ![][badge-license]
 ![][badge-actions]
 ![][badge-downloads]
 [![][badge-latest]][repo-latest]
-[![][badge-discord]][discord-invite]
 ![][badge-stars]
 
 </div>
 
-Fishstrap (pronounced fish-strap) is a custom bootstrapper for Roblox based on
-[Bloxstrap][bloxstrap] (pronounced blox-strap). It provides additional features
-to enhance your experience.
+Silistrap is a custom launcher for Roblox and Roblox Studio based on
+[Fishstrap][fishstrap] and [Bloxstrap][bloxstrap]. It follows your Windows light
+or dark theme and uses a violet palette inspired by the [Silicate logo][logo].
 
-If you found any bugs, please [open an issue here][repo-new-issue] or make a new
-post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
+Download `Silistrap.exe` from [GitHub Releases][repo-latest]. If you find a bug,
+[open an issue][repo-new-issue].
 
 > [!NOTE]
-> Fishstrap is an application for **Windows 10 and above.** For other operating
+> Silistrap runs on **Windows 10 and above.** For other operating
 > systems, such as Mac OS and various Linux distributions, you can try
 > [AppleBlox][appleblox] and [Sober][sober] respectively.
 
 ## First launch
 
-Open `Fishstrap.exe` while connected to the internet. Fishstrap installs to
-`%LOCALAPPDATA%\Fishstrap`, adds desktop and Start menu shortcuts, registers
+Open `Silistrap.exe` while connected to the internet. Silistrap installs to
+`%LOCALAPPDATA%\Silistrap`, adds desktop and Start menu shortcuts, registers
 Roblox links, then installs and opens the Global Roblox Player. There is no
-setup wizard. Run `Fishstrap.exe -nolaunch` to install without opening Roblox.
+setup wizard. Run `Silistrap.exe -nolaunch` to install without opening Roblox.
 
-Fishstrap downloads and verifies missing Microsoft runtimes (.NET 6 Desktop
+Silistrap downloads and verifies missing Microsoft runtimes (.NET 6 Desktop
 x64 and WebView2), unless you previously declined WebView2. On Windows N it
 also installs the Media Feature Pack through Windows Update. Windows may ask
 for administrator approval. If a restart is required, restart Windows and open
-Fishstrap again.
+Silistrap again.
 
 To publish the single EXE from source, use the pinned .NET SDK and the Visual C++
-x64 build tools with the Windows SDK, or `x86_64-w64-mingw32-g++` when
-cross-compiling. Users do not need these build tools.
+x64 build tools with the Windows SDK. Cross-compiling requires
+`x86_64-w64-mingw32-g++` and `x86_64-w64-mingw32-windres`. Users do not need
+these build tools.
 
 ## Features
 
@@ -55,9 +51,7 @@ cross-compiling. Users do not need these build tools.
     affect Roblox Studio. [Learn more][devforum-fflags]
 - Global Basic Settings editor
   - Ability to increase frame rate cap, toggle quality levels and more
-- Fishstrap's own game invites
-  - Try it out now — this link will lead you to Crossroads (don't turn left!):
-    <https://www.fishstrap.app/v1/joingame?placeId=1818>
+- Game invites and shareable join links
 - Cache cleaner, channel switcher and many more
 
 ## Special thanks
@@ -72,24 +66,20 @@ cross-compiling. Users do not need these build tools.
 
 </div>
 
-[banner-light]: https://github.com/fishstrap/fishstrap/raw/main/Images/Fishstrap-Light.png#gh-light-mode-only
-[banner-dark]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Fishstrap-Dark.png#gh-dark-mode-only
+[badge-license]:   https://img.shields.io/github/license/hnrie/fishstrap?style=flat-square
+[badge-actions]:   https://img.shields.io/github/actions/workflow/status/hnrie/fishstrap/ci-release.yml?branch=main&style=flat-square&label=builds
+[badge-downloads]: https://img.shields.io/github/downloads/hnrie/fishstrap/latest/total?style=flat-square&color=9996ff
+[badge-latest]:    https://img.shields.io/github/v/release/hnrie/fishstrap?style=flat-square&color=554fc2
+[badge-stars]:     https://img.shields.io/github/stars/hnrie/fishstrap?style=flat-square&color=8581ee
 
-[badge-license]:   https://img.shields.io/github/license/fishstrap/fishstrap?style=flat-square
-[badge-actions]:   https://img.shields.io/github/actions/workflow/status/fishstrap/fishstrap/ci-release.yml?branch=main&style=flat-square&label=builds
-[badge-downloads]: https://img.shields.io/github/downloads/fishstrap/fishstrap/latest/total?style=flat-square&color=981bfe
-[badge-latest]:    https://img.shields.io/github/v/release/fishstrap/fishstrap?style=flat-square&color=7a39fb
-[badge-discord]:   https://img.shields.io/discord/1299397064165429360?style=flat-square&logo=discord&logoColor=white&logoSize=auto&label=discord&color=4d3dff
-[badge-stars]:     https://img.shields.io/github/stars/fishstrap/fishstrap?style=flat-square&color=dd9900
+[repo-latest]:    https://github.com/hnrie/fishstrap/releases/latest
+[repo-new-issue]: https://github.com/hnrie/fishstrap/issues/new/choose
 
-[repo-latest]:    https://github.com/fishstrap/fishstrap/releases/latest
-[repo-new-issue]: https://github.com/fishstrap/fishstrap/issues/new/choose
+[repo-showcase-dark]:  Images/Showcase-Dark.png#gh-dark-mode-only
+[repo-showcase-light]:  Images/Showcase-Light.png#gh-light-mode-only
 
-[repo-showcase-dark]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Showcase-Dark.png#gh-dark-mode-only
-[repo-showcase-light]:  https://github.com/fishstrap/fishstrap/raw/main/Images/Showcase-Light.png#gh-light-mode-only
-
-[discord-invite]: https://discord.gg/SRs5zb9BJd
-
+[logo]:      https://getsilicate.xyz/logo.png
+[fishstrap]: https://github.com/fishstrap/fishstrap
 [bloxstrap]: https://bloxstraplabs.com
 [appleblox]: https://github.com/AppleBlox/appleblox
 [sober]:     https://sober.vinegarhq.org

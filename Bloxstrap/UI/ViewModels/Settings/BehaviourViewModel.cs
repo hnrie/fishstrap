@@ -120,15 +120,15 @@
             }
         }
 
-        public bool CleanerFishstrap
+        public bool CleanerSilistrap
         {
-            get => CleanerItems.Contains("FishstrapLogs");
+            get => CleanerItems.Contains("SilistrapLogs");
             set
             {
                 if (value)
-                    CleanerItems.Add("FishstrapLogs");
+                    CleanerItems.Add("SilistrapLogs");
                 else
-                    CleanerItems.Remove("FishstrapLogs");
+                    CleanerItems.Remove("SilistrapLogs");
             }
         }
     }

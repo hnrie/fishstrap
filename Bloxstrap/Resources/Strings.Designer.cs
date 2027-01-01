@@ -70,7 +70,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to These are the people who&apos;ve supported Fishstrap through Ko-fi. A massive thank you to everyone here!
+        ///   Looks up a localized string similar to These are the people who&apos;ve supported Bloxstrap through Ko-fi. A massive thank you to everyone here!
         ///Every person here is ranked by their overall pledge..
         /// </summary>
         public static string About_Supporters_Description {
@@ -98,7 +98,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap supporters.
+        ///   Looks up a localized string similar to Bloxstrap supporters.
         /// </summary>
         public static string About_Supporters_Title {
             get {
@@ -107,7 +107,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to About Fishstrap.
+        ///   Looks up a localized string similar to About Silistrap.
         /// </summary>
         public static string About_Title {
             get {
@@ -116,7 +116,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to All of Fishstrap&apos;s translations are crowdsourced through [Crowdin]({0}). Everyone listed here are people who generously volunteered their time and effort to help localise Fishstrap. A massive thank you to everyone here!.
+        ///   Looks up a localized string similar to Silistrap includes translations contributed to Bloxstrap on [Crowdin]({0}). Thank you to everyone who helped translate the app!.
         /// </summary>
         public static string About_Translators_Description {
             get {
@@ -170,7 +170,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap was unable to automatically update to version {0}. Please update it manually by downloading and running it from the website..
+        ///   Looks up a localized string similar to Silistrap could not update to version {0}. Download and run Silistrap.exe from GitHub Releases to update manually..
         /// </summary>
         public static string Bootstrapper_AutoUpdateFailed {
             get {
@@ -220,7 +220,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Let Fishstrap decide which servers you join. Prioritizes the server with the shortest distance to you..
+        ///   Looks up a localized string similar to Let Silistrap decide which servers you join. Prioritizes the server with the shortest distance to you..
         /// </summary>
         public static string Bootstrapper_Experimental_BetterMatchmaking_Description {
             get {
@@ -283,7 +283,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap tried to upgrade Roblox but can&apos;t because Roblox&apos;s files are still in use.
+        ///   Looks up a localized string similar to Silistrap tried to upgrade Roblox but can&apos;t because Roblox&apos;s files are still in use.
         ///
         ///Please close any applications that may be using Roblox&apos;s files, and relaunch..
         /// </summary>
@@ -294,7 +294,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You must first install Fishstrap before uninstalling..
+        ///   Looks up a localized string similar to You must first install Silistrap before uninstalling..
         /// </summary>
         public static string Bootstrapper_FirstRunUninstall {
             get {
@@ -330,7 +330,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap does not have enough disk space to download and install Roblox. Please free up some disk space and try again..
+        ///   Looks up a localized string similar to Silistrap does not have enough disk space to download and install Roblox. Please free up some disk space and try again..
         /// </summary>
         public static string Bootstrapper_NotEnoughSpace {
             get {
@@ -429,7 +429,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Getting the latest Fishstrap....
+        ///   Looks up a localized string similar to Getting the latest Silistrap....
         /// </summary>
         public static string Bootstrapper_Status_UpgradingBloxstrap {
             get {
@@ -474,7 +474,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap has successfully uninstalled.
+        ///   Looks up a localized string similar to Silistrap has successfully uninstalled.
         /// </summary>
         public static string Bootstrapper_SuccessfullyUninstalled {
             get {
@@ -483,7 +483,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox is currently running, but must be closed before uninstalling Fishstrap. Would you like to close Roblox now?.
+        ///   Looks up a localized string similar to Roblox is currently running, but must be closed before uninstalling Silistrap. Would you like to close Roblox now?.
         /// </summary>
         public static string Bootstrapper_Uninstall_RobloxRunning {
             get {
@@ -492,7 +492,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to WebView2 could not be installed. Roblox can still start, but some features may not work. Fishstrap will try again next time..
+        ///   Looks up a localized string similar to WebView2 could not be installed. Roblox can still start, but some features may not work. Silistrap will try again next time..
         /// </summary>
         public static string Bootstrapper_WebView2NotFound {
             get {
@@ -870,7 +870,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox has not yet been installed. Please launch Roblox using Fishstrap at least once before trying to use this option..
+        ///   Looks up a localized string similar to Roblox has not yet been installed. Please launch Roblox using Silistrap at least once before trying to use this option..
         /// </summary>
         public static string Common_RobloxNotInstalled {
             get {
@@ -1656,7 +1656,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap no longer supports Bloxshade.
+        ///   Looks up a localized string similar to Silistrap no longer supports Bloxshade.
         ///For more information join Bloxshade discord server..
         /// </summary>
         public static string Dialog_Bloxshade_Setting {
@@ -1675,7 +1675,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap was unable to create shortcuts for the Desktop and Start menu. Try creating them later through the settings..
+        ///   Looks up a localized string similar to Silistrap was unable to create shortcuts for the Desktop and Start menu. Try creating them later through the settings..
         /// </summary>
         public static string Dialog_CannotCreateShortcuts {
             get {
@@ -1684,7 +1684,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to A connection could not be made, which likely indicates a poor internet connection or a firewall block. If your connection is fine, please ensure that your antivirus isn&apos;t blocking Fishstrap..
+        ///   Looks up a localized string similar to A connection could not be made, which likely indicates a poor internet connection or a firewall block. If your connection is fine, please ensure that your antivirus isn&apos;t blocking Silistrap..
         /// </summary>
         public static string Dialog_Connectivity_BadConnection {
             get {
@@ -1729,7 +1729,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Because Roblox needs to be installed or upgraded, Fishstrap cannot continue..
+        ///   Looks up a localized string similar to Because Roblox needs to be installed or upgraded, Silistrap cannot continue..
         /// </summary>
         public static string Dialog_Connectivity_RobloxUpgradeNeeded {
             get {
@@ -1774,7 +1774,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap is unable to connect to {0}.
+        ///   Looks up a localized string similar to Silistrap is unable to connect to {0}.
         /// </summary>
         public static string Dialog_Connectivity_UnableToConnect {
             get {
@@ -1783,7 +1783,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap is unable to download Roblox.
+        ///   Looks up a localized string similar to Silistrap is unable to download Roblox.
         /// </summary>
         public static string Dialog_Connectivity_UnableToDownload {
             get {
@@ -1810,7 +1810,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to An exception occurred while running Fishstrap/Bloxstrap.
+        ///   Looks up a localized string similar to An exception occurred while running Silistrap.
         /// </summary>
         public static string Dialog_Exception_Info_1 {
             get {
@@ -1850,7 +1850,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap Exception.
+        ///   Looks up a localized string similar to Silistrap Exception.
         /// </summary>
         public static string Dialog_Exception_Title {
             get {
@@ -1918,7 +1918,7 @@ namespace Bloxstrap.Resources {
         /// <summary>
         ///   Looks up a localized string similar to For information about why this could be happening and how this can be resolved, please read [this help article]({0}).
         ///
-        ///Check if Roblox works with [the original launcher]({1}). If it doesn&apos;t, then this isn&apos;t a Fishstrap issue. If it does, then refer to the help article..
+        ///Check if Roblox works with [the original launcher]({1}). If it doesn&apos;t, then this isn&apos;t a Silistrap issue. If it does, then refer to the help article..
         /// </summary>
         public static string Dialog_PlayerError_HelpInformation {
             get {
@@ -1927,7 +1927,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap is unable to write to the Windows Registry. An antivirus is likely interfering and causing issues. Please check to make sure there isn&apos;t anything that would restrict Fishstrap&apos;s operation..
+        ///   Looks up a localized string similar to Silistrap is unable to write to the Windows Registry. An antivirus is likely interfering and causing issues. Please check to make sure there isn&apos;t anything that would restrict Silistrap&apos;s operation..
         /// </summary>
         public static string Dialog_RegistryWriteError {
             get {
@@ -1963,7 +1963,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap (Classic).
+        ///   Looks up a localized string similar to Silistrap (Classic).
         /// </summary>
         public static string Enums_BootstrapperStyle_ClassicFluentDialog {
             get {
@@ -1981,7 +1981,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap (Glass).
+        ///   Looks up a localized string similar to Silistrap (Glass).
         /// </summary>
         public static string Enums_BootstrapperStyle_FluentAeroDialog {
             get {
@@ -2413,15 +2413,6 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Join our Discord server.
-        /// </summary>
-        public static string LaunchMenu_Discord {
-            get {
-                return ResourceManager.GetString("LaunchMenu.Discord", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Launch Roblox.
         /// </summary>
         public static string LaunchMenu_LaunchRoblox {
@@ -2458,7 +2449,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to No log file will be written for this launch because Fishstrap is unable to write to the folder at &apos;{0}&apos;.
+        ///   Looks up a localized string similar to No log file will be written for this launch because Silistrap is unable to write to the folder at &apos;{0}&apos;.
         /// </summary>
         public static string Logger_NoWriteMode {
             get {
@@ -2485,7 +2476,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to These are the people who have made notable contributions to Fishstrap/Bloxstrap, helping make it what it is..
+        ///   Looks up a localized string similar to Thanks to everyone who contributed to Silistrap and the projects it builds on..
         /// </summary>
         public static string Menu_About_Contributors_Description {
             get {
@@ -2517,15 +2508,6 @@ namespace Bloxstrap.Resources {
         public static string Menu_About_Description {
             get {
                 return ResourceManager.GetString("Menu.About.Description", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Discord server.
-        /// </summary>
-        public static string Menu_About_DiscordServer {
-            get {
-                return ResourceManager.GetString("Menu.About.DiscordServer", resourceCulture);
             }
         }
         
@@ -2620,7 +2602,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap is already running.
+        ///   Looks up a localized string similar to Silistrap is already running.
         /// </summary>
         public static string Menu_AlreadyRunning_Title {
             get {
@@ -2773,7 +2755,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure how Fishstrap should look..
+        ///   Looks up a localized string similar to Configure how Silistrap should look..
         /// </summary>
         public static string Menu_Appearance_Description {
             get {
@@ -2908,7 +2890,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap will automatically check and update itself when launching Roblox..
+        ///   Looks up a localized string similar to Silistrap will automatically check and update itself when launching Roblox..
         /// </summary>
         public static string Menu_Behaviour_AutoUpdate_Description {
             get {
@@ -2917,7 +2899,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Automatically update Fishstrap.
+        ///   Looks up a localized string similar to Automatically update Silistrap.
         /// </summary>
         public static string Menu_Behaviour_AutoUpdate_Title {
             get {
@@ -2971,7 +2953,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure what Fishstrap should do when launching Roblox..
+        ///   Looks up a localized string similar to Configure what Silistrap should do when launching Roblox..
         /// </summary>
         public static string Menu_Behaviour_Description {
             get {
@@ -3025,7 +3007,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure options related to Fishstrap&apos;s behaviour itself..
+        ///   Looks up a localized string similar to Configure options related to Silistrap&apos;s behaviour itself..
         /// </summary>
         public static string Menu_Bloxstrap_Description {
             get {
@@ -3034,7 +3016,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Provide access to Roblox APIs using your authentication cookie. [What will Fishstrap access?]({0}).
+        ///   Looks up a localized string similar to Provide access to Roblox APIs using your authentication cookie. [What will Silistrap access?]({0}).
         /// </summary>
         public static string Menu_Bootstrapper_AllowCookieAccess_Description {
             get {
@@ -3043,7 +3025,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allow Fishstrap to access your Roblox account.
+        ///   Looks up a localized string similar to Allow Silistrap to access your Roblox account.
         /// </summary>
         public static string Menu_Bootstrapper_AllowCookieAccess_Title {
             get {
@@ -3088,7 +3070,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap logs will be deleted..
+        ///   Looks up a localized string similar to Silistrap logs will be deleted..
         /// </summary>
         public static string Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Description {
             get {
@@ -3097,7 +3079,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap logs.
+        ///   Looks up a localized string similar to Silistrap logs.
         /// </summary>
         public static string Menu_Bootstrapper_Cleaner_IncludeBloxstrap_Title {
             get {
@@ -3142,7 +3124,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap will remove old data to save on space.
+        ///   Looks up a localized string similar to Silistrap will remove old data to save on space.
         /// </summary>
         public static string Menu_Bootstrapper_CleanUp_Description {
             get {
@@ -3169,7 +3151,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Roblox or Fishstrap may try to change your preferred channel..
+        ///   Looks up a localized string similar to Roblox or Silistrap may try to change your preferred channel..
         /// </summary>
         public static string Menu_Channel_ChangeAction_Description {
             get {
@@ -3205,7 +3187,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Change deployment and installation settings for Roblox &amp; Fishstrap..
+        ///   Looks up a localized string similar to Change deployment and installation settings for Roblox &amp; Silistrap..
         /// </summary>
         public static string Menu_Channel_Description {
             get {
@@ -3250,7 +3232,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Force Fishstrap to download version from specific hash. Please do not change if you have no idea what this does..
+        ///   Looks up a localized string similar to Force Silistrap to download version from specific hash. Please do not change if you have no idea what this does..
         /// </summary>
         public static string Menu_Channel_VersionHash_Desription {
             get {
@@ -3602,7 +3584,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allow Fishstrap to manage Fast Flags.
+        ///   Looks up a localized string similar to Allow Silistrap to manage Fast Flags.
         /// </summary>
         public static string Menu_FastFlags_ManagerEnabled_Title {
             get {
@@ -3746,7 +3728,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to For more information join Fishstrap Discord server.
+        ///   Looks up a localized string similar to Check the Silistrap repository on GitHub for updates..
         /// </summary>
         public static string Menu_FastFlagsDisabled_Description {
             get {
@@ -3764,65 +3746,65 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to It&apos;s anonymous and nothing evil, promise. For insight on what Fishstrap collects and why, see Fishstrap&apos;s [privacy policy]({0})..
+        ///   Looks up a localized string similar to It&apos;s anonymous and nothing evil, promise. For insight on what Silistrap collects and why, see Silistrap&apos;s [privacy policy]({0})..
         /// </summary>
-        public static string Menu_Fishstrap_Analytics_Description {
+        public static string Menu_Silistrap_Analytics_Description {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.Analytics.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.Analytics.Description", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Enable sending of analytics to Fishstrap.
+        ///   Looks up a localized string similar to Enable sending of analytics to Silistrap.
         /// </summary>
-        public static string Menu_Fishstrap_Analytics_Title {
+        public static string Menu_Silistrap_Analytics_Title {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.Analytics.Title", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.Analytics.Title", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure options related to Fishstrap&apos;s behaviour itself..
+        ///   Looks up a localized string similar to Configure options related to Silistrap&apos;s behaviour itself..
         /// </summary>
-        public static string Menu_Fishstrap_Description {
+        public static string Menu_Silistrap_Description {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.Description", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Gather information that can be uploaded online to troubleshoot a problem you&apos;re having..
         /// </summary>
-        public static string Menu_Fishstrap_ExportData_Description {
+        public static string Menu_Silistrap_ExportData_Description {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.ExportData.Description", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.ExportData.Description", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap configuration.
+        ///   Looks up a localized string similar to Silistrap configuration.
         /// </summary>
-        public static string Menu_Fishstrap_ExportData_ExportConfig {
+        public static string Menu_Silistrap_ExportData_ExportConfig {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.ExportData.ExportConfig", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.ExportData.ExportConfig", resourceCulture);
             }
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to All Fishstrap logs.
+        ///   Looks up a localized string similar to All Silistrap logs.
         /// </summary>
-        public static string Menu_Fishstrap_ExportData_ExportLogs {
+        public static string Menu_Silistrap_ExportData_ExportLogs {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.ExportData.ExportLogs", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.ExportData.ExportLogs", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Export diagnostic data.
         /// </summary>
-        public static string Menu_Fishstrap_ExportData_Title {
+        public static string Menu_Silistrap_ExportData_Title {
             get {
-                return ResourceManager.GetString("Menu.Fishstrap.ExportData.Title", resourceCulture);
+                return ResourceManager.GetString("Menu.Silistrap.ExportData.Title", resourceCulture);
             }
         }
         
@@ -3845,7 +3827,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Set in-game settings from Fishstrap menu..
+        ///   Looks up a localized string similar to Set in-game settings from Silistrap menu..
         /// </summary>
         public static string Menu_GBSEditor_Description {
             get {
@@ -4124,7 +4106,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows for Fishstrap to detect what Roblox game you&apos;re playing. Certain features may require this..
+        ///   Looks up a localized string similar to Allows for Silistrap to detect what Roblox game you&apos;re playing. Certain features may require this..
         /// </summary>
         public static string Menu_Integrations_EnableActivityTracking_Description {
             get {
@@ -4160,7 +4142,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows Fishstrap to access Roblox&apos;s window handle allowing for better customization and features..
+        ///   Looks up a localized string similar to Allows Silistrap to access Roblox&apos;s window handle allowing for better customization and features..
         /// </summary>
         public static string Menu_Integrations_EnableWindowManipulation_Description {
             get {
@@ -4646,7 +4628,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure how Fishstrap can be readily launched..
+        ///   Looks up a localized string similar to Configure how Silistrap can be readily launched..
         /// </summary>
         public static string Menu_Shortcuts_Description {
             get {
@@ -4655,7 +4637,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Allows you to use Fishstrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
+        ///   Looks up a localized string similar to Allows you to use Silistrap&apos;s range of Roblox icons for your shortcuts. [See how.]({0}).
         /// </summary>
         public static string Menu_Shortcuts_ExtractIcons_Description {
             get {
@@ -4731,7 +4713,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Fishstrap Settings.
+        ///   Looks up a localized string similar to Silistrap Settings.
         /// </summary>
         public static string Menu_Title {
             get {
@@ -4758,7 +4740,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to They&apos;ll be kept where Fishstrap was installed, and will automatically be restored on a reinstall..
+        ///   Looks up a localized string similar to They&apos;ll be kept where Silistrap was installed, and will automatically be restored on a reinstall..
         /// </summary>
         public static string Uninstaller_KeepData_Description {
             get {
@@ -4776,13 +4758,13 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Uninstalling will remove Fishstrap from your system, and automatically reconfigure the default Roblox launcher if it&apos;s still installed.
+        ///   Looks up a localized string similar to Uninstalling will remove Silistrap from your system, and automatically reconfigure the default Roblox launcher if it&apos;s still installed.
         ///
         ///If you&apos;re uninstalling or reinstalling because you are having issues with Roblox, read [this help page]({0}) first.
         ///
-        ///The uninstall process may not be able to fully clean up itself, so you may need to manually clean up leftover files where Fishstrap was installed.
+        ///The uninstall process may not be able to fully clean up itself, so you may need to manually clean up leftover files where Silistrap was installed.
         ///
-        ///Fishstrap was installed at &quot;{1}&quot;..
+        ///Silistrap was installed at &quot;{1}&quot;..
         /// </summary>
         public static string Uninstaller_Text {
             get {
@@ -4791,7 +4773,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Uninstall Fishstrap.
+        ///   Looks up a localized string similar to Uninstall Silistrap.
         /// </summary>
         public static string Uninstaller_Title {
             get {

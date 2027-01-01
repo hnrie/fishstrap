@@ -112,7 +112,7 @@ static DWORD installRuntime()
     const wchar_t* url = L"https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/6.0.36/windowsdesktop-runtime-6.0.36-win-x64.exe";
     wchar_t temp[MAX_PATH], folder[MAX_PATH];
     DWORD length = GetTempPathW(MAX_PATH, temp);
-    if (!length || length >= MAX_PATH || !GetTempFileNameW(temp, L"Fsh", 0, folder) ||
+    if (!length || length >= MAX_PATH || !GetTempFileNameW(temp, L"Sil", 0, folder) ||
         !DeleteFileW(folder) || !CreateDirectoryW(folder, nullptr))
         return ERROR_CANNOT_MAKE;
 
@@ -156,7 +156,7 @@ int wmain(int argc, wchar_t** argv)
     auto run = findRuntime(root);
     if (!run)
     {
-        HANDLE mutex = CreateMutexW(nullptr, FALSE, L"Local\\Fishstrap-DesktopRuntime");
+        HANDLE mutex = CreateMutexW(nullptr, FALSE, L"Local\\Silistrap-DesktopRuntime");
         if (!mutex || WaitForSingleObject(mutex, INFINITE) == WAIT_FAILED)
             return ERROR_INSTALL_ALREADY_RUNNING;
 

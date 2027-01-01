@@ -14,7 +14,7 @@ namespace Bloxstrap.UI
             {
                 CustomThemeException => error.Message,
                 ChecksumFailedException => "Tệp tải về không khớp với bản gốc. Hãy tải lại.",
-                UnauthorizedAccessException => "Fishstrap không có quyền truy cập. Hãy kiểm tra quyền của bạn đối với tệp hoặc thư mục này.",
+                UnauthorizedAccessException => $"{App.ProjectName} không có quyền truy cập. Hãy kiểm tra quyền của bạn đối với tệp hoặc thư mục này.",
                 FileNotFoundException or DirectoryNotFoundException => "Không tìm thấy tệp hoặc thư mục. Hãy kiểm tra lại đường dẫn.",
                 PathTooLongException => "Đường dẫn quá dài. Hãy chọn thư mục có đường dẫn ngắn hơn.",
                 IOException => "Không thể đọc hoặc ghi tệp. Hãy đóng ứng dụng đang dùng tệp và kiểm tra dung lượng trống trên ổ đĩa.",
@@ -28,7 +28,7 @@ namespace Bloxstrap.UI
                 HttpRequestException or System.Net.Sockets.SocketException => "Hãy kiểm tra kết nối mạng rồi thử lại.",
                 InvalidHTTPResponseException => "Máy chủ gửi về dữ liệu không hợp lệ. Hãy thử lại sau.",
                 { InnerException: { } inner } => DescribeError(inner),
-                _ => "Hãy thử lại. Nếu lỗi vẫn xảy ra, hãy gửi nhật ký Fishstrap cho người hỗ trợ."
+                _ => $"Hãy thử lại. Nếu lỗi vẫn xảy ra, hãy gửi nhật ký {App.ProjectName} cho người hỗ trợ."
             };
         }
 
@@ -54,8 +54,8 @@ namespace Bloxstrap.UI
 
             string info = String.Format(
                 Strings.Dialog_PlayerError_HelpInformation,
-                $"https://github.com/{App.ProjectRepository}/wiki/Roblox-crashes-or-does-not-launch",
-                $"https://github.com/{App.ProjectRepository}/wiki/Switching-between-Roblox-and-Bloxstrap"
+                $"{App.ProjectHelpLink}/Roblox-crashes-or-does-not-launch",
+                $"{App.ProjectHelpLink}/Switching-between-Roblox-and-Bloxstrap"
             );
 
             ShowMessageBox($"{topLine}\n\n{info}", MessageBoxImage.Error);
@@ -142,7 +142,7 @@ namespace Bloxstrap.UI
         {
             var notifyIcon = new System.Windows.Forms.NotifyIcon
             {
-                Icon = Properties.Resources.IconBloxstrap,
+                Icon = Properties.Resources.IconSilistrap,
                 Text = App.ProjectName,
                 Visible = true
             };

@@ -1,7 +1,18 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="SilistrapAccent">#554FC2</Color>
+    <Color x:Key="SilistrapAccentPrimary">#665FD4</Color>
+    <Color x:Key="SilistrapAccentHover">#413BA4</Color>
+    <SolidColorBrush x:Key="PaletteBlueBrush" Color="{StaticResource SilistrapAccent}" />
+
+    <Color x:Key="ApplicationBackgroundColor">#F3F2FF</Color>
+    <SolidColorBrush x:Key="ApplicationBackgroundBrush" Color="{StaticResource ApplicationBackgroundColor}" />
+    <SolidColorBrush x:Key="MainWindowBackgroundBrush" Color="{StaticResource ApplicationBackgroundColor}" Opacity="0.85" />
+    <SolidColorBrush x:Key="TextFillColorSecondaryBrush" Color="#494764" />
+    <SolidColorBrush x:Key="TextFillColorTertiaryBrush" Color="#62607B" />
+
     <SolidColorBrush x:Key="NewTextEditorBackground" Color="White" />
     <SolidColorBrush x:Key="NewTextEditorForeground" Color="Black" />
-    <SolidColorBrush x:Key="NewTextEditorLink" Color="Blue" />
+    <SolidColorBrush x:Key="NewTextEditorLink" Color="{StaticResource SilistrapAccent}" />
 
     <Style x:Key="SquareProgressBarStyle" TargetType="ProgressBar" BasedOn="{StaticResource {x:Type ProgressBar}}">
         <Setter Property="Template">
