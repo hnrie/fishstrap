@@ -492,7 +492,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to You currently do not have the WebView2 runtime installed. Some Roblox features will not work properly without it, such as the desktop app. Would you like to download it now?.
+        ///   Looks up a localized string similar to WebView2 could not be installed. Roblox can still start, but some features may not work. Fishstrap will try again next time..
         /// </summary>
         public static string Bootstrapper_WebView2NotFound {
             get {

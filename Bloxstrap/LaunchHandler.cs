@@ -1,4 +1,5 @@
-﻿﻿using System.Windows;
+﻿﻿using System.ComponentModel;
+using System.Windows;
 
 using Windows.Win32;
 using Windows.Win32.Foundation;
@@ -223,14 +224,53 @@ namespace Bloxstrap
             if (launchMode == LaunchMode.None)
                 throw new InvalidOperationException("Chưa đặt chế độ khởi chạy Roblox");
 
-            if (!File.Exists(Path.Combine(Paths.System, "mfplat.dll")))
+            string mediaFoundation = Path.Combine(Paths.System, "mfplat.dll");
+            if (!File.Exists(mediaFoundation))
             {
-                Frontend.ShowMessageBox(Strings.Bootstrapper_WMFNotFound, MessageBoxImage.Error);
+                if (App.LaunchSettings.QuietFlag.Active)
+                    App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
 
-                if (!App.LaunchSettings.QuietFlag.Active)
+                var result = Frontend.ShowMessageBox(
+                    "Roblox cần Windows Media Foundation. Bạn có muốn tải và cài đặt Media Feature Pack qua Windows Update không? Bạn có thể cần khởi động lại máy.",
+                    MessageBoxImage.Question, MessageBoxButton.YesNo);
+
+                if (result != MessageBoxResult.Yes)
+                    App.Terminate(ErrorCode.ERROR_CANCELLED);
+
+                try
+                {
+                    using var setup = Process.Start(new ProcessStartInfo
+                    {
+                        FileName = Path.Combine(Paths.System, "dism.exe"),
+                        WorkingDirectory = Paths.System,
+                        Arguments = "/Online /Add-Capability /CapabilityName:Media.MediaFeaturePack~~~~0.0.1.0 /NoRestart",
+                        UseShellExecute = true,
+                        Verb = "runas"
+                    })!;
+                    setup.WaitForExit();
+                    App.Logger.WriteLine(LOG_IDENT, $"Media Feature Pack setup exited with code {setup.ExitCode}");
+
+                    if (setup.ExitCode == (int)ErrorCode.ERROR_SUCCESS_REBOOT_REQUIRED || (setup.ExitCode == 0 && !File.Exists(mediaFoundation)))
+                    {
+                        Frontend.ShowMessageBox("Hãy khởi động lại máy để hoàn tất cài đặt Media Feature Pack rồi mở lại Roblox.", MessageBoxImage.Information);
+                        App.Terminate(ErrorCode.ERROR_SUCCESS_REBOOT_REQUIRED);
+                    }
+                }
+                catch (Win32Exception ex) when (ex.NativeErrorCode == (int)ErrorCode.ERROR_CANCELLED)
+                {
+                    App.Terminate(ErrorCode.ERROR_CANCELLED);
+                }
+                catch (Win32Exception ex)
+                {
+                    App.Logger.WriteException(LOG_IDENT, ex);
+                }
+
+                if (!File.Exists(mediaFoundation))
+                {
+                    Frontend.ShowMessageBox(Strings.Bootstrapper_WMFNotFound, MessageBoxImage.Error);
                     Utilities.ShellExecute("https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a");
-
-                App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
+                    App.Terminate(ErrorCode.ERROR_FILE_NOT_FOUND);
+                }
             }
 
             if (App.Settings.Prop.ConfirmLaunches && Utilities.IsRobloxRunning() && launchMode != LaunchMode.Studio)

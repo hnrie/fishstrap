@@ -20,7 +20,8 @@ namespace Bloxstrap
 #endif
         public const string ProjectOwner = "returnrqt";
         public const string ProjectRepository = "returnrqt/fishstrap";
-        public const string ProjectDownloadLink = "https://github.com/returnrqt/fishstrap/releases";
+        private const string UpdateRepository = "hnrie/fishstrap";
+        public const string ProjectDownloadLink = $"https://github.com/{UpdateRepository}/releases";
         public const string ProjectHelpLink = "https://github.com/bloxstraplabs/bloxstrap/wiki";
         public const string ProjectSupportLink = "https://github.com/returnrqt/fishstrap/issues/new";
         public const string ProjectRemoteDataLink = "https://config.fishstrap.app/v1/Data.json";
@@ -143,7 +144,7 @@ namespace Bloxstrap
 
             try
             {
-                Uri githubReleasesUrl = new($"https://api.github.com/repos/{ProjectRepository}/releases/latest");
+                Uri githubReleasesUrl = new($"https://api.github.com/repos/{UpdateRepository}/releases/latest");
                 var releaseInfo = await Http.GetJson<GithubRelease>(githubReleasesUrl);
 
                 if (releaseInfo is null || releaseInfo.Assets is null)

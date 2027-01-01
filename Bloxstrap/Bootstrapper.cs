@@ -22,10 +22,13 @@ using Microsoft.Win32;
 using System.Collections.Immutable;
 using System.ComponentModel;
 using System.Data;
+using System.Security.Cryptography.X509Certificates;
 using System.Web;
 using System.Windows;
 using System.Windows.Forms;
 using System.Windows.Shell;
+using Windows.Win32;
+using Windows.Win32.Security.WinTrust;
 
 namespace Bloxstrap
 {
@@ -309,6 +312,12 @@ namespace Bloxstrap
                 if (_cancelTokenSource.IsCancellationRequested)
                     return;
 
+                if (!App.LaunchSettings.BackgroundUpdaterFlag.Active && App.State.Prop.PromptWebView2Install && !IsWebView2Installed())
+                    await InstallWebView2();
+
+                if (_cancelTokenSource.IsCancellationRequested)
+                    return;
+
                 // we require deployment details for applying modifications for a worst case scenario,
                 // where we'd need to restore files from a package that isn't present on disk and needs to be redownloaded
                 allModificationsApplied = await ApplyModifications();
@@ -535,6 +544,8 @@ namespace Bloxstrap
             var pkgManifestData = await App.HttpClient.GetStringAsync(pkgManifestUrl);
 
             _versionPackageManifest = new(pkgManifestData);
+            // Use Microsoft's current bootstrapper only when WebView2 is missing.
+            _versionPackageManifest.RemoveAll(package => package.Name == "WebView2RuntimeInstaller.zip");
 
             // this can happen if version is set through arguments
             if (_launchMode == LaunchMode.Unknown)
@@ -1249,6 +1260,87 @@ namespace Bloxstrap
         }
 
 
+        private static bool IsWebView2Installed()
+        {
+            const string client = @"Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}";
+            using var user = Registry.CurrentUser.OpenSubKey($@"Software\{client}");
+            using var machine = Registry.LocalMachine.OpenSubKey($@"SOFTWARE\WOW6432Node\{client}");
+
+            static bool HasVersion(RegistryKey? key) =>
+                Version.TryParse(key?.GetValue("pv") as string, out var version) && version > new Version(0, 0, 0, 0);
+
+            return HasVersion(user) || HasVersion(machine);
+        }
+
+        private static unsafe bool VerifyWebView2Installer(string path)
+        {
+            fixed (char* filename = path)
+            {
+                WINTRUST_FILE_INFO file = new() { cbStruct = (uint)sizeof(WINTRUST_FILE_INFO), pcwszFilePath = filename };
+                WINTRUST_DATA data = new()
+                {
+                    cbStruct = (uint)sizeof(WINTRUST_DATA),
+                    dwUIChoice = WINTRUST_DATA_UICHOICE.WTD_UI_NONE,
+                    dwUnionChoice = WINTRUST_DATA_UNION_CHOICE.WTD_CHOICE_FILE,
+                    Anonymous = { pFile = &file }
+                };
+                var action = PInvoke.WINTRUST_ACTION_GENERIC_VERIFY_V2;
+                if (PInvoke.WinVerifyTrust(default, ref action, &data) != 0)
+                    return false;
+            }
+
+            using var certificate = X509Certificate.CreateFromSignedFile(path);
+            using var signer = new X509Certificate2(certificate);
+            return signer.GetNameInfo(X509NameType.SimpleName, false) == "Microsoft Corporation";
+        }
+
+        private async Task InstallWebView2()
+        {
+            const string LOG_IDENT = "Bootstrapper::InstallWebView2";
+            const string url = "https://go.microsoft.com/fwlink/p/?LinkId=2124703";
+            string directory = Path.Combine(Paths.Temp, Path.GetRandomFileName());
+            string installer = Path.Combine(directory, "MicrosoftEdgeWebview2Setup.exe");
+            SetStatus(Strings.Bootstrapper_Status_InstallingWebView2);
+
+            try
+            {
+                byte[] bytes = await App.HttpClient.GetByteArrayAsync(url, _cancelTokenSource.Token);
+                Directory.CreateDirectory(directory);
+                await File.WriteAllBytesAsync(installer, bytes, _cancelTokenSource.Token);
+
+                using var file = File.OpenRead(installer);
+                if (!VerifyWebView2Installer(installer))
+                    throw new InvalidDataException("Invalid WebView2 installer signature");
+
+                if (_cancelTokenSource.IsCancellationRequested)
+                    return;
+
+                using var setup = Process.Start(new ProcessStartInfo(installer, "/silent /install") { WorkingDirectory = directory })!;
+                await setup.WaitForExitAsync();
+                App.Logger.WriteLine(LOG_IDENT, $"WebView2 setup exited with code {setup.ExitCode}");
+            }
+            catch (Exception ex)
+            {
+                // Roblox can still launch without the features that use WebView2.
+                App.Logger.WriteException(LOG_IDENT, ex);
+            }
+            finally
+            {
+                try
+                {
+                    if (Directory.Exists(directory))
+                        Directory.Delete(directory, true);
+                }
+                catch (Exception ex)
+                {
+                    App.Logger.WriteException(LOG_IDENT, ex);
+                }
+            }
+
+            if (!_cancelTokenSource.IsCancellationRequested && !IsWebView2Installed())
+                Frontend.ShowMessageBox(Strings.Bootstrapper_WebView2NotFound, MessageBoxImage.Warning);
+        }
+
         private async Task UpgradeRoblox()
         {
             const string LOG_IDENT = "Bootstrapper::UpgradeRoblox";
@@ -1335,10 +1427,7 @@ namespace Bloxstrap
 
                 var task = Task.Run(async () => {
                     await DownloadPackage(package);
-
-                    // we'll extract the runtime installer later if we need to
-                    if (package.Name != "WebView2RuntimeInstaller.zip")
-                        ExtractPackage(package);
+                    ExtractPackage(package);
 
                     downloadSemaphore.Release();
                 }, _cancelTokenSource.Token);
@@ -1355,58 +1444,6 @@ namespace Bloxstrap
                 Dialog.ProgressStyle = ProgressBarStyle.Marquee;
                 Dialog.TaskbarProgressState = TaskbarItemProgressState.Indeterminate;
                 SetStatus(Strings.Bootstrapper_Status_Configuring);
-            }
-
-            if (App.State.Prop.PromptWebView2Install)
-            {
-                using var hklmKey = Registry.LocalMachine.OpenSubKey("SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}");
-                using var hkcuKey = Registry.CurrentUser.OpenSubKey("Software\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}");
-
-                if (hklmKey is not null || hkcuKey is not null)
-                {
-                    // reset prompt state if the user has it installed
-                    App.State.Prop.PromptWebView2Install = true;
-                }
-                else
-                {
-                    var result = Frontend.ShowMessageBox(Strings.Bootstrapper_WebView2NotFound, MessageBoxImage.Warning, MessageBoxButton.YesNo, MessageBoxResult.Yes);
-
-                    if (result != MessageBoxResult.Yes)
-                    {
-                        App.State.Prop.PromptWebView2Install = false;
-                    }
-                    else
-                    {
-                        App.Logger.WriteLine(LOG_IDENT, "Installing WebView2 runtime...");
-
-                        var package = _versionPackageManifest.Find(x => x.Name == "WebView2RuntimeInstaller.zip");
-
-                        if (package is null)
-                        {
-                            App.Logger.WriteLine(LOG_IDENT, "Aborted runtime install because package does not exist, has WebView2 been added in this Roblox version yet?");
-                            return;
-                        }
-
-                        string baseDirectory = Path.Combine(_latestVersionDirectory, PackageDirectoryMap[package.Name]);
-
-                        ExtractPackage(package);
-
-                        SetStatus(Strings.Bootstrapper_Status_InstallingWebView2);
-
-                        var startInfo = new ProcessStartInfo()
-                        {
-                            WorkingDirectory = baseDirectory,
-                            FileName = Path.Combine(baseDirectory, "MicrosoftEdgeWebview2Setup.exe"),
-                            Arguments = "/silent /install"
-                        };
-
-                        await Process.Start(startInfo)!.WaitForExitAsync();
-
-                        App.Logger.WriteLine(LOG_IDENT, "Finished installing runtime");
-
-                        Directory.Delete(baseDirectory, true);
-                    }
-                }
             }
 
             // finishing and cleanup

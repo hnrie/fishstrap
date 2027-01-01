@@ -29,6 +29,21 @@ post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
 > systems, such as Mac OS and various Linux distributions, you can try
 > [AppleBlox][appleblox] and [Sober][sober] respectively.
 
+## First launch
+
+Open `Fishstrap.exe` while connected to the internet. If the x64 .NET 6 Desktop
+Runtime is missing, Fishstrap downloads it from Microsoft, verifies the installer
+and runs it. Windows may ask for administrator approval.
+
+When you launch Roblox, Fishstrap also checks for WebView2. It downloads the
+runtime from Microsoft if needed, unless you previously declined it. On Windows N,
+Fishstrap asks before installing the Media Feature Pack through Windows Update.
+You may need to restart Windows afterward.
+
+To publish the single EXE from source, use the pinned .NET SDK and `clang-cl`
+with the Visual C++ build tools and Windows SDK, or `x86_64-w64-mingw32-g++`
+when cross-compiling. Users do not need these build tools.
+
 ## Features
 
 - Detailed server information using [RoValra][rovalra]'s API

@@ -972,7 +972,7 @@ Fishstrap đã được cài đặt tại "{1}".</value>
     <value>Xem hướng dẫn khắc phục sự cố</value>
   </data>
   <data name="Bootstrapper.WebView2NotFound" xml:space="preserve">
-    <value>Bạn chưa cài đặt môi trường chạy WebView2. Nếu thiếu WebView2, một số tính năng của Roblox như ứng dụng trên máy tính sẽ không hoạt động bình thường. Bạn có muốn tải xuống ngay không?</value>
+    <value>Không thể cài đặt WebView2. Bạn vẫn có thể mở Roblox nhưng một số tính năng có thể không hoạt động. Fishstrap sẽ thử lại vào lần mở sau.</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
     <value>Fishstrap không thể tạo lối tắt trên màn hình nền và trong trình đơn Bắt đầu. Hãy thử tạo lại sau trong phần cài đặt.</value>

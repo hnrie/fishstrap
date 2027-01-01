@@ -12,3 +12,6 @@ SHObjectProperties
 GetCursorPos
 MoveWindow
 GetWindowRect
+WinVerifyTrust
+WINTRUST_ACTION_GENERIC_VERIFY_V2
+WINTRUST_DATA

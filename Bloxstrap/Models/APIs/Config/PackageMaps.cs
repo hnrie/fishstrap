@@ -18,10 +18,7 @@ namespace Bloxstrap.Models.APIs.Config
             { "redist.zip",                    @"" },
             { "shaders.zip",                   @"shaders\" },
             { "ssl.zip",                       @"ssl\" },
-
-            // the runtime installer is only extracted if it needs installing
             { "WebView2.zip",                  @"" },
-            { "WebView2RuntimeInstaller.zip",  @"WebView2RuntimeInstaller\" },
 
             { "content-avatar.zip",            @"content\avatar\" },
             { "content-configs.zip",           @"content\configs\" },
