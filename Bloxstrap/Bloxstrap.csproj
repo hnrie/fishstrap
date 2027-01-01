@@ -7,8 +7,8 @@
     <UseWPF>true</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <ApplicationIcon>Resources\IconSillystrap.ico</ApplicationIcon>
-    <Version>3.3.3</Version>
-    <FileVersion>3.3.3</FileVersion>
+    <Version>3.3.4</Version>
+    <FileVersion>3.3.4</FileVersion>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>

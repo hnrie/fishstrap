@@ -54,6 +54,8 @@ namespace Bloxstrap
 
         public string RobloxLaunchArgs { get; set; } = "";
 
+        public bool ShowBootstrapper { get; }
+
         /// <summary>
         /// Original launch arguments
         /// </summary>
@@ -161,6 +163,9 @@ namespace Bloxstrap
                 if (RobloxLaunchMode == LaunchMode.None)
                     RobloxLaunchMode = LaunchMode.Player;
             }
+
+            // Automatic setup suppresses prompts later, but only silent launches hide progress.
+            ShowBootstrapper = !QuietFlag.Active && !BackgroundUpdaterFlag.Active;
         }
 
         private void ParsePlayer(string? data)

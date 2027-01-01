@@ -39,7 +39,7 @@ namespace Bloxstrap
             }
         }
 
-        public static void ProcessLaunchArgs()
+        public static void ProcessLaunchArgs(IBootstrapperDialog? installDialog)
         {
             const string LOG_IDENT = "LaunchHandler::ProcessLaunchArgs";
 
@@ -73,7 +73,7 @@ namespace Bloxstrap
             else if (App.LaunchSettings.RobloxLaunchMode != LaunchMode.None)
             {
                 App.Logger.WriteLine(LOG_IDENT, $"Opening bootstrapper ({App.LaunchSettings.RobloxLaunchMode})");
-                LaunchRoblox(App.LaunchSettings.RobloxLaunchMode);
+                LaunchRoblox(App.LaunchSettings.RobloxLaunchMode, installDialog);
             }
             else if (App.LaunchSettings.BloxshadeFlag.Active)
             {
@@ -193,16 +193,16 @@ namespace Bloxstrap
             ProcessNextAction(dialog.CloseAction);
         }
 
-        public static void LaunchRoblox(LaunchMode launchMode)
+        private static async Task InstallMediaFeaturePack(IBootstrapperDialog? dialog)
         {
-            const string LOG_IDENT = "LaunchHandler::LaunchRoblox";
-
-            if (launchMode == LaunchMode.None)
-                throw new InvalidOperationException("Chưa đặt chế độ khởi chạy Roblox");
+            const string LOG_IDENT = "LaunchHandler::InstallMediaFeaturePack";
 
             string mediaFoundation = Path.Combine(Paths.System, "mfplat.dll");
             if (!File.Exists(mediaFoundation))
             {
+                if (dialog is not null)
+                    dialog.Message = Strings.Bootstrapper_Status_Installing.Replace("{product}", "Media Feature Pack");
+
                 try
                 {
                     using var setup = Process.Start(new ProcessStartInfo
@@ -214,7 +214,7 @@ namespace Bloxstrap
                         WindowStyle = ProcessWindowStyle.Hidden,
                         Verb = "runas"
                     })!;
-                    setup.WaitForExit();
+                    await setup.WaitForExitAsync();
                     App.Logger.WriteLine(LOG_IDENT, $"Media Feature Pack setup exited with code {setup.ExitCode}");
 
                     if (setup.ExitCode == (int)ErrorCode.ERROR_SUCCESS_REBOOT_REQUIRED || (setup.ExitCode == 0 && !File.Exists(mediaFoundation)))
@@ -233,6 +233,14 @@ namespace Bloxstrap
                     App.Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
                 }
             }
+        }
+
+        public static void LaunchRoblox(LaunchMode launchMode, IBootstrapperDialog? installDialog = null)
+        {
+            const string LOG_IDENT = "LaunchHandler::LaunchRoblox";
+
+            if (launchMode == LaunchMode.None)
+                throw new InvalidOperationException("Chưa đặt chế độ khởi chạy Roblox");
 
             if (!App.LaunchSettings.QuietFlag.Active && App.Settings.Prop.ConfirmLaunches && Utilities.IsRobloxRunning() && launchMode != LaunchMode.Studio)
             {
@@ -249,20 +257,23 @@ namespace Bloxstrap
                 }
             }
 
-            // start bootstrapper and show the bootstrapper modal if we're not running silently
             App.Logger.WriteLine(LOG_IDENT, "Initializing bootstrapper");
             App.Bootstrapper = new Bootstrapper(launchMode);
             IBootstrapperDialog? dialog = null;
 
-            if (!App.LaunchSettings.QuietFlag.Active)
+            if (App.LaunchSettings.ShowBootstrapper)
             {
                 App.Logger.WriteLine(LOG_IDENT, "Initializing bootstrapper dialog");
-                dialog = App.Settings.Prop.BootstrapperStyle.GetNew();
+                dialog = installDialog ?? App.Settings.Prop.BootstrapperStyle.GetNew();
                 App.Bootstrapper.Dialog = dialog;
                 dialog.Bootstrapper = App.Bootstrapper;
             }
 
-            Task.Run(App.Bootstrapper.Run).ContinueWith(t =>
+            Task.Run(async () =>
+            {
+                await InstallMediaFeaturePack(dialog);
+                await App.Bootstrapper.Run();
+            }).ContinueWith(t =>
             {
                 App.Logger.WriteLine(LOG_IDENT, "Bootstrapper task has finished");
 
@@ -277,7 +288,8 @@ namespace Bloxstrap
                 App.Terminate();
             });
 
-            dialog?.ShowBootstrapper();
+            if (installDialog is null)
+                dialog?.ShowBootstrapper();
 
             App.Logger.WriteLine(LOG_IDENT, "Exiting");
         }

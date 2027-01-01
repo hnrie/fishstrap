@@ -107,7 +107,7 @@ static bool verifyInstaller(HANDLE file)
     return valid;
 }
 
-static DWORD installRuntime()
+static DWORD installRuntime(bool showProgress)
 {
     const wchar_t* url = L"https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/6.0.36/windowsdesktop-runtime-6.0.36-win-x64.exe";
     wchar_t temp[MAX_PATH], folder[MAX_PATH];
@@ -118,13 +118,27 @@ static DWORD installRuntime()
 
     wstring installer = wstring(folder) + L"\\windowsdesktop-runtime-6.0.36-win-x64.exe";
     HRESULT initialized = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+    IProgressDialog* progress = nullptr;
+    if (showProgress && SUCCEEDED(CoCreateInstance(CLSID_ProgressDialog, nullptr, CLSCTX_INPROC_SERVER,
+                                                   IID_IProgressDialog, reinterpret_cast<void**>(&progress))))
+    {
+        progress->SetTitle(L"Sillystrap");
+        progress->SetLine(1, L"Đang tải xuống .NET Desktop Runtime...", FALSE, nullptr);
+        progress->StartProgressDialog(nullptr, nullptr, PROGDLG_MARQUEEPROGRESS | PROGDLG_NOCANCEL, nullptr);
+    }
+
     HRESULT download = URLDownloadToFileW(nullptr, url, installer.c_str(), 0, nullptr);
+    if (progress && SUCCEEDED(download))
+        progress->SetLine(1, L"Đang xác minh .NET Desktop Runtime...", FALSE, nullptr);
 
     // Keep the verified file locked against replacement until setup exits.
     DWORD result = ERROR_INVALID_DATA;
     HANDLE file = CreateFileW(installer.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
     if (SUCCEEDED(download) && file != INVALID_HANDLE_VALUE && verifyInstaller(file))
     {
+        if (progress)
+            progress->SetLine(1, L"Đang cài đặt .NET Desktop Runtime...", FALSE, nullptr);
+
         SHELLEXECUTEINFOW setup = { sizeof(setup) };
         setup.fMask = SEE_MASK_NOCLOSEPROCESS | SEE_MASK_FLAG_NO_UI;
         setup.lpVerb = L"runas";
@@ -143,6 +157,11 @@ static DWORD installRuntime()
     }
     if (file != INVALID_HANDLE_VALUE)
         CloseHandle(file);
+    if (progress)
+    {
+        progress->StopProgressDialog();
+        progress->Release();
+    }
     if (SUCCEEDED(initialized))
         CoUninitialize();
     DeleteFileW(installer.c_str());
@@ -161,7 +180,14 @@ int wmain(int argc, wchar_t** argv)
             return ERROR_INSTALL_ALREADY_RUNNING;
 
         run = findRuntime(root);
-        DWORD result = run ? ERROR_SUCCESS : installRuntime();
+        bool showProgress = true;
+        for (int i = 1; i < argc; ++i)
+        {
+            if (!wcscmp(argv[i], L"-quiet") || !wcscmp(argv[i], L"-nolaunch") ||
+                !wcscmp(argv[i], L"-backgroundupdater") || !wcscmp(argv[i], L"-watcher"))
+                showProgress = false;
+        }
+        DWORD result = run ? ERROR_SUCCESS : installRuntime(showProgress);
         if (!run && (result == ERROR_SUCCESS || result == ERROR_SUCCESS_REBOOT_REQUIRED))
             run = findRuntime(root);
         ReleaseMutex(mutex);

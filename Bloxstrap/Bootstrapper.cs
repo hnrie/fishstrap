@@ -62,9 +62,8 @@ namespace Bloxstrap
         public static bool _staticDirectory => App.Settings.Prop.StaticDirectory;
 
         private bool _isInstalling = false;
-        private double _progressIncrement;
-        private double _taskbarProgressIncrement;
-        private double _taskbarProgressMaximum;
+        private readonly object _progressLock = new();
+        private long _lastProgressUpdate;
         private long _totalDownloadedBytes = 0;
         private long _totalPackagedBytes = 0;
         private bool _packageExtractionSuccess = true;
@@ -135,32 +134,25 @@ namespace Bloxstrap
                 Dialog.Message = message;
         }
 
-        private void UpdateProgressBar()
+        private void UpdateProgressBar(int bytes)
         {
-            if (Dialog is null)
+            if (Dialog is null || !_isInstalling || _totalPackagedBytes == 0)
                 return;
 
-            // update the download status
-            SetStatus(string.Format(
-                Strings.Bootstrapper_Status_DownloadingPackages,
-                FileSize.ByteSize(_totalDownloadedBytes),
-                FileSize.ByteSize(_totalPackagedBytes)
-                ));
+            lock (_progressLock)
+            {
+                _totalDownloadedBytes += bytes;
+                if (bytes > 0 && _totalDownloadedBytes < _totalPackagedBytes && Environment.TickCount64 - _lastProgressUpdate < 50)
+                    return;
 
-            // UI progress
-            int progressValue = (int)Math.Floor(_progressIncrement * _totalDownloadedBytes);
+                _lastProgressUpdate = Environment.TickCount64;
+                SetStatus(string.Format(Strings.Bootstrapper_Status_DownloadingPackages,
+                    FileSize.ByteSize(_totalDownloadedBytes), FileSize.ByteSize(_totalPackagedBytes)));
 
-            // bugcheck: if we're restoring a file from a package, it'll incorrectly increment the progress beyond 100
-            // too lazy to fix properly so lol
-            progressValue = Math.Clamp(progressValue, 0, ProgressBarMaximum);
-
-            Dialog.ProgressValue = progressValue;
-
-            // taskbar progress
-            double taskbarProgressValue = _taskbarProgressIncrement * _totalDownloadedBytes;
-            taskbarProgressValue = Math.Clamp(taskbarProgressValue, 0, _taskbarProgressMaximum);
-
-            Dialog.TaskbarProgressValue = taskbarProgressValue;
+                double progress = Math.Clamp((double)_totalDownloadedBytes / _totalPackagedBytes, 0, 1);
+                Dialog.ProgressValue = (int)(progress * ProgressBarMaximum);
+                Dialog.TaskbarProgressValue = progress * (Dialog is WinFormsDialogBase ? TaskbarProgressMaximumWinForms : TaskbarProgressMaximumWpf);
+            }
         }
 
         private void HandleConnectionError(Exception exception)
@@ -1384,32 +1376,22 @@ namespace Bloxstrap
                 return;
             }
 
-            if (Dialog is not null)
-            {
-                Dialog.ProgressStyle = ProgressBarStyle.Continuous;
-                Dialog.TaskbarProgressState = TaskbarItemProgressState.Normal;
-
-                Dialog.ProgressMaximum = ProgressBarMaximum;
-
-                // compute total bytes to download
-                _totalPackagedBytes = _versionPackageManifest.Sum(package => package.PackedSize);
-                _progressIncrement = (double)ProgressBarMaximum / _totalPackagedBytes;
-
-                if (Dialog is WinFormsDialogBase)
-                    _taskbarProgressMaximum = (double)TaskbarProgressMaximumWinForms;
-                else
-                    _taskbarProgressMaximum = (double)TaskbarProgressMaximumWpf;
-
-                _taskbarProgressIncrement = _taskbarProgressMaximum / (double)_totalPackagedBytes;
-            }
-
-            var packageTasks = new List<Task>();
-
             var ignoredPackages = App.RemoteData.Prop.IgnoredPackages.ToArray();
 
             // from largest to smallest, this is so larger packages (which need more time) get queued first
-            var packages = _versionPackageManifest.Where(p => !ignoredPackages.Contains(p.Name)).OrderBy(p => -p.PackedSize);
+            var packages = _versionPackageManifest.Where(p => !ignoredPackages.Contains(p.Name)).OrderByDescending(p => p.PackedSize).ToArray();
 
+            if (Dialog is not null)
+            {
+                Dialog.ProgressMaximum = ProgressBarMaximum;
+                Dialog.ProgressStyle = ProgressBarStyle.Continuous;
+                Dialog.TaskbarProgressState = TaskbarItemProgressState.Normal;
+
+                _totalPackagedBytes = packages.Sum(package => (long)package.PackedSize);
+                UpdateProgressBar(0);
+            }
+
+            var packageTasks = new List<Task>();
             SemaphoreSlim downloadSemaphore = new(THREAD_LIMIT);
             foreach (var package in packages)
             {
@@ -1752,8 +1734,7 @@ namespace Bloxstrap
                 {
                     App.Logger.WriteLine(LOG_IDENT, $"Package is already downloaded, skipping...");
 
-                    _totalDownloadedBytes += package.PackedSize;
-                    UpdateProgressBar();
+                    UpdateProgressBar(package.PackedSize);
 
                     return;
                 }
@@ -1766,8 +1747,7 @@ namespace Bloxstrap
                 App.Logger.WriteLine(LOG_IDENT, $"Found existing copy at '{robloxPackageLocation}'! Copying to Downloads folder...");
                 File.Copy(robloxPackageLocation, package.DownloadPath);
 
-                _totalDownloadedBytes += package.PackedSize;
-                UpdateProgressBar();
+                UpdateProgressBar(package.PackedSize);
 
                 return;
             }
@@ -1808,12 +1788,10 @@ namespace Bloxstrap
                         if (bytesRead == 0)
                             break;
 
-                        totalBytesRead += bytesRead;
-
                         await fileStream.WriteAsync(buffer.AsMemory(0, bytesRead), _cancelTokenSource.Token);
 
-                        _totalDownloadedBytes += bytesRead;
-                        UpdateProgressBar();
+                        totalBytesRead += bytesRead;
+                        UpdateProgressBar(bytesRead);
                     }
 
                     string hash = MD5Hash.FromStream(fileStream);
@@ -1846,8 +1824,7 @@ namespace Bloxstrap
                     if (File.Exists(package.DownloadPath))
                         File.Delete(package.DownloadPath);
 
-                    _totalDownloadedBytes -= totalBytesRead;
-                    UpdateProgressBar();
+                    UpdateProgressBar(-totalBytesRead);
 
                     // attempt download over HTTP
                     // this isn't actually that unsafe - signatures were fetched earlier over HTTPS

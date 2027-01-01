@@ -12,7 +12,7 @@ namespace Bloxstrap.UI.ViewModels.Bootstrapper
         //TODO: FIX THE VERSION TEXT!
         public BackgroundType WindowBackdropType { get; set; } = BackgroundType.Mica;
         public SolidColorBrush MainWindowBackgroundBrush { get; set; } = new SolidColorBrush(Color.FromArgb(0, 0, 0, 0));
-        public string VersionText { get; set; }
+        public string VersionText { get; } = string.Empty;
         public string ChannelText
         {
             get => _channelText;
@@ -23,7 +23,7 @@ namespace Bloxstrap.UI.ViewModels.Bootstrapper
             }
         }
         private string _channelText = string.Empty;
-        public FluentDialogViewModel(IBootstrapperDialog dialog, bool aero, string version) : base(dialog)
+        public FluentDialogViewModel(IBootstrapperDialog dialog, bool aero) : base(dialog)
         {
             WindowBackdropType = aero ? BackgroundType.Aero : BackgroundType.Mica;
 
@@ -34,7 +34,14 @@ namespace Bloxstrap.UI.ViewModels.Bootstrapper
                 MainWindowBackgroundBrush = new SolidColorBrush(background);
             }
 
-            VersionText = $"{Strings.Common_Version}: {version}";
+            // First-run setup hasn't imported the user's channel or initialized the Roblox paths yet.
+            if (!Paths.Initialized)
+                return;
+
+            string version = Utilities.GetRobloxVersionStr(dialog.Bootstrapper?.IsStudioLaunch ?? false);
+            if (!string.IsNullOrEmpty(version))
+                VersionText = $"{Strings.Common_Version}: {version}";
+
             ChannelText = $"{Strings.Common_Channel}: {Deployment.Channel}";
 
             Deployment.ChannelChanged += (_, newChannel) =>

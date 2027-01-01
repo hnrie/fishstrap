@@ -1,4 +1,5 @@
 using Bloxstrap.AppData;
+using Bloxstrap.UI.Elements.Bootstrapper;
 using Microsoft.Win32;
 using System.Reflection;
 using System.Security.Cryptography;
@@ -182,7 +183,7 @@ namespace Bloxstrap
             }
         }
 
-        protected override void OnStartup(StartupEventArgs e)
+        protected override async void OnStartup(StartupEventArgs e)
         {
             const string LOG_IDENT = "App::OnStartup";
 
@@ -290,13 +291,27 @@ namespace Bloxstrap
                 }
             }
 
+            FluentDialog? installDialog = null;
             bool firstRun = installLocation is null;
             if (installLocation is null)
             {
                 LaunchSettings.QuietFlag.Active = true;
                 Logger.Initialize(true);
                 AssertWindowsOSVersion();
-                LaunchHandler.LaunchInstaller();
+
+                if (e.Args.Length == 0)
+                {
+                    installDialog = new FluentDialog(aero: false)
+                    {
+                        Message = Strings.Bootstrapper_Status_Installing.Replace("{product}", ProjectName)
+                    };
+                    installDialog.Show();
+                }
+
+                await Task.Run(LaunchHandler.LaunchInstaller);
+
+                if (installDialog is { IsVisible: false })
+                    Terminate(ErrorCode.ERROR_CANCELLED);
             }
             else
             {
@@ -352,14 +367,14 @@ namespace Bloxstrap
             }
 
             if (Settings.Prop.AllowCookieAccess)
-                Task.Run(Cookies.LoadCookies);
+                _ = Task.Run(Cookies.LoadCookies);
 
-            Task.Run(RemoteData.LoadData);
+            _ = Task.Run(RemoteData.LoadData);
 
             if ((firstRun || fixInstallLocation) && IsStudioVisible)
                 WindowsRegistry.RegisterStudio();
 
-            LaunchHandler.ProcessLaunchArgs();
+            LaunchHandler.ProcessLaunchArgs(installDialog);
 
             // you must *explicitly* call terminate when everything is done, it won't be called implicitly
         }
